@@ -1,0 +1,1219 @@
+document_id       : doc_007
+nom_fichier       : Guide procédures installation site GSM.pdf
+titre_document    : Guide de procédures d'installation d'un site GSM
+date_version      : Non renseignée
+type_document     : Procédure technique
+domaine           : Réseaux Mobiles
+statut            : Retenu
+nb_pages          : 41
+qualite_extraction : bonne
+qualite_nettoyage : satisfaisant
+nb_mots           : 8942
+reduction_pct     : 17.1%
+============================================================
+=== PAGE 1 ===
+Table des matières
+Liste des abréviations……………………………………………………..page 2
+Liste des figures……………………………………………………………...page 3
+Liste des tableaux…………………………………………………………...page 4
+Références bibliographiques………………………………….............page 5
+Avant propos…………………………………………………………............page 6
+Introduction……………………………………………………………………page 7
+1.1 Pré requis……………………………………………………………..page 9
+1.2 Procédures de Choix du Site…………………………………..page 13
+2.1 Choix du Site…………………………………………………………….page 19
+2.2 Réalisation du Site……………………………………………………page 19
+2.3 Protection du Site ……………………………………………………page 37
+Conclusion
+……………………………………………………………….page 41
+=== PAGE 2 ===
+Liste des Abréviations
+GSM: Système global de communications CEM : Champ Electromagnétique
+mobiles DXU : Distribution Switch Unit ou unité
+DBi : Gain par rapport à une antenne iso- RX : Sigle signifiant réception
+trope MHz : Méga Hertz
+DBm : Unité de puissance par un milli- BE : Baie d’Energie
+watt FH : Faisceau Hertzien
+PIRE : Puissance Isotrope Rayonnée RBS: Radio Base Station
+DSP : Digital Signal Processor CDU : Unité de Combinaison et de Dis-
+KVA: Kilo Volt Ampères CXU : Unité Commutation et de Configu-
+LNA : Low Noise Amplifier – Amplifica- ration
+teur à faible bruit DCCU : Unité de Connexion du courant
+MSC : Centre de commutation des ser- continu (DC)
+vices mobiles DTRU : double Unités de Transmission
+NSS : Network Sub System – Sous sys- PSU : Power Supply Unit ou Unité du sys-
+tème réseau tème d’alimentation
+TX : Sigle signifiant Emission IDM : Internal Distribution Module ou le
+TRX : Transceiver ou Émetteur-récepteur Module de Distribution Interne
+FCU : Fans Control Unit ou l’Unité de
+BSS : Base Station Sub-system ou Sous-
+Contrôle des ventilateurs
+système radio
+BSC Base Station Controller ou Contrô-
+leur de station de base
+=== PAGE 3 ===
+Liste des Figures
+Fig 2.1 : Plan du site ..........................…........................................................page 20
+Fig 2.2 : Travaux de génie civil ………………………………………………..Page 20
+Fig 2.3 : Montage du pylône…………………………………………………….Page 21
+Fig 2.4 : Construction du shelter………....................................................page 22
+Fig 2.5 : Fixation des chemins de câbles……………………………………page 23
+Fig 2.6 : Electrification et climatisation du shelter……………………page 23
+Fig 2.8 : RBS et son installation………………………………………………..page 26
+Fig 2.9 : Diagramme de rayonnement de Kathrein……………………page 31
+Fig 2.10 : Connexion et protection des antennes Kathrein………...page 31
+Fig 2.11 : Fixation des antennes au pylône……………………………….page 32
+Fig 2.12 : Equipements FH………………………………………………………page 32
+Fig 2.13 : Liaison kountiya – Lansanaya…………………………………..page 33
+Fig 2.14 : Type de câble coaxial………………………………………………..page 33
+Fig 2.15 : Fixation des connecteurs………………………………………….page 34
+Fig 2.16 : Etiquetage des câbles……………………………………………….page 35
+Fig 2.17 : Câblage des groupes électrogènes……………………………..page 37
+Fig 2.18 : Connexion des équipements à la terre………………………..page 40
+Fig 2.19 : Quelques mises à la terre…………………………………………...page 40
+=== PAGE 4 ===
+Liste des Tableaux
+Tableau 1.1 : Outils d’installation…………………………………..page 12
+Tableau 1.2 : Cout d’installation d’un site……..........................page 13
+Tableau 2.1 : Contact du site………….............................................page 19
+Tableau 2.2 : Coordonnées du site…………………………………..page 19
+Tableau 2.3 : Distribution du courant……………………………..page 24
+Tableau 2.4 : Connexions RBS 2206……………………….............page 28
+Tableau 2.5 : Consommation d’énergie RBS 2206.................page 30
+Tableau 2.6 : Caractéristiques des antennes KATHREIN....page 30
+Tableau 2.7 : Caractéristiques de KIRLOSTAR…………..........page 36
+Tableau 2.8 : Liste des dangers………………………………………page 38
+=== PAGE 5 ===
+Références bibliographiques
+1. Réseaux GSM-DCS, Xavier Lagrange, Philipe Golewski, Sami Tabbane, Edi-
+tion HERMES Novembre 1995.
+2. Architecture protocolaire des réseaux mobiles BSS, Fabrice Valois ;
+INSA de Lyon. Avril 2004
+3. Cours: Global System for Mobile Communication Pierre Brisson, Peter
+Kropf, Université de Montréal
+4. Les relais GSM 20072006 de http://www.juliendelmas.com
+5. Planification et Ingénierie des réseaux de télécoms de Emmanuel TO-
+NYE, Landry EWOUSSOUA ;
+6. Cnam de Lille 1999
+7. Infrastructure du réseau cellulaire GSM
+8. Equipement operateurs GSM de igwan@free.fr
+9. Guide pratique des communications électroniques de
+http://www.tinoland.com
+10. Installation des équipements GSM 2006-2007-2008 des opérateurs :
+Sotelgui, Areeba, Intercel, Orange, Cellcom ;
+=== PAGE 6 ===
+Avant Propos
+Dans le souci de participer à l’évolution technique du système des Télé-
+communications en général, et particulièrement le système de communica-
+tions des groupes mobiles (GSM), nous nous sommes fait le devoir
+d’élaborer ce document dont le contenu peut favoriser à :
+- Améliorer la qualité du service (fiabilité, efficacité, viabilité…) offerte
+aux abonnés.
+Notre ambition après plusieurs années d’études est d’immortaliser notre pas-
+sage à l’école par le thème de mémoire dont le présent document fait l’objet.
+Notre conviction est que d’autres étudiants ou chercheurs, avec nous ou
+après nous parviennent à saisir ce qui nous a échappé pendant nos re-
+cherches.
+Si ce travail est fructueux, alors nous devons beaucoup à des personnes de
+bonne volonté qui nous ont soutenus sur tous les plans. A cette occasion,
+nous remercions très cordialement tous ceux qui nous ont aidés pour la ré-
+daction de ce document, notamment les éclaircissements, conseils et correc-
+tions dont elles nous ont fait part.
+Nous tenons également à remercier:
+- Nos Mères : feu Soba Sidibé et Oumou Ly respectivement à Morodou
+(Mandiana) et Kindia.
+- Nos Pères : El Hadj Lamine Diakité et Thierno Ibrahima Diallo à Morodou
+et Kindia.
+- Nos tuteurs et tutrices : (feu Yoro Sidibé dit Konkoma, Joseph Boniface
+Mansaré, Alpha Oumar Sow, Habibatou Baldé, Hadja Maimouna Diallo) à
+Mandiana et Conakry.
+- Nos professeurs à l’Ecole Nationale des Postes /Télécommunications (Ki-
+pé) et au Département de Télécommunications de l’Université Gamal Ab-
+del Nasser de Conakry.
+- Les entreprises téléphoniques de GUINEE : Sotelgui, Intercel, Areeba,
+Orange et Cellcom.
+- Nous ne saurions terminer sans louer le tout puissant ALLAH, de nous ac-
+corder la santé et la longévité ainsi que la capacité intellectuelle néces-
+saire afin de participer au Développement de notre pays.
+=== PAGE 7 ===
+Introduction
+Un site GSM (global system for mobile communication) est un emplacement
+sur lequel un opérateur a installé du matériel de télécommunication afin de,
+constituer une maille de son réseau lui permettant d’acheminer les communica-
+tions de ses abonnés.
+Il est caractérisé par sa configuration liée à l’environnement (couver-
+ture/densification) dans lequel il est installé et par la qualité de l’installation de
+l’infrastructure mise en place par l’opérateur. Cette infrastructure comporte
+principalement : le pylône, le shelter, les antennes, les câbles, les RBS, les
+sources d’énergie….
+Le GSM est destiné à offrir aux abonnés dans une localité divisée en des zones
+ou des cellules, un ensemble de services (faire des appels, la réception de la
+messagerie vocale et textuelle, vidéos conférences, le courrier électronique, l'ac-
+cès à internet, la simplification des applications office, le transfert de données et
+de l’argent….).
+Après leur suscription au réseau, les abonnés s’engagent à payer les factures des
+différents services.
+Mais ils exigent de l’opérateur de téléphonie une qualité de service requise qui
+prend en compte le taux de réussite des appels, le taux de coupure, la qualité et
+le volume de la communication…...
+L’un des soucis majeurs des opérateurs de téléphonie mobile est de construire un
+réseau performant, afin de fournir une meilleure qualité de service à ses abonnés
+à tout moment et en tout lieu suivant la couverture de son réseau.
+Mais depuis l’origine de la téléphonie jusqu’à nos jours, les désagréments (inter-
+férence, échos, crachotement, perte de réseau….) dont l’origine peut être due
+aux mauvaises installations, échappent de fois à la maitrise des opérateurs de
+téléphonie mobile et les installateurs, malgré les efforts et les investissements
+déployés dans ce domaine.
+L’on se pose toujours la question comment améliorer davantage la qualité de
+service (QOS)?
+Une bonne installation du site GSM n’est pas en soit le seul moyen
+d’amélioration de la qualité de service, mais contribue énormément à satisfaire
+aux exigences des abonnés.
+=== PAGE 8 ===
+C’est à cette interrogation que veut répondre notre thème intitulé
+« Guide de Procédures d’Installation d’un Site GSM ».
+Objectif principal :
+L’amélioration de la qualité de service à travers une bonne installation ;
+Objectifs spécifiques :
+- L’amélioration de la qualité de service due à l’installation des antennes et des
+accessoires ;
+Pour atteindre ces objectifs, nous avons adopté le plan de travail suivant :
+(cid:1)(cid:1)(cid:1)(cid:1)
+Chapitre I : Guide de l’Installation
+tion du Site
+(cid:1)(cid:1)(cid:1)(cid:1)
+Chapitre II : Application au site Areeba de Kountia (Ckry-082-C1)
+Ce chapitre décrit les équipements et les travaux pratiques réalisés sur le site
+Areeba de kountiya.
+=== PAGE 9 ===
+Chapitre I
+: Guide de l’Installation
+Ce chapitre explique non seulement, les raisons qui motivent l’opérateur GSM à
+implanter un site dans une localité donnée, mais aussi l’étude de faisabilité (Sur-
+1.1 Pré requis
+Avant toute installation, l’ingénieur doit avoir une connaissance de
+l’infrastructure GSM ainsi que la méthodologie de l’exécution des travaux.
+- Technologies GSM
+(cid:1)
+Architecture du réseau GSM.
+Le réseau GSM peut être subdivisé en trois sous systèmes :
+(cid:2)
+Le sous-système radio (BSS = Base Station Sub-system)
+Ce sous-système assure la transmission radioélectrique et gère la ressource ra-
+dio. Il prend en charge l’allocation des canaux, décide des transferts intercellu-
+laires et est constitué de plusieurs entités dont la station mobile (MS), la station
+de base (RBS ou encore BTS), puis le contrôleur de station base (BSC).
+(cid:2)
+Le sous-système d’acheminement ou réseau fixe (NSS = Network Sub-
+system).
+Le sous-système réseau représente le réseau fixe qui rassemble des fonctionnali-
+l’itinérance définie comme la possibilité d’utiliser un terminal en un point quel-
+conque tout en s’identifiant grâce à un code confidentiel.
+l’abonné et ensuite de pouvoir acheminer les appels qui lui sont destinés. Ainsi
+les éléments du sous-système fixe prennent en charge toute la fonction de con-
+trôle et analyse des informations contenues dans les bases de données.
+Le sous-système fixe est composé : d’un centre de commutation mobile (MSC =
+Mobile Switching Center), d’un enregistreur de localisation nominale (HLR =
+Home Localisation Register), d’un centre d’authentification (AuC = Authentifi-
+cation Center), d’un enregistreur de location des visiteurs (VLR = Visiter Loca-
+lisation Register) et d’un enregistreur des identités des équipements (EIR =
+Equipements Identité Registre).
+(cid:2)
+Le sous-système d’exploitation et de maintenance (OSS = Opération Sub-
+system).
+Le sous-système d’exploitation du réseau regroupe toutes les activités permet-
+tant de mémoriser, de contrôler les performances et d’utiliser les ressources de
+manière à offrir un service de qualité aux abonnés.
+Les différentes fonctions assumées sont : la gestion commerciale, la gestion de
+la sécurité (détection d’intrusion, niveau d’habilitation …), l’exploitation et la
+=== PAGE 10 ===
+configuration du système, la maintenance.
+(cid:1)
+Concept cellulaire
+Le système de radiotéléphonie mobile GSM utilise les ondes radio électriques
+pour assurer la liaison entre le terminal et le réseau téléphonique. Cette liaison
+radio doit être d’une bonne qualité, ce qui demande la mise en place d’un en-
+semble de station de base (RBS : Radio Station de Base) sur la zone à couvrir
+de telle sorte que le terminal mobile soit toujours à proximité.
+Ce fait appelle à la notion de cellule qui est la surface sur laquelle le mobile
+peut établir une liaison avec une station de base donnée. Le principe consiste
+donc à diviser la région à couvrir en un certain nombre de cellules contiguës
+desservies par des relais radio électriques (RBS) de faibles puissances émettant à
+des fréquences différentes.
+Ces exigences obligent à définir les différents types de cellules en fonction du
+rayon de couverture :
+(cid:2)(cid:2)(cid:2)(cid:2)
+les abonnés sont éparpillés à des grandes distances ;
+(cid:2)(cid:2)(cid:2)(cid:2)
+La macro cellule avec un rayon de 1à 30 Km qui dessert principalement les
+zones bien dégagées, les autoroutes et les banlieues ;
+(cid:2)(cid:2)(cid:2)(cid:2)
+La micro cellule avec un rayon de 10 à 300m installée dans les zones de forte
+concentration ;
+(cid:2)(cid:2)(cid:2)(cid:2)
+La pico cellule avec un rayon de 10 à 100m, elles sont utilisées pour couvrir
+les grands bureaux.
+(cid:1)
+Les éléments d’un site GMS.
+Un site GMS est un espace de surface variable où est implanté le sous système
+radio. Ce sous système radio comprend :
+(cid:3)
+L’abri.
+Le local abritant les équipements GSM, il peut être un shelter ou un bâtiment en
+brique. Il est réalisé de façon à minimiser la température dans l’enceinte où sont
+installés les équipements. Il contient un système de climatisation qui permet de
+maintenir les équipements à une température minimale afin d’assurer leur bon
+fonctionnement.
+(cid:3)
+Le pylône
+Le pylône est un support permettant de fixer les antennes et les paraboles,
+En effet on distingue deux types de pylône :
+Les pylônes haubanés, sont surtout utilisés dans les zones interurbaines à cause
+du grand espace qu’ils occupent.
+Les pylônes auto stables, ce type de pylône est préféré dans les villes où dans
+les zones à forte densité.
+Il est à noter également l’utilisation des mats dans les zones fortement urbaines
+précisément sur le toit des immeubles.
+=== PAGE 11 ===
+La hauteur des pylônes est fixée en fonction de certains paramètres : l’altitude
+définit dans le cahier des charges.
+(cid:3)
+Les Antennes
+Fixées sur un pylône selon des directions et azimuts des sites bien définis, plu-
+sieurs types d’antennes sont utilisés pour les stations de base. Nous pourrons
+distinguer :
+Les antennes omnidirectionnelles, principalement destinées à la couverture des
+zones rurales ;
+Les antennes cylindriques omnidirectionnelles, destinées à la couverture des
+grands immeubles, tunnels etc ;
+Les antennes directionnelles, en forme de panneaux, elles assurent la couver-
+ture des zones urbaines et semi rurales ;
+Les antennes paraboliques, qui sont des antennes disposant de surfaces en pa-
+raboloïdes et intégrant en leur sein des réflecteurs paraboloïdaux. Elles sont uti-
+lisées dans la réalisation des liaisons par faisceaux hertziens.
+(cid:3)
+Le réseau d’alimentation électrique.
+L’alimentation électrique des sites est habituellement assurée soit par le réseau
+électrique traditionnel (E.D.G), soient par les plaques solaires, soient par les
+groupes électrogènes. Cependant pour éviter tout risque de court-circuit et pour
+protéger les équipements, on utilise deux dispositions essentielles :
+Le coffret d’alimentation, constitué d’un ensemble de disjoncteurs et des
+portes fusibles câblés permettant de dispatcher le courant alternatif vers le ré-
+seau électrique de climatisation, le réseau électrique d’éclairage, la baie
+d’énergie et les balises
+La baie d’énergie, c’est un dispositif électrique constitué de parafoudre, des
+portes fusibles, un sectionnaire porte fusible, un relais, des redresseurs et des
+batteries. Son rôle est d’assurer la protection des équipements contre tout choc
+éclectique et de garantir la fourniture en courant continu sans interruption aux
+divers éléments de la station de base.
+(cid:3)
+La station de base (RBS).
+La station de base est l’un des équipements le plus important d’un site GSM,
+elle est formée par un ensemble d’émetteur /récepteur appelés communément
+TRX/TRE, câblé entre eux, puis connecté aux antennes. La station de base
+assure la transmission radio ; gère la modulation et la démodulation puis joue le
+rôle d’égaliseur/codeur et correcteur d’erreur.
+(cid:3)
+L’équipement radio
+Pour les équipements radio, il existe plusieurs constructeurs qui offrent des
+gammes de faisceaux garantissant des liaisons de radiocommunication à haut
+débit et à haut degré de fiabilité, dans la bande de 7GHz à 38GHz avec des dé-
+=== PAGE 12 ===
+Notons qu’une liaison par faisceau hertziens comprend généralement quatre
+sous ensemble(4) :
+(cid:2)
+Le châssis de station ou indoor Unity (IDU) ;
+(cid:2)
+Le coffret radiofréquence ou Outdoor Unity (ODU) ;
+(cid:2)
+La Parabole ;
+(cid:2)
+Et les Unités de raccordement : câble de déport, le guide d’onde…
+- Les Outils de travail
+Au nombre des outils que le technicien doit utiliser pour une bonne installation,
+on peut citer :
+(cid:2)
+Les outils d’ancrage, ce sont des outils de fixation, d’armement, de bran-
+(cid:2)
+Les outils de raccordement, ce sont des matériels de guide, de protection
+d’épissures, de connexion et de distribution des équipements ;
+(cid:2)
+Les outils de mesure, ce sont des outils de qualification, de test et de contrôle
+des équipements ;
+(cid:2)
+Les outillages, ce sont des caisses, des outils de technicien télécoms, des ou-
+tils de technicien fibre optique, de coupes, des pinces, des tournevis, des
+clés et des échelles.
+Tableau1.1 Outils d’installation
+=== PAGE 13 ===
+1.2 Procédures de Choix du Site
+a) Le Choix Commerciale
+L’implantation d’un site GSM demande de gros moyen, voir le tableau du coût
+universel de réalisation d’un site.
+Tableau1.2 Coût de réalisation d’un Site GSM
+No Désignation Prix
+Ouverture de chemins d’accès, clôture du site, terras-
+1 sement, construction des locaux techniques, tableau 25 000 €
+électrique
+4 Installation et configuration d’une baie avec 1 TRX 80 000 €
+par secteur.
+Total 160 000 €
+C’est pour cette raison qu’avant toute installation, l’opérateur à travers son ser-
+vice commercial mène des enquêtes sur la possibilité du retour rapide de
+l’investissement.
+Pour cela, un certain nombre de questions sera posé en milieu rural ou urbain
+afin de recueillir les données statistiques qui détermineront la nécessité de
+l’installation du site.
+- En milieu rural.
+La localité est-elle une zone dont le mouvement démographique est dense
+(zones minière, zone touristique, marché hebdomadaire…..) ?
+- En milieu urbain.
+Combien de citoyens possédaient le téléphone fixe et combien en disposent en-
+core ?
+Combien seront capables d’acheter les cartes de recharge ?
+Quels sont les services qu’ils auront besoin avec le téléphone ?
+D’autres operateurs téléphoniques sont-ils présents ?
+Quelles sont les forces et les faiblesses de ces opérateurs déjà présents?
+Les réponses à ces questions permettront à l’operateur de prendre une décision,
+dans le cas de la décision positive, le service de planification autorisera le ser-
+vice technique à installer (le) ou (les) sites conformément au plan de couverture
+qu’elle définira.
+b) Le choix politico-stratégique
+Dans ce cas, l’autorité demande à l’opérateur de desservir la localité dont elle lui
+indiquera la position sur la cartographie du pays, cette localité peut être une
+=== PAGE 14 ===
+frontière, ou tout autre endroit quelconque…, en ce moment, le retour de
+l’investissement sera amortit à partir du fond de service universel prélevé
+comme taxe sur le chiffre d’affaire de chaque opérateur évoluant sur le territoire
+national.
+c) Le choix technique
+C’est la phase délicate dans le processus de l’implantation d’un site, il peut être
+à l’origine de nombreuses difficultés s’il n’est pas effectué dans les normes re-
+commandées.
+- Etudes de faisabilité (Survey)
+(cid:2)
+La visite de repérage (VR), quelles que soient les raisons du choix, le site
+doit être étudié suivants paramètres :
+(cid:3)
+GPS (Système de Position Globale) fournit les informations sur la latitude,
+(cid:3)
+La carte IGN (Indication Nord Géographique) indique la position de la loca-
+lité par rapport aux quatre points cardinaux, Est-ouest, Sud-nord.
+(cid:3)
+La carte topographique est utilisée pour représenter la localité avec ses ca-
+ractéristiques naturelles (montagnes, cours d’eau, etc.) et celles créées par
+l’homme (routes, villes), ainsi que ses limites politiques (leurs frontières).
+(cid:3)
+La carte thématique est utilisée pour recueillir des informations météorolo-
+giques, climatiques, historiques, économiques, sociologiques, démogra-
+phiques (population, densité, etc.) de la localité.
+(cid:3)
+Les relevés pédologiques informent sur les propriétés physico-chimiques de
+la localité.
+La synthèse de toutes ces données définira le type de site à installer.
+La réalisation d’une visite de repérage, après l’analyse de l’environnement sur
+le dossier permet de prendre connaissance de la localité afin d’effectuer un re-
+portage photo et de relever d’autres informations complémentaires de confirma-
+tion.
+L’identification avec précision du propriétaire (nom, adresse, coordonnées) et la
+communication des premières données à l’opérateur. Dans le même temps, une
+visite à la mairie permet de prendre un premier contact (avec la municipalité)
+pour présenter le projet, recueillir les références en matière de conception et de
+l’environnement.
+Tous les éléments d’information et d’étude sont recueillis et consignés dans des
+fiches, qui seront transmises à l’opérateur.
+(cid:2)
+La Visite d'Identification (VI)
+La visite d’identification permet d’effectuer le reportage photo complet, de con-
+firmer la faisabilité technique, la vue panoramique des azimuts et des diffé-
+rentes cellules, les photos du local, les terrasses, le terrain nu et les façades du
+bâtiment, dans leur intégralité avec le bon angle pour effectuer un photomon-
+=== PAGE 15 ===
+tage.
+L’établissement d’un contact avec le propriétaire pour lui confirmer la nécessité
+de l’installation du site sur son terrain.
+La récupération des plans du bâtiment, l’obtention d’un accord de principe du
+loyer seront définis avec le propriétaire.
+(cid:2)
+La Visite Technique (VT)
+L’ingénieur organise la visite technique avec l’ensemble des intervenants. Au
+cours de cette visite, l’ingénieur consigne l’ensemble des éléments suivants à
+prendre en compte :
+(cid:3)
+La vérification des accès pour les équipements et la maintenance ;
+(cid:3)
+L’implantation des équipements (Indoor et Outdoor) ;
+(cid:3)
+Le cheminement des câbles ;
+(cid:3)
+Les éléments radios, des antennes, des azimuts, implantation du pylône;
+(cid:3)
+Les éléments de transmission, définition du (des) site(s) en ligne de visibilité;
+(cid:3)
+Les éléments relatifs au local technique.
+Si les études sur la cohabitation, la colocation, l’environnement, le positionne-
+ment des installations, la hauteur utile, le dégagement, les azimuts, le type
+d’antennes (Hxx Vyy Tzz), le croquis et le choix radio sont justifiées, le site sera
+validé.
+- La Décision finale
+L’opérateur étudie le dossier technique et vérifie que la négociation effectuée
+avec le propriétaire (prix d’achat, location) est convenable. Si le tout est confir-
+mé, l’accord de financement est donné et les travaux peuvent débuter.
+1.3 Procédures de la Réalisation du Site
+La réalisation du site concerne entre autres : les travaux de génie civil (la démo-
+lition, l’accès et clôture, le terrassement, la maçonnerie, la construction du shel-
+ter…), le montage du pylône, l’installation des équipements télécoms et les
+équipements non télécoms, la configuration et la réalisation des prises de terre.
+a) Préparation de l’emplacement du Site
+- La Route d’accès, l’ouverture et l’Aménagement d'une route d'accès pour les
+engins sont nécessaires avant le début des travaux.
+face de construction du site, en tenant compte des pentes de talus, du drainage
+des eaux pour éviter les éboulements des parois, l’affaissement des remblais.
+b) Les Travaux de Génie civil
+Une fois la plate-forme achevée, il convient de tracer le plan d’implantation du
+=== PAGE 16 ===
+site avant l’exécution des travaux du génie civil (matérialisation sur la plate-
+forme de l’emplacement exact des différentes installations du site).
+fouille des différentes réalisations, la construction des massifs (radier ou co-
+lonne) du shelter, le passage des gaines pour l’électricité et le feeder, la cons-
+truction des barrières en béton, le dallage des surfaces, la construction des cages
+ou hangars pour les équipements Outdoor.
+c) Le Montage du Pylône
+Le montage des pylônes consiste à mettre à niveau les pieds du pylône afin de
+respecter la verticalité, à assembler tous les éléments auto stable ou haubané du
+pylône, à réaliser la tension des câbles pour les haubans, à peindre peinture le
+pylône en respectant les normes de signalisation.
+d) La Construction du Shelter
+La construction du shelter commence par la menuiserie de la base et les plan-
+chers, la consolidation de la structure par le rivetage, l’étanchéité des jonctions
+Le shelter est équipé à l’intérieur par :
+- Les Equipements non télécoms sont les détecteurs (incendie, fumée, humidité,
+température), le système de ventilation, de climatisation, les alarmes, les répar-
+titeurs et racks d’ateliers d'énergie…. ;
+- Les équipements télécoms sont les antennes FH, GSM, radios, BTS, DDF, les
+câbles de signaux…
+e) Installation des Equipements
+Avant toute installation, les règles suivantes sont à observer :
+Vérifier soigneusement la présence de tous les matériels sur le site à base de la
+liste de livraison fournie par l’operateur ;
+Avoir les outils recommandés et savoir les utiliser correctement.
+- La RBS, c’est une armoire qui gère les communications sur le site avant de les
+renvoyer via le modem vers un centre de transmission plus important qui coor-
+donne le réseau.
+La RBS est généralement fixée sur des socles et leur alimentation électrique peut
+être réalisée directement à partir du réseau électrique (E.D.G) ou au dépend des
+groupes électrogènes.
+La RBS, suivant l'environnement urbanistique du site peuvent être installée à
+l'extérieur sur une dalle en béton au sol ou sur un toit. Elle peut également se
+trouver à l'intérieur d'un local spécifique appelé local technique (shelter) pou-
+vant être équipé d'un système de climatisation et d'aération.
+Dans certain cas, la RBS peut comportent une baie d'énergie qui convertit la ten-
+sion alternative de 230 ou 400V en tension continue de 48V pour alimenter les
+antennes et sont équipées de batteries d'appoint pour pallier à toute coupure de
+=== PAGE 17 ===
+courant. Quelque soit le type de RBS, le principe d’installation est le même.
+- Les Antennes, le nombre et le type d'antennes utilisées ainsi que leur position-
+nement dépendent beaucoup de la zone desservie.
+Ces antennes sont montées sur des supports très divers et peuvent être installées
+soit sur des structures ou façades existantes, soit sur des structures spéciales, soit
+sur une combinaison des deux.
+En effet la hauteur de placement de l'antenne est un élément critique : elle doit
+être suffisamment élevée pour offrir une couverture suffisante de la zone con-
+cernée mais pas trop pour éviter les interférences avec d’autres sites plus éloi-
+gnés. Les antennes sont regroupées en secteurs couvrant des directions précises
+(de un à quatre secteurs différenciés avec des angles de couvertures spécifiques).
+Les antennes sont :
+(cid:3)
+Soit des antennes omnidirectionnelles, c'est-à-dire qu'elles couvrent toutes
+les directions du plan horizontal ;
+(cid:3)
+Soit des antennes directionnelles qui couvrent un secteur du plan horizon-
+tal ou émettent dans une direction. Quelque soit le type d’antenne, le principe
+d’installation est le même.
+f) Mise en Service
+Apres avoir effectué l’installation physique des équipements, le site doit être in-
+tégré dans le réseau.
+Pour cela, l’ingénieur procède à l’opération de vérification.
+effectuant toutes les mesures possibles.
+- Mesures d’isolement et continuité des câbles;
+- Le test par étapes de la tension d’alimentation des équipements depuis la
+source jusqu’aux différentes charges.
+- Lancement du site (configuration et mise en service).
+1.4 Procédures de la Protection du Site
+a) La protection des personnes
+Les risques existent sur tous les lieux de travail. Il est donc essentiel de définir
+une stratégie pour en protéger le travailleur.
+Cette stratégie consistera à :
+- Identifier les risques ;
+- Evaluer les risques ;
+- Eliminer ces risques si possible ;
+- Réduire les conséquences des risques résiduels.
+Deux manières fondamentales sont recommandées pour protéger les personnes
+dans les sites.
+(cid:2)
+Protection individuelle : harnais ; longes ; protection auditive ; casque ;
+=== PAGE 18 ===
+chaussure ; vêtements.
+(cid:2)
+Protection collective : garde de corps ; échelle à crinoline ; filet ; balisage
+des pylônes.
+b) La protection des installations
+Les éléments de protection sont les câbles de mise à la terre, les piquets de terre,
+les paratonnerres, les rubans, les barrettes de coupures….
+La mise à la terre est un point très important. Les raisons d'une mise à la terre
+globale sont :
+(cid:2)
+Protection contre les coups de foudre avoisinants ;
+(cid:2)
+Evacuation de l'électricité statique dans les câbles et les équipements.
+Les dérivations de toutes les parties métalliques et notamment du cuivre des
+câbles coaxiaux résolvent le premier point. C'est pourquoi toutes ces connec-
+tions doivent être placées à chaque endroit où la foudre pourrait être modifiée ou
+court-circuité.
+Toutes les modifications de direction du chemin de câble sont acheminées vers
+la mise à la terre, ceci pour la structure des pylônes et les chemins de câbles. Les
+parafoudres sont installés pour éviter toute surtension au niveau de la BTS, s’il
+n'y a pas de parafoudre ou de mise à la terre bien réalisée dans les environs,
+alors il faut en créer un spécialement pour le site.
+Comme les antennes et les BTS génèrent beaucoup d'électricité statique et de
+parasites, il est nécessaire d'installer des mises à la terre spéciale, une mise à la
+terre doit être installée sur le bas du châssis de l'antenne dans certains cas.
+La terre de la BTS doit être correctement réalisée pour limiter les dégâts.
+=== PAGE 19 ===
+Chapitre II
+: Application au site Areeba de Kountiya (Ckry-082-C1)
+2.1 Choix du site
+Le Choix du site de kountiya par Areeba est commercial, il répond au besoin de
+- Description du site
+Kountia est l’un des quartiers de la commune de coyah. Il est situé le long de la
+route nationale non loin de Km 36, le site areeba Ckry-082-c1 se trouve à
+proximité de l’école primaire de kountiya. Le Propriétaire du terrain est El hadj
+Ousmane Sylla et le Survey du site a été réalisé par l’ingénieur Bilal Khayal
+d’Areeba.
+(cid:2)
+Accès au site
+Le site (CKY-082-C1) kountiya est situé à coté de l'école primaire de kountiya.
+la distance de 2 km, vous trouverez le site kountiya à votre gauche.
+(cid:2)
+Contacts et coordonnées du site
+Tableau 2.1 : Contact du site
+Code CKY -082-C1
+Nom Kountia
+Ville Conakry
+Adresse Kountia, Conakry
+Tableau 2.2 : Coordonnées du site
+Nom du site : Kountia
+Code du site : Ckry-082-C1
+Topologie du site : Type 7 (Hauteur 40m)
+Adresse du site : Kountia, Conakry
+Données GPS du site : N 09° 69’ 16, 0’’
+Nombre d’antennes du site : 3
+
+Nombre de MW
+2.2 Réalisation du site
+(cid:2)
+Les Travaux de Génie civil
+Les travaux de génie civil consistait à :
+- Tracer le plan d’implantation du site;
+- Exécuter la fouille des différentes réalisations;
+- Faire le dallage des surfaces;
+=== PAGE 20 ===
+- Construire des massifs du shelter et la clôture;
+- Réaliser le passage des gaines pour l’électricité et les câbles feeder;
+- Construction les cages ou hangars pour les équipements Outdoor.
+Fig 2.1 Plan du site de Kountiya
+Fig 2.2 Travaux de génie civil du site de Kountiya
+Recommandation 1
+- Respecter les dimensions de fouilles, le dosage des bétons, les mesures
+d’écartement des pieds du pylône ;
+- Utiliser le fer à béton et les matériaux indiqués dans la construction des
+dalles et des murs en dur.
+(cid:2)
+Montage du pylône
+=== PAGE 21 ===
+Hauban et haut de 40 m, les pieds sont été fixés à l’aide des tiges de scellement
+incorporés dans la fondation.
+Fig 2.3 Montage du pylône de Kountiya
+Recommandation 2
+- Respecter la mise à niveau des pieds d’encrage;
+- Monter et bien serrer les cornières et les traverses;
+- Fixer, ajuster et bien arrêter les éléments auto stables et haubanés;
+- Tendre bien la tension des câbles des haubans;
+- Peindre le pylône conformément aux normes recommandée;
+- Installer sur le pylône les éléments de protection (paratonnerre à tige, anti-
+chute, anti-montée, balise); les équipements de transmissions et de radios.
+(cid:2)
+Construction du shelter
+Le shelter encore appelé le cabinet des équipements, a été construit en fonc-
+tion des normes suivantes :
+- Il possède six pieds et chaque coté mesure 3,315m:
+- A l’extrême, les points de fixation des pieds sont distants de 3,235m tandis
+que les pieds au milieu sont fixés à 1,652m.
+=== PAGE 22 ===
+Fig 2.4 Construction du shelter de Kountiya
+Recommandation 3
+- Lors de la construction du shelter, l’ingénieur doit bien faire les étan-
+chéités afin d’éviter le suintement de l’eau de pluie et la fuite de frai-
+cheur à l’extérieur ;
+- Appliquer strictement les mesures indiquées pendant la construction du
+shelter;
+- Mettre correctement l’étanchéité sur les points de connexion afin
+d’empêcher l’eau de suinter sur les équipements;
+- Protéger le shelter et son contenu contre les décharges par une ceinture
+en ruban cuivreux relié à la terre;
+- Séparer complètement les câbles de signaux aux câbles électriques pen-
+dant l’installation des équipements à l’intérieur du shelter;
+- Assurer la protection des équipements par les câbles hertz reliés à la
+ceinture en ruban du shelter;
+- Eviter lors de l’installation de la RBS tout choc pouvant affecter les
+cartes.
+(cid:4)
+Fixation des supports et chemins de câbles
+Les supports et les chemins de câbles sont été disposés à l’intérieur du shelter
+comme suit :
+(cid:2)
+(cid:2)
+(cid:2)
+Distance entre les supports et le plafond du shelter = 30 cm.
+=== PAGE 23 ===
+Fig 2.5 Fixation des chemins de câbles
+(cid:4)
+Installation électrique et climatisation du shelter
+électrique mono et triphasé de 220/380 V.
+À l’intérieur du shelter, le coffret et les climatiseurs sont été fixés suivant les
+mesures :
+(cid:2)
+(cid:2)
+(cid:2)
+Distance (clim1 et l’angle du shelter) = 23cm;
+(cid:2)
+Distance (clim1 et clim2) = 41cm;
+(cid:2)
+Distance (clim1, clim2 et le socle) = 94 cm.
+Fig 2.6 Electrification et climatisation du shelter
+Le coffret utilise trois entités importantes pour alimenter et protéger les équi-
+pements dans le shelter :
+=== PAGE 24 ===
+(cid:2)
+Le Disjoncteur principal ou (MAINS) ;
+(cid:2)
+(cid:2)
+La Barrette de protection.
+Fig 2.7 Distribution du courant et protection du shelter
+Le courant a été distribué aux équipements conformément au tableau ci-
+dessous.
+Tableau 2.3 : Distribution du courant
+N° Phases/Neutres Equipements
+1 N RBS
+2 L1 RBS
+3 L2 RBS
+4 L3 RBS
+5 N Prise
+6 L4 Prise
+7 N Clim1
+8 L5 Clim1
+9 N Clim2
+10 L6 Clim2
+11 N Baie
+12 L7 Baie
+13 N Robot alarmes
+14 L8 Robot alarmes
+15 N Lampe réglette
+16 L9 Lampe réglette
+17 N Lampe dehors
+18 L10 Lampe dehors
+19 N Colin relais
+20 L11 Colin relais
+=== PAGE 25 ===
+21 N Incendie
+22 L12 Incendie
+23 N Détecte fumée
+24 L13 Détecte fumée
+25 N Détecte humidité
+26 L14 Détecte humidité
+(cid:4)
+Installation des Equipements télécoms
+(cid:3)
+La Radio station de base RBS 2206
+La RBS est un des équipements le plus important dans le site GMS, c’est le
+fournisseur par excellence du signal électromagnétique communément appelé
+‟ Réseau ’’.
+Elle est la station de base de transmissions entre les mobiles et le réseau, donc le
+premier élément électronique actif du réseau GSM vu par le mobile. Elle est
+l’interface entre le BSC (Contrôleur des Stations de Base) et les mobiles, elle
+reçoit des informations et donne des ordres aux mobiles qui les exécutent.
+Le modèle de RBS installé à kountiya est la RBS 2206,
+(cid:5)
+Description de la RBS 2206
+La RBS 2206 est un élément de la série des RBS 2000. C’est une station de
+base radio de 12 TRX pour les applications internes du réseau. Son gabarit peut
+couvrir la même superficie que son prédécesseur RBS 2202, mais elle a le
+double de la capacité de celle-ci. Elle a la couleur grise et pèse 250 kg, son châs-
+sis est de 12 kg.
+La RBS 2206 est une Station de Base de Transmission de haute capacité. Elle
+est utilisée pour les applications de multiplexage, de saut de fréquence, de chif-
+frement des trames, de codage et décodage, de modulation et de démodulation,
+Elle contient un maximum de 2 fois (6 TRX) appelés (dTRU), la RBS 2206
+est conçu pour être transportée en tant qu’armoire entièrement assemblée au
+site. Toutes les unités dans cette armoire sont facilement transportables, ce qui
+signifie qu’un ensemble de RBS 2206 peuvent être montées côte à côte toutes
+adossées au mur du shelter.
+La RBS 2206 peut prendre en charge les fonctions suivantes:
+CDU, la co-implantation (partage d'antenne) du système TDMA et CDMA, la
+transmission avec réutilisation de fréquences, le filtrage duplex, la régulation de
+la puissance dynamique, le cryptage / chiffrement.
+Elle exécute l’expansion par TG-synchronisation, le positionnement avec GPS
+/ LMU, la prise en charge de la configuration sur radio 800, 900, 1800Mhz, les
+interfaces de transport (T1 de 1,5 Mbit / s, 100 ohms avec synchronisation in-
+=== PAGE 26 ===
+s, 120 ohms avec PCM de synchronisation) et une large plage de puissance d'en-
+trée 120-250 V AC.
+(cid:5)
+Installation de la RBS 2206
+L’armoire de la RBS 2206 a le même gabarit que celle de la RBS 2202. Le châs-
+sis de base est utilisé comme maquette pour marquer de nouveaux trous. Si une
+RBS 2202 est en cours de remplacement par une RBS 2206, les trous de l'an-
+cienne armoire peuvent être utilisés pour l’installation de la nouvelle armoire.
+La distance recommandée entre le bâti et le chemin de câbles est de 250 mm.
+Pour une distance plus courte, le débit d'air est restreint. Pour rendre
+l’installation des câbles plus facile, il est recommandé de laisser un espace de
+Les armoires de RBS et BBS sont montées sur le plancher, et peuvent être ados-
+sées au mur, toutes debout sans contact physique les unes avec les autres.
+En cas d'extension, les armoires peuvent être positionnées vers la gauche ou
+vers la droite de l'armoire maitresse. Toutefois, l'extension vers la droite est re-
+commandée afin de suivre la norme réglementaire.
+Il est recommandé de laisser une distance de 1000 mm pour les travaux
+d’entretien entre les armoires qui se font face.
+Dans les zones à risque de tremblement de terre, l'espace entre le mur et les
+meubles est d’au moins 100 mm et, l’espace entre les armoires doit être de 150
+mm.
+Fig 2.8 La RBS 2206 et son installation
+=== PAGE 27 ===
+(cid:5)
+Composition de la RBS 2206
+(cid:2)
+Les composants modulaires ou hardware
+Le niveau de fonctionnement d’un équipement dépend strictement de ses unités
+modulaires fonctionnelles. Ainsi la RBS 2206 est composée des éléments sui-
+vants :
+ACCU = Unité de Connexion du Courant Alternatif
+L'ACCU assure la distribution, la connexion et déconnexion des tensions alter-
+natives entrant dans le bloc d'alimentation. La Connexion et déconnexion sont
+réalisées par l'interrupteur principal. L'unité contient également les modules de
+filtrage.
+Le CDU est l'interface entre les Unités de Transmission (dTRU) et les antennes.
+Tous les signaux sont filtrés avant l’émission et après la réception par l'intermé-
+diaire de filtres passe-bande. Il ya un maximum de trois CDU dans une RBS
+2206.
+Le CDU combine plusieurs signaux reçus des dTRUs et transmet aux antennes,
+il reçoit les signaux en provenance des antennes et distribue aux dTRUs. Le
+CDU est le matériel prêt à soutenir bord.
+Deux différents types de CDU sont utilisés par la RBS 2206 pouvant soutenir
+toutes les configurations:
+Le CDU-F, est une combinaison de filtre destiné à des solutions de haute capaci-
+té. Le CDU-G, peut être configuré pour la haute capacité de couverture. Il est un
+combineur qui peut être utilisé comme synthétiseur de saut de fréquences.
+CXU = Unité Commutation et de Configuration
+d'étendre ou de reconfigurer une armoire sans déplacer ou remplacer tous les
+câbles Rx. Les entrées et les sorties des câbles Rx connectées sur les dTRUs et
+de CDU sont placées dans des positions telles qu'elles minimisent la quantité de
+câbles pour la connexion des CXU, les dTRUs et les CDU. Le CXU est configu-
+ré au moyen d'un logiciel.
+DCCU = Unité de Connexion du courant continu (DC)
+Le DCCU gère le branchement et le débranchement, la distribution des tensions
+qui approvisionnent la RBS 2206. Le Branchement et débranchement sont effec-
+tués par un disjoncteur principal, l'unité contient également des filtres.
+DTRU = double Unités de Transmission
+La dTRU contient deux TRX pour la transmission radio. Il a un combineur inté-
+gré qui la possibilité de coupler deux signaux TX en un signal de sortie TX.
+DXU = Unité de Commutation de Distribution
+La DXU est l'unité de contrôle central de la RBS. Elle gère l'interface de la BSC,
+et elle recueille et transmet les alarmes. La DXU contrôle la puissance et l’état
+=== PAGE 28 ===
+de fonctionnement des équipements de la RBS. Elle a un disque dur amovible,
+qui peut remplacer sans faire recours à la BSC.
+La DXU fourni quatre connexions de lignes de transmission. Elle peut gérer les
+deux 2Mbits (E1) et 1,5 Mbit (T1) pour les lignes PCM. La DXU a le matériel
+qui peut supporter le système EDGE sur 12TRX.
+FCU = Fans Control Unit ou l’Unité de Contrôle des ventilateurs
+Le FCU contrôle les quatre ventilateurs qui sont le système de ventilation en ré-
+gulant leur vitesse de fonctionnement, le FCU est contrôle par la DXU.
+IDM = Internal Distribution Module ou le Module de Distribution Interne
+L’IDM est le panel de distribution interne de + 24 V continu entre les différents
+compartiments de la RBS 2206. Tous les circuits de distribution du courant dans
+l’armoire sont reliés à l’IDM.
+PSU = Power Supply Unit ou Unité du système d’alimentation
+Les PSUs sont de deux (2) groupes :
+Le PSU1 connecte le courant alternatif (AC) provenant du secteur à la RBS, il
+Le PSU2 connecte le courant continu (DC) de la baie d’énergie à la RBS,
+V, quelque soit le groupe utilisé, les modules de la RBS 2206 n’ont seulement
+besoin que de +24 V.
+(cid:2)
+Les interfaces
+Dans la RBS 2206, il existe deux (2) catégories d’interfaces :
+1. L’Interface de test
+L'interface de test pour la RBS2206 se trouve sur la face avant de l'unité DXU.
+Le port OMT est utilisé pour connecter l'outil d'opération et de maintenance
+(OMT) à la RBS. L’OMT peut également être effectué à distance par la BSC,
+qui envoie des signaux sur l'interface Abis.
+2. L’Interface d’opération
+L'interface homme machine (IHM) dans la RBS 2206 est basée sur les indica-
+teurs visuels et des boutons situés sur les unités de matériel dans l'armoire.
+Tableau 2.4 : Connexions RBS 2206
+Nom des Connexions Description Type de Connecteurs
+Connexion du feeder et
+CDU de l’injecteur Bias à Connecteur 7-16 femelle
+l’antenne
+=== PAGE 29 ===
+G 703 -4 Ligne de Transmission 4 15-pin femelle, D-sub
+ment externe
+Alarmes externes Entrée des alarmes ex- 37-pin femelle, D-sub
+ternes au DF
+ESB-1 ESB d’extension 15-pin femelle, D-sub
+ESB-2 ESB d’extension 15-pin femelle, D-sub
+Connecteur du câble op-
+FCU RD tique en provenance de Connecteur optique
+BBS
+Câble de Protection Câble de terre M8 pour M8 stud
+la Terre principale
+Point de connexion dis-
+ACCU 1- 4 joncteur principal à PSU- Cosse
+PSU-DC
+Recommandations 4
+- Placer tous les modules dans les différents compartiments ;
+- Connecter les cartes entre elles selon la configuration de l’opérateur ;
+- Relier les cartes à l’unité de commande par les câbles de con-
+nexion appropriés;
+- Brancher les câbles jumpers en provenance des câbles feeders à la RBS;
+- Assurer la protection par le câble hertz ;
+- Vérifier si toutes les connexions sont bien faites;
+- Etiqueter les câbles en indiquant leur départ et leur arrivée.
+(cid:3)
+La baie d’énergie BBS 2202
+La Baie est une grande armoire métallique, elle est climatisée pour conserver
+une température de fonctionnement constante .Une Baie est modulaire, elle con-
+tient des cartes redresseurs dont le nombre varie suivant les besoins en énergie
+de la RBS.
+L’armoire contient des batteries de secours qui sont utilisées pour alimenter le
+=== PAGE 30 ===
+site en cas de panne, ou de brèves interruptions dans la fourniture de l'alimenta-
+tion alternative du secteur (E.D.G) ou des groupes électrogènes. Cette armoire
+s’appelle BBS (Batteries Back-up System), celle utilisée à kountiya est la BBS
+2202.
+Son installation est identique à celle de la RBS 2206 (voir Fig 2.7 et Fig 2.8).
+Tableau 2.5 : Consommation d’énergie de la RBS 2206
+Tension d’alimentation
+RBS 2206
+Entièrement équipée
+de consommation
+(cid:3)
+Installation des équipements aériens
+A kountiya, le type d’antenne GSM utilisé est la KATHREIN 739 684
+(cid:5)
+Caractéristiques des antennes KATHREIN 739684
+Elles sont caractérisées par leur bande de fréquence 806-960 Mhz ; leur double
+polarisation (horizontale et verticale) et leur couverture qui dépend des réglages
+électrique et mécanique appelés tilts ; leur impédance et leur gain. Ces caracté-
+ristiques sont résumées dans le tableau ci-dessous.
+Tableau 2.6: Caractéristiques des antennes KATHREIN 739684/secteur
+KATHREIN 739 684
+Antenne Secteur 1 Secteur 2 Secteur 3
+Gamme de Fréquence 804-844Mhz 824-894Mhz 880-960Mhz
+Gain 14,5 dBi 14,7 dBi 15 dBi
+Lobes secondaires/ sec-
+14 dB 15 dB 15 dB
+teur de 0˚ - 30˚
+Impédance 50Ω 50Ω 50Ω
+=== PAGE 31 ===
+Fig 2.9 Diagramme de rayonnement des antennes KATHREIN 739684
+(cid:5)
+Installation des antennes KATHREIN 739684
+Pour installer ces antennes, les opérations d’armement, de connexion des jum-
+pers et de fixation de l’antenne au pylône sont été observées.
+L’armement de ces antennes a consisté a leurs fixé les crochets (Kits) par
+l’intermédiaire des écrous, des boulons M6 et M8.
+La connexion des jumpers a commencé par leur présentation à chacune des
+trois antennes, leurs serrés légèrement par la main puis par la clé, a protégé
+l’ensemble des connexions jumpers-antenne par la colle goudron et Scott.
+Fig 2.10 connexions et protection des antennes KATHEREIN 739684
+=== PAGE 32 ===
+Enfin, chacune des antennes a été attachée soigneusement puis envoyée au
+haut du pylône à travers une corde dont l’un des bouts est passé dans la gorge
+d’une poulie fixée au sommet du pylône.
+Fig 2.11 Fixation des antennes au pylône
+(cid:5)
+Installation des antennes FH
+A kountiya, sur la possibilité de quatre lignes de transmission se trouvant sur
+la RBS 2206, la liaison utilisée était de 2 Mbit/s sur chaque bond en émission
+et réception avec protection de 1+1.
+Les équipements FH étaient composés de :
+(cid:2)
+IDU : Indoor Unit ou modem ;
+(cid:2)
+DDF: Digital Distribution Frame ou Répartiteur de Distribution ;
+(cid:2)
+ODU: Outdoor Unit ou Radio ;
+(cid:2)
+Parabole : Tambour + élément rayonnant ;
+(cid:2)
+câble coaxial : Guide d’onde de liaison radio-modem.
+Fig 2.12 Equipements FH
+Les deux paraboles (émission-réception) sont été fixées respectivement sur le
+=== PAGE 33 ===
+Fig 2.13 Liaison kountiya-Lansanaya
+Recommandation 5
+- Assurer une bonne qualité de fixation des connecteurs aux câbles;
+- Disposer correctement les antennes GSM conformément aux secteurs in-
+diqués;
+- Ajuster les azimuts afin d’obtenir la bonne couverture ;
+- Installer soigneusement le châssis de station indoor Unity, la parabole et
+les unités de raccordement (câble de déport, le guide d’onde…)
+végétation, les bâtiments qui peuvent intercepter le faisceau pour entraîner
+des pertes.
+(cid:5)
+Le câble coaxial de type feeder et les connecteurs
+Pour relier la RBS 2206 aux antennes, on a utilisé les câbles coaxiaux Andrew
+de 7/8 pouces d’environ 2,2 cm et les câbles jumpers de 7/16 (1,1 cm).
+Fig 2.14 Les types de câble coaxial
+=== PAGE 34 ===
+Pour fixer les connecteurs aux feeders, les opérations ci-dessous sont été obser-
+vées :
+(cid:2)
+Dénuder le segment à connecter;
+(cid:2)
+Mesurer l’équivalent du connecteur dans le segment dénudé;
+(cid:2)
+Couper soigneusement le segment inutile par un coupe-câble;
+(cid:2)
+Nettoyer le segment à connecter par une brosse métallique fine ;
+(cid:2)
+Présenter le connecteur male au feeder, puis le connecteur femelle au
+male, ensuite serrer légèrement les deux connecteurs;
+(cid:2)
+Enfin serrer l’ensemble par des clés appropriées.
+Fig 2.15 Fixation des connecteurs aux câbles
+(cid:5)
+L’étiquetage
+Le site de kountiya a été étiqueté comme suit :
+(cid:2)
+CELL A
+(cid:6)
+élevé, c’est le secteur dont l’azimut est le plus proche du Nord (Az 0°) ;
+(cid:2)
+CELL B
+(cid:6)
+(cid:2)
+CELL C
+(cid:6)
+Pour repérer les différents éléments du site, il faut placer les étiquettes à des
+endroits ou la lecture est d’autant plus facile.
+Ces étiquettes contiennent des informations suivantes :
+« NO» ; longueur du câble « LC » signaux traversant les équipements Emission
+POL -45° ».
+=== PAGE 35 ===
+Fig 2.16 Etiquetage des câbles
+(cid:3)
+La Configuration du Site
+Cette opération permet d'établir la liaison en paramétrant les différentes unités
+de manière à ce qu’elles puissent communiquer entre elles, puis entre elles et le
+reste du réseau.
+(cid:2)
+La Configuration de la RBS
+Elle est effectuée à partir d'un logiciel appelé OMT (Operating and Maintenance
+Terminal ou Terminal d’opération et de maintenance).
+Installation de l'OMT
+L’Ingénieur doit connecter son Laptot contenant tous les paramètres sur la
+borne d'opération et de maintenance qui se trouve sur la RBS. Ainsi, le dialogue
+de configuration sera engagé entre l’Ingénieur et les machines.
+Exécution de la configuration
+Cette exécution ce fait de la manière suivante :
+o Installer les IDBs (Installation des Données de Base) selon la vue d'en-
+semble du système, elle permet d'exécuter la commande de l'installation IDB
+que l'OMT actionne dans la RBS ;
+o Créer le tableau de dialogue des IDBs, cette opération permet de savoir l'in-
+antennes du secteur.
+(cid:2)
+L’ingénieur connecte son laptot au modem de transmission et à l'aide d'un logi-
+ciel appelé MSM (Mini Link Services Management), il exécute la configuration
+du FH comme suit :
+o Tout d’abord, positionner la fréquence et la puissance pour visionner la liai-
+son RBS-BSC ;
+o Installer l’Accès Module (AM) ;
+o Enfin installer le trafic par la configuration des E1.
+=== PAGE 36 ===
+Exemple : Configuration des cellules
+Edit Site Configuration: default
+Name Kountiya
+Make Current
+Terminal ID 8a0
+Transmit Frequen-
+Receive Frequency 844 804
+MHz MHz
+cy Cell A
+Cell A
+Receive Frequency Transmit Frequen-
+894 824
+MHz MHz
+Cell B cy Cell B
+Receive Frequency Transmit Frequen-
+960 880
+MHz MHz
+Cell C cy Cell C
+RB Reed-Solomon
+20 RB FEC
+bytes
+Bytes
+Maritime LNB Power
+Off On Off On
+Global Spot
+Beam Configuration LNB Reference
+Off On
+Beam Beam
+Receive Spectral
+ODU Power
+In-
+Off On
+Inversion Off ternal External
+Transmit Spectral
+ODU Reference
+Off On Off On
+Inversion
+Transmit Power -12.0
+dbm
+(cid:3)
+Alimentation en énergie du site de kountiya
+Deux solutions sont utilisées pour alimenter le site de Kountia :
+- Une prévision de l’électricité conventionnelle (réseau électrique) ;
+Le site est raccordé à un système triphasé alternatif (220/380 V) du réseau élec-
+trique (E.D.G) via le coffret inverseur installé dans la niche du site ;
+- Un système hybride composé des Groupe Electrogène (GE) et l’E.D.G
+Le site est alimenté dans ce cas par l’un des deux systèmes réseau. En cas de
+coupure, les groupes électrogènes prennent le relais. Pour cela, un coffret inver-
+seur de source manuel et automatique est installé entre les groupes.
+Le type de générateurs installé à Kountia est le KIRLOSTAR DIESEL.
+Tableau 2.7: Caractéristiques de KIRLOSTAR DIESEL
+KIRLOSTAR MODEL 2R1040
+No. Série 2H.2031/0500147
+Type d’alternateur BCI.1844E1
+=== PAGE 37 ===
+No. Série Alternateur 05121928
+KVA 20
+Volts 380
+Nombre de Phases 3
+Fréquence (Hz) 50
+Facteur de puissance 0,8
+Les câbles de transport d’énergie des groupes sont connectés dans le panel
+ainsi, le panel envoi la résultante du courant vers le shelter pour l’alimentation
+des équipements. Ces câbles sont d’un diamètre de 4x4mm dont trois phases et
+un neutre, les câbles d’alarme et de commutation sont de diamètres très fins.
+groupe a une autonomie de 400 heures soit une prévision de 15 jours.
+Fig 2.17 Câblage des groupes électrogènes
+2.3 Protection des personnes et des installations
+(cid:5)
+Protection des personnes
+Pour protéger les personnes contre les risques de sécurité dans le site, chacune
+des taches d’installation effectuées doivent être soumises à une analyse
+d’évaluation de risques.
+A partir des observations du travail, de la connaissance des causes d'accidents,
+de dommages corporels et d'une expérience professionnelle, il faut énumérer les
+=== PAGE 38 ===
+actions qui pourraient tourner mal à chaque étape de l’installation.
+Dans le but d’identifier les risques, l'analyste du travail peut employer des ques-
+tions de ce type :
+Est-ce que une partie du corps du travailleur peut se faire happer dans des
+éléments de machine ?
+Les outils, les machines ou le matériel présentent-ils des risques ?
+Le travailleur peut-il entrer en contact de manière malencontreuse avec des
+objets ?
+Le travailleur peut-il glisser, trébucher ou tomber ?
+Le travailleur peut-il souffrir des contraintes de manutention ?
+L'éclairage pose-t-il un problème ?
+Les conditions atmosphériques peuvent-elles affecter la sécurité ?
+Existe-t-il un risque de rayonnement nocif ?
+Tableau 2.8: Liste des dangers
+No Dangers Exemples
+Tomber d'une certaine hauteur, au travers
+01 Chute
+d'un toit fragile…
+02 Glissade conditions atmosphériques, de l'encombre-
+ment…
+Se retrouver « enfermé » sur une toiture suite
+par oubli
+Effondrement du plancher suite à la traversée
+07 Effondrement d'une personne ou à la pose d'un équipement,
+structure des ancrages temporaires…
+Basculement d'un élément du bâtiment ou
+08 Basculement
+suite à la manutention d'équipements
+Risques électriques de toute nature suite au
+travail sur la baie radio, à l'utilisation d'outil-
+09 Electricité
+nance du groupe électrogène
+Mouvements de Présence de machineries d'ascenseur, utilisa-
+pièces
+Présence d'obstacles en toiture ou en façade
+19 Obstacles pouvant affecter le déplacement sur ces sur-
+faces
+=== PAGE 39 ===
+Manutention des Manutention manuelle des charges (en géné-
+
+charges ral)
+Chute d'objets divers (équipements, outil-
+21 Chute d'objet
+lages, matériaux…)
+Radiation (non ioni- Effets des ondes électromagnétiques
+
+sante)
+Prendre toutes les précautions nécessaires avant d’effectuer une action ;
+Porter les matériels de sécurité (tenue, chaussures, gants, lunettes, casque,
+ceinture…) ;
+Eviter le transport de tout matériel lourd par le corps physique ;
+Eviter la présence dans le champ de rayonnement proche des antennes en
+fonctionnement.
+(cid:5)
+Protection des installations
+Pour protéger les installations contre le courant des décharges électriques qui
+sont dans l’ordre de kilovolts et le courant résiduel, il faut réaliser une bonne
+mise à la terre pour les équipements.
+L’écoulement d’un courant de terre s’effectue à travers les résistances de con-
+tact qui se subdivisent elles-mêmes en une multitude de résistances constituées
+par les éléments de contact de particules du sol.
+Au-delà d’une certaine distance le nombre de résistances de contact tend vers
+l’infini et la résistance équivalente devient pratiquement nulle, la limite de la
+zone d’influence.
+Pour bien fonctionner, une prise de terre doit présenter une résistance faible et
+maintenir un gradient de potentiel également faible dans son voisinage. Ces
+conditions impliquent que deux éléments vont directement influer sur la résis-
+La résistance d’une mise à la terre sera donc fonction de trois éléments :
+1. La résistivité du sol ;
+2. La longueur du conducteur ;
+3. Le diamètre du conducteur.
+Chaque équipement dans le site doit être relié à la mise à la terre générale
+comme indiqué sur la figure ci-dessous.
+=== PAGE 40 ===
+Fig 2.18 Connexion des équipements à la terre
+Fig 2.19 Quelques terres de kountiya
+=== PAGE 41 ===
+Conclusion
+A l'heure actuelle les réseaux GSM ne cessent d'évoluer afin d'assurer une quali-
+té de couverture toujours plus importante. La couverture du réseau est assurée
+par la multiplication des stations de base RBS.
+Rappelons qu'une RBS peut couvrir environ 0-5 km de zone en ville et 0-35 km
+de zone en campagne. Cela donne un aperçu du coût et du temps nécessaires
+pour couvrir le territoire national.
+La mise en place d'un réseau GSM nécessite de l’espoir pour des abonnés et re-
+présente un investissement considérable pour des opérateurs. C’est ainsi que ce
+guide fut élaboré pour servir de canevas à l’installation de l’infrastructure du
+réseau GMS afin d’améliorer significativement la qualité de services.
+l’installateur de mieux installer le site, mais il ne règle pas en soit l’ensemble
+des problèmes techniques que peut avoir une infrastructure GSM.
+Malgré l’effort fournit dans l’élaboration de ce mémoire à la recherche des solu-
+tions afin d’améliorer quantitativement la qualité de services, d’autres problèmes
+ont échappé à notre maitrise.
+Au nombre de ces problèmes citons par exemple, la dégradation du niveau du
+signal pendant le temps de la pluie, la variation soudaine de certains paramètres
+du réseau…Ces phénomènes affectent dangereusement la qualité de services
+dont leur maitrise fera l’objet d’autres projets études.
+Dans les installations de sites le respect des différentes recommandations indi-
+quées et l’application rigoureuse des normes définies, contribuent à améliorer
+nécessairement la qualité de services.

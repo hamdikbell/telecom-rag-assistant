@@ -1,0 +1,821 @@
+document_id      : doc_020
+nom_fichier      : Brochure maintenance réseau 5G — VIAVI.pdf
+titre_document   : Solutions d'installation et de maintenance de réseau 5G
+type_document    : Consigne de maintenance
+domaine          : Maintenance 5G
+format_original  : PDF
+date_version     : Non renseignée
+nb_pages         : 30
+pages_avec_texte : 29
+pages_vides      : 1
+qualite          : bonne
+remarques        : 1 page(s) vide(s) détectée(s)
+============================================================
+=== PAGE 1 ===
+VIAVI Solutions
+Brochure
+Solutions
+d’installation et
+de maintenance
+de réseau 5G
+United In Possibility
+=== PAGE 2 ===
+
+=== PAGE 3 ===
+Contenu
+Les réseaux 5G exigent une nouvelle approche Outils dédiés à la maintenance et
+des tests et des mesures 4 à l’optimisation des réseaux 5G 14
+Maintenance de la fibre optique ...........................................................................17
+Module OTDR OneAdvisor ..................................................................................17
+Vérification de l’accès radio .....................................................................................18
+Outils dédiés à l’installation et à la mise en service des
+Module d’analyse de spectre OneAdvisor ....................................................18
+réseaux 5G 6
+Analyse d’interférences 5G TDD ...........................................................................19
+OneAdvisor 800 - Outil d’installation et de maintenance
+d’antenne-relais .........................................................................................................8 OneAdvisor RTSA....................................................................................................20
+Inspection des connecteurs optiques ....................................................................9 Analyse d’interférences .........................................................................................21
+Microscope FiberChek P5000i ............................................................................9 Analyseur d’interférences OneAdvisor 800 .................................................21
+Inspection des connecteurs optiques ..................................................................10 Analyse d’interférence RFoCPRI .......................................................................22
+Sidewinder et instruments optiques portables ..........................................10 Indicateur de puissance du signal reçu (RSSI) ............................................22
+Test des coaxiaux par balayage ..............................................................................11 Enregistrement et relecture de spectre ........................................................23
+Installation des câbles et antennes .......................................................................11 Spectre à balayage par porte temporelle ....................................................23
+OneAdvisor 800 - Module d’analyse de câbles et Localisateur d’interférence .................................................................................24
+d’antennes (CAA) ......................................................................................................11
+Chasse aux interférences .....................................................................................24
+Alignement d’antenne ................................................................................................12
+Analyse de signal .........................................................................................................25
+RF Vision......................................................................................................................12
+Cartographie 5G ......................................................................................................26
+Analyse EMF .............................................................................................................26
+Procédures de tests automatiques StrataSyncTM 27
+=== PAGE 4 ===
+Les réseaux
+5G exigent une
+nouvelle approche
+des tests et des
+mesures
+4 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 5 ===
+Table des matières
+Alors que la 5G entre dans une phase de déploiement en masse, les Outils pour tous les groupes de travail
+ingénieurs, techniciens et installateurs de terrain ont désormais besoin
+dédiés à la 5G, du laboratoire au terrain,
+d’outils spécialisés pour surmonter les innombrables défis propres aux
+en passant par l’assurance
+déploiements de réseaux 5G. Le déploiement de la 5G impose des mises
+à niveau sur l’ensemble du réseau (notamment pour l’infrastructure de
+fibre optique jusqu’aux radios 5G NR). Qui plus est, la construction et
+VALIDATION, VÉRIFICATION ET VISIBILITÉ 5G PAR VIAVI
+l’installation d’antennes-relais 5G s’accompagnent de leur lot d’exigences
+propres et nouvelles. VALIDATION VÉRIFICATION VISIBILITÉ
+Du fait de l’ampleur massive des réseaux 5G, même les fournisseurs les Validation sur le terrain Assurance et automatisation
+Validation en laboratoire Activation de service
+mieux préparés devront améliorer leurs opérations de déploiement et
+Plateforme Phase 1 : Phase 2 : Phase 3 :
+de maintenance en regroupant leurs ressources pour aider à gérer les NITRO Laboratoire Du laboratoire Terrain Du terrain à l’assurance Assurance
+Validation de au terrain Essais de terrain, Garantir, optimiser,
+technologie et activation, mise monétiser
+dépenses opérationnelles, mais également répondre aux exigences de
+d’expérience à l’échelle
+test et d’automatisation les plus strictes. Institutions de recherche
+Fabricants d’équipements pour réseaux
+Les méthodes d’activation de service traditionnelles et manuelles ne
+Fournisseurs de services
+suffiront pas pour déployer efficacement un réseau 5G en perpétuelle
+évolution. L’automatisation de l’activation de service et de la gestion
+des performances est essentielle à la réussite du déploiement, de la TM500 ONT-600 CellAdvisor 5G MTS-5800 MTS-2000 NITRO Mobile
+Simulation de Tests de réseaux Tests de Inspection et Inspection et Assurance et analyses
+l’expérience optiques performance de certification des certification des convergées
+maintenance et de la monétisation du réseau 5G. Les solutions de test utilisateur réseaux d’accès connecteurs connecteurs
+radio (RAN) optiques optiques NITRO Mobile |
+de la 5G de VIAVI prennent en charge toutes les facettes du réseau 5G, Localisation intelligente
+du laboratoire au terrain en passant par l’assurance.
+TeraVM RANtoCORE OneAdvisor 800 3Z RF Vision FUSION OTU-8000/ONMSi
+Émulation Test de Installation Alignement Activation de Surveillance de la
+d’applications simulation de d’antennes-relais d’antenne service et gestion fibre optique
+réseau de bout des performances
+en bout virtuelles
+1457.900.0523
+5 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 6 ===
+Outils dédiés
+à l’installation et
+à la mise en service
+des réseaux 5G
+6 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 7 ===
+Table des matières
+Les installations de nouvelles radios, d’infrastructures optiques
+et d’antennes constituent des tâches essentielles durant la phase
+d’installation. Comme le marché fait actuellement face à une pénurie des
+techniciens expérimentés et que de multiples technologies sont en jeu, la 1 ACCEPTEZ LE TICKET D’INTERVENTION
+principale difficulté pendant cette phase sera de constituer des équipes
+de travail et de leur fournir les outils appropriés pour effectuer leur
+VIAVI StrataSync
+travail rapidement, avec précision et de manière cohérente.
+L’installation d’une antenne-relais exige des techniciens qu’ils suivent 2 TESTEZ AVANT DE GRIMPER
+une approche normalisée afin d’effectuer une série de tests permettant
+de garantir que tout l’équipement répond bien aux spécifications. 3 TESTEZ EN INTERVENTION
+En fonction des méthodes et procédures spécifiées par le fournisseur,
+ces tests peuvent inclure des tests de réseaux optiques ou coaxiaux, des
+4 TESTEZ AVANT DE PARTIR
+tests de balayage, des analyses de câbles et d’antennes, des tests de
+connecteurs optiques, des alignements d’antennes, et bien plus encore.
+5 VIAVI MOBILE TECH
+VIAVI propose une solution complète pour l’installation et la mise en
+service d’antennes-relais, tandis que l’automatisation des procédures de
+VIAVI StrataSync
+test (TPA) de VIAVI vous simplifie la tâche de bout en bout. Disponible
+sur tous les instruments VIAVI dédiés au déploiement d’antennes-relais,
+la TPA permet aux techniciens débutants de produire systématiquement 6 ENVOYEZ LES RAPPORTS DE
+FIN D’INTERVENTION
+des résultats de qualité en supprimant les approximations et en
+rationalisant le workflow.
+DOMAINE DE TEST DE LA FIBRE
+MESURES RF ET CÂBLES COAX
+ONEADVISOR 800
+RF VISION
+1456.900.0523
+7 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 8 ===
+Table des matières
+OneAdvisor 800 - Outil d’installation et
+de maintenance d’antenne-relais
+Principaux avantages
+y Un outil à l’efficacité accrue.
+L’outil OneAdvisor Wireless™ 800 de VIAVI a été intelligemment conçu
+Il remplace de multiples outils indépendants (OTDR, CAA,
+pour les techniciens installant ou mettant à niveau des antennes-relais. microscope d’inspection de fibre).
+OneAdvisor 800 permet une mise en service du site simple, rapide y Une couverture plus large.
+Il couvre tous les types de liaisons radio (LTE et 5G) et toutes
+et précise grâce à des capacités de tests multiples et à une TPA
+les topologies (macro cells, small cells, C-RAN et/ou DAS).
+harmonisant les tâches composées de courtes séquences de tests
+y Un outil évolutif.
+exécutées en appuyant simplement sur un bouton. Ses composants de tests modulaires permettent de faire
+évoluer la plateforme OneAdvisor à mesure que s’étendent
+OneAdvisor 800 combine inspection des connecteurs optiques, mesures les responsabilités de l’équipe en matière de tests.
+de puissance optique, réflectométrie optique, analyses de câbles et
+d’antennes, CPRI, SFPCheck et alignement d’antennes. Il permet ainsi
+une installation facile, rapide et économique, car les techniciens de
+terrain bénéficient systématiquement d’une assistance intégrée, d’une
+configuration automatique, de résultats de réussite/échec et d’un
+Avantages de l’automatisation des processus de test
+rapport unique pour une finalisation efficace, sur chaque site. y Une plus grande précision.
+Les plans de test sont suivis en conformité absolue avec
+les spécifications du fournisseur de services, avec des
+mesures précises.
+y Harmonisation.
+Les processus de test et les workflows sont définis de manière
+centrale et envoyés aux instruments de test, éliminant la
+variabilité propre aux procédures manuelles, et engendrant
+ainsi des résultats cohérents et reproductibles, quel que soit le
+niveau d’expérience ou de compétence du technicien.
+y Réduction des coûts de formation.
+La formation se focalise sur le processus de test lui-même,
+plus simple et plus rapide à apprendre, plutôt que sur les
+informations techniques qui sont généralement longues et
+pénibles à retenir pour les nouveaux techniciens.
+y Vitesse.
+Le logiciel de gestion des tests Job Manager évite au
+technicien de perdre un temps précieux à tenter de se rappeler
+quels tests réaliser et comment.
+8 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 9 ===
+Table des matières Table des matières
+Inspection des connecteurs optiques
+Avantages
+Les détériorations de signal au sein des systèmes optiques sont le plus souvent
+y Quel que soit le niveau de connaissance du technicien en fibre
+causées par des connecteurs ou surfaces optiques sales. En effet, ces connecteurs
+optique, il peut inspecter et certifier la qualité des connecteurs
+peuvent très facilement être contaminés lorsqu’ils se trouvent dans une antenne- optiques à l’aide de la simple pression d’un bouton.
+relais extérieure exposée au vent. Pour obtenir des mesures de perte d’insertion y La performance de la couche physique du réseau est garantie
+et de retour acceptables, la première étape consiste à inspecter les connecteurs grâce à des connecteurs optiques certifiés conformes aux
+dernières normes.
+optiques à l’aide d’un microscope pour fibres optiques.
+y Des tests rapides, faciles et objectifs.
+Microscope FiberChek P5000i y Affichage des résultats sur les plateformes de test VIAVI ou sur
+tablette/smartphone.
+Plusieurs microscopes VIAVI sont compatibles avec OneAdvisor 800, notamment
+y L’inspection des connecteurs optiques, une bonne pratique
+le modèle P5000i et le microscope FiberChek. Le P5000i se connecte à indispensable à intégrer aux procédures de travail.
+OneAdvisor 800 par USB et permet de certifier facilement et rapidement que
+toutes les connexions du réseau mobile sont propres.
+Le microscope FiberChek constitue une solution portable tout-en-un sur
+laquelle les techniciens peuvent compter pour couvrir tous les besoins actuels Caractéristiques principales du microscope FiberChek
+en inspection des fibres optiques à l’aide d’un appareil entièrement autonome y Écran tactile intégré avec affichage de la vue des
+et portatif. Avec des fonctionnalités intégrées comme l’affichage d’images, la connecteurs optiques.
+mise au point automatique, l’analyse réussite/échec, le stockage et le rappel y Centrage automatique/mise au point automatique.
+des résultats, le microscope FiberChek automatise entièrement le processus y Analyse intégrée des connecteurs optiques.
+d’inspection et garantit rapidité et précision. Qu’il soit utilisé seul ou connecté y Profils de recette sélectionnables par l’utilisateur.
+à OneAdvisor 800, le microscope FiberChek est l’outil de mesure optique y Stockage des résultats sur l’équipement ; exportation
+également possible.
+indispensable pour les techniciens qui souhaitent inspecter efficacement tous les
+y Connexions Wi-Fi et USB.
+connecteurs optiques.
+Caractéristiques principales du P5000i
+y Des profils de conformité paramétrables par l’utilisateur
+permettent de baser la certification sur n’importe quels
+critères de recette.
+y Inclut le logiciel FiberChekPRO™ pour l’analyse et la création
+de rapports depuis un PC/ordinateur portable.
+y Centrage automatique de l’image optique.
+y Double grossissement.
+y Compatible avec les tablettes/smartphones Android™ via
+l’application FiberChekMOBILE (disponible sur Google Play),
+il permet d’inspecter et de certifier les connecteurs optiques,
+directement à partir de l’appareil mobile.
+9 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 10 ===
+Table des matières
+Inspection des connecteurs optiques
+Avec la 5G, les mises à niveau et les installations d’antennes-relais sont Principaux avantages
+devenues plus complexes et les tâches effectuées par les techniciens y Inspection entièrement autonome des connecteurs
+multifibres.
+diffèrent fortement de celles qu’ils effectuaient pour la 3G et la 4G.
+y Processus d’inspection automatisé.
+Avec la technologie de fibre à l’antenne (FTTA), au lieu d’une paire
+y Garantie que le connecteur optique offre une qualité
+de fibres optiques unique connectée à une radio, de multiples fibres
+répondant aux attentes du client.
+optiques sont concernées, ce qui implique de multiples connexions
+y Tests rapides et précis avec affichage automatique des
+à la radio, ainsi qu’un multiplexage par longueur d’onde (WDM) plus
+résultats d’une simple pression sur un bouton.
+important. Des outils d’installation, de vérification et de maintenance y Accès facile à tous les connecteurs optiques où qu’ils
+différents sont donc requis. se trouvent.
+L’inspection et le nettoyage des connecteurs optiques restent quant
+à eux nécessaires durant la phase de construction d’un site. Alors que des
+connecteurs multifibres infiltrent désormais les antennes-relais, les outils
+d’inspection des connecteurs optiques doivent être mis à niveau.
+Caractéristiques principales
+Sidewinder et instruments optiques portables
+y Écran tactile intégré.
+VIAVI Sidewinder, avec source optique et photomètre MPO (Multi-fiber
+y Affichage du connecteur optique en temps réel.
+Push On), simplifie la vérification des connecteurs et des lignes optiques.
+y Centrage automatique, mise au point automatique,
+De même, pour les topologies C-RAN ou xWDM, les photomètres OCC-55
+balayage/défilement automatique.
+et OCC-56 et les modules COSA-4055 et OCC-4056 permettent de y Analyse intégrée des connecteurs optiques.
+réaliser des vérifications efficaces des trajets de chaque longueur d’onde. y Indicateurs sonores de résultats de réussite/échec.
+y Profils de recette sélectionnables par l’utilisateur.
+y Autonomie sur batterie d’une journée.
+y Critères de recette intégrés conformes aux normes du
+secteur (CEI-61300-3-35).
+10 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 11 ===
+Table des matières Table des matières
+Test des coaxiaux par balayage
+Les sites sur lesquels des connecteurs coaxiaux sont toujours utilisés, et en particulier les Avantages
+sites à bande FR1, exigent encore des tests par balayage. Comme l’échelle de déploiement y Simplifie le test par balayage de l’ensemble
+augmente elle aussi, les résultats de tous ces tests doivent être générés de manière plus antenne et coaxiaux (feeder) en suivant les
+efficace. OneAdvisor 800 répond à tous les besoins de test de coaxiaux par balayage des méthodes guidées pas à pas.
+sites cellulaires. y Tests de réflexion de câbles et d’antennes,
+distance au défaut (DTF) et perte de câble.
+Installation des câbles et antennes
+y Génération de rapports fiables et automatisés
+La performance d’une antenne-relais dépend de la qualité de l’installation des câbles et utilisant la solution TPA.
+de l’antenne. Le système peut subir des pertes supplémentaires en raison de nombreux y Réduction du temps de test par l’affichage
+facteurs tels qu’une rupture de câble, une mauvaise fixation des connecteurs, de l’humidité simultané de deux mesures.
+ou une mauvaise épissure de connecteur sur n’importe quelle partie de l’antenne ou de la y Architecture modulaire réduisant les coûts et les
+ligne de transmission. Ces problèmes peuvent tous entraîner un dépassement du budget exigences en matière de formation.
+de lien sur l’antenne-relais et résulter en une rétention d’appel dégradée, un faible débit
+de données et un taux élevé d’échec d’accès. La réalisation d’un test de balayage du câble
+lors de la phase d’installation est donc aussi essentielle que la mise en place de la chaîne
+antennaire.
+OneAdvisor 800 - Module d’analyse de câbles et d’antennes (CAA) Caractéristiques principales
+Le testeur OneAdvisor 800 de VIAVI équipé du module d’analyse de câbles et d’antennes y Détection de la dégradation du signal au fil du
+temps grâce à la superposition de traces.
+guide le technicien afin qu’il effectue un test par balayage pour confirmer la bonne
+intégration du système et la performance de l’antenne. L’interface utilisateur graphique, y Affichage double et onglets multiples
+permettant des mesures rapides et efficaces.
+très simple à utiliser, fournit des résultats de réussite/échec intuitifs et identifie
+instantanément les problèmes pour permettre à un technicien de déterminer sans effort y Analyse réussite/échec intuitive vous informant
+instantanément de tout problème.
+si l’installation est ou non conforme aux spécifications de performance exigées.
+y Source RF CW intégrée.
+y Calibrage plus rapide et facile avec EZ-Cal™.
+y Automatisation des processus de test et
+rapports consolidés avec CAA Check et
+Job Manager.
+11 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 12 ===
+Table des matières
+Alignement d’antenne
+Comment s’assurer que la couverture RF répond aux exigences de conception pour Avantages
+une zone géographique donnée ? Comment s’assurer également que les antennes sont y Permet un alignement précis des antennes
+correctement orientées et inclinées et qu’il n’y a pas d’obstacle ? Les méthodes manuelles directionnelles (antennes panneau, faisceaux
+hertziens et cylindriques 5G).
+utilisant un compas pour vérifier l’alignement de l’antenne ne sont ni précises, ni efficaces.
+y Génère des rapports de visée directe fiables
+Pour un alignement précis, les installateurs doivent être équipés d’un outil d’alignement
+et automatisés.
+d’antenne efficace et fiable.
+y Fait correspondre l’alignement de l’antenne
+RF Vision avec la planification RF.
+RF Vision permet aux techniciens d’effectuer un alignement d’antennes en suivant les y Maximise la qualité de la voix et le trafic des
+données.
+spécifications de conception RF. Avec RF Vision, les techniciens d’antennes produisent
+y Améliore les KPI (Key Performance Indicators)
+des rapports de visée directe à chaque alignement. Grâce à la technologie GNSS à double
+et le débit des données utilisateur.
+fréquence, RF Vision effectue des mesures satellites à deux reprises, pour une précision
+y Réduit la perte de clientèle.
+et une rapidité accrues, même dans des environnements urbains très chargés. Pouvoir
+générer un rapport sécurisé sans devoir effectuer de post-traitement des données y Réduit les dépenses d’exploitation.
+constitue un avantage clé. Le rapport inclut les coordonnées cibles et les données
+de mesure d’alignement finales, les identifiants de secteur du site, le géocodage, la
+géolocalisation, l’horodatage et une photo de validation de la visée directe.
+Caractéristiques principales
+y Caméra intégrée.
+y Alignement avec réalité augmentée affichant
+le centre d’une cible.
+y Technologie de double fréquence.
+y Écran tactile 5 pouces résistant aux impacts.
+y Application mobile pour partager les rapports
+de visée directe.
+y Étanchéité, conception robuste.
+12 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 13 ===
+Table des matières Table des matières
+13 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 14 ===
+Outils dédiés à
+la maintenance
+et à l’optimisation
+de la 5G
+14 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 15 ===
+Table des matières
+Solution VIAVI autour de l’antenne
+FiberChek Inspection et certification des connecteurs optiques Alignement d’antenne 3Z RF Vision
+• OTDR
+• Perte de câble
+• Test de canal optique
+• Mesure de la puissance optique
+• VFL
+Tests de câbles et d’antennes
+OneAdvisor 800 (CAA)
+• Perte de retour/DTF
+P5000i - Microscope/ • Gain/perte d’insertion
+Sonde d’inspection Internet • TOS
+OneAdvisor 800
+FiberChek Sidewinder (modules CAA et OTDR)
+OCC-4056C
+OneAdvisor 800 Wireless
+Vérification de
+l’accès radio
+• Analyse de spectre
+temps-réel
+• Analyse d’interférence
+RFoCPRI
+Module OTDR • Enregistrement et OneAdvisor 800 Wireless
+relecture de spectre (cartographie 5G)
+• Spectre à balayage par
+porte temporelle
+(Gated Sweep)
+• Chasse aux
+interférences
+• Analyse de signal
+OneAdvisor 800 (OTDR) P au ro to cé m d a u t r i e q s u d e e s S te tr s a t t s a SyncTM • • A C n ar a t l o y g se ra E p M hi F e 5G In L t o e g r i f c e i r e e l n E c a e g A le d E v y is e o r
+VIAVI StrataSync activé
+• Résultats de tests et rapports
+• Configuration d’outils
+• Gestion des licences
+• Gestion des actifs
+Fibre optique Câble coaxial Interface RF Small Cell Cellule Macro Wi-Fi
+1455.900.0523
+15 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 16 ===
+Table des matières
+La maintenance de la 5G sur le terrain peut impliquer de OneAdvisor 800 peut être équipé pour effectuer les tâches de
+travailler sur des sous-systèmes et dans des situations variés maintenance suivantes :
+faisant notamment intervenir la couche P hysique : fibre
+1. Maintenance et caractérisation de la couche physique de la fibre
+optique et chaîne antennaire, les interférences, la performance
+optique à l’aide d’un module de réflectométrie optique (OTDR)
+radio et/ou les problèmes de configuration radio.
+2. Analyse de la chaîne antennaire à l’aide d’un module CAA
+Une performance d’antenne-relais optimale dépend de la qualité
+3. Tests sur l’air (OTA) à l’aide d’un module d’analyse de spectre
+de l’installation. Cela signifie que tous les câbles, connecteurs,
+épissures, radios, antennes et autres composants associés à la 4. RFoCPRI, détection d’intermodulation passive (PIM) et tests
+chaîne antennaire doivent avoir été rigoureusement testés et d’interférence
+répondre aux spécifications. Néanmoins, avec le temps et les
+changements environnementaux, les composants de terrain
+peuvent se détériorer. Lorsque cela se produit, la performance
+peut se dégrader et entraîner l’insatisfaction des clients et
+des pertes de revenus. La maintenance des antennes-relais
+est essentielle pour tous les fournisseurs de services. Elle est
+indispensable pour se prémunir contre les mauvaises expériences
+utilisateur et la perte de clients.
+Afin de maintenir les dépenses opérationnelles au minimum,
+les fournisseurs de services et leurs partenaires ont besoin
+de solutions de test efficaces et simples d’utilisation,
+capables d’identifier rapidement et de manière cohérente
+les problèmes de performance du réseau. VIAVI collabore
+étroitement avec les fournisseurs de services afin de relever
+ce défi. Cette collaboration a ainsi mené au développement
+de l’outil d’installation et de maintenance d’antenne-relais
+OneAdvisor 800. Avec OneAdvisor 800 équipé du module
+approprié, les techniciens peuvent facilement vérifier et
+investiguer n’importe quelle anomalie de service de la 5G.
+16 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 17 ===
+Table des matières Table des matières
+Maintenance de la fibre optique
+Avantages
+Une performance optique optimale est essentielle pour fournir un service 5G de qualité.
+y Détection automatique des macro-courbures.
+Un fibroscope valide l’hygiène de base des connecteurs optiques d’une antenne-relais.
+y Tableau récapitulatif des résultats avec analyse
+Une fois que le technicien a confirmé que les connecteurs optiques sont propres, la
+réussite/échec.
+caractérisation de la fibre optique peut être effectuée pour identifier la cause à l’origine
+y Analyse OTDR bidirectionnelle.
+d’un problème de performance.
+y Application Smart Link Mapper (SLM) pour une
+Module OTDR OneAdvisor visualisation du lien fibre optique sous forme
+schématique.
+En utilisant le module OTDR approprié et OneAdvisor 800 pour le type d’application
+y SmartAcq effectue simultanément une acquisition
+spécifique (par exemple, xWDM, PON, etc.), le technicien peut réaliser ces tests essentiels.
+à impulsion courte et longue pour une meilleure
+y Affaiblissement : l’affaiblissement mesure la perte de puissance optique le long du lien fiabilité des mesures.
+optique. La perte optique du lien est causée par l’atténuation de la fibre optique et par
+les connecteurs et les épissures. Des connecteurs sales, endommagés ou mal connectés
+sont les causes les plus communes d’une perte optique excessive sur la liaison. Une
+pression, une courbure excessive, un serrage ou un pliage de la fibre optique constituent Caractéristiques principales
+souvent des sources de problèmes. y Dynamique jusqu’à 45 dB et 256 000 points
+d’acquisition.
+y Perte de retour optique (ORL) : l’ORL est le rapport entre les niveaux de puissance
+y Module Quad, combinaisons monomode/
+optique réfléchie et transmise pour la liaison de fibre de bout en bout. Les plus grands
+multimode 850, 1 300, 1 310, 1 550 nm.
+contributeurs de puissance optique réfléchie sont les connecteurs. Un dépassement des
+y Modules à deux/trois longueurs d’onde parmi les
+limites ORL peut engendrer des erreurs de données, augmenter le bruit du système et
+suivantes : 1 310 / 1 550 / 1 625 nm.
+peut parfois endommager les émetteurs dans des environnements à puissance élevée.
+y Module OTDR DWDM réglable aux longueurs
+y OTDR : les tests d’OTDR constituent le seul moyen de caractériser et de localiser d’onde ITU-T G.694.1.
+n’importe quel élément d’un lien fibre optique comme les connecteurs optiques, les y Source optique non modulée (CW) intégrée
+et seuils de réussite/échec pour normes de
+épissures, les contraintes et les ruptures. Les tests des liaisons fibre optique à l’aide d’un
+photomètre TIA/CEI.
+réflectomètre optique permettent également de documenter le système en vue de
+y Détection instantanée de trafic en cas de
+vérifications ultérieures.
+connexion à un connecteur optique en temps réel
+(sauf sur le port filtré).
+y Identification des types de fibre optique UIT (G65x
+A, B, C et D).
+y Conformité à la norme CEI 61280-4-1 via un
+contrôleur modal externe.
+y Compatible avec les logiciels applicatifs optiques
+intelligents pour SLM, FTTA-SLM et FTTH-SLM.
+17 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 18 ===
+Table des matières
+Vérification de l’accès radio
+Lorsqu’un problème de performance réseau est identifié, la première Module d’analyse de spectre OneAdvisor
+étape de la résolution du problème consiste à réaliser une analyse des
+OneAdvisor 800 équipé du module d’analyse de spectre est une solution
+alarmes, des indicateurs de performances (Key Performance Indicators,
+de test RF couvrant une gamme de tests RF complète :
+ou KPI) et des journaux du système de prise en charge opérationnelle
+(OSS). Le technicien est ainsi en mesure de déterminer si le problème est y Analyse de spectre temps-réel.
+dû à une défaillance d’équipement ou à un problème de configuration.
+y Analyse d’interférences.
+Si ces deux possibilités sont écartées, les soupçons se portent ensuite
+y Analyse de signal LTE FDD/TDD, avec synchronisation, délai
+sur un problème de terrain, potentiellement lié à une interférence ou
+et mappage de couverture de service.
+à une condition ayant affecté l’environnement RF de l’antenne-relais
+concernée. y Analyse EMF.
+En général, un ingénieur RF et/ou un technicien d’antenne se rend sur y Analyse de signal 5G, avec synchronisation, délai et mappage
+le site sur lequel le problème de performance a été observé. Lorsque de couverture de service.
+l’analyse des KPI (Key Performance indicator) indique que le problème
+n’est peut-être lié qu’à un seul site cellulaire, l’ingénieur peut réaliser
+certains tests en utilisant un analyseur de spectre au niveau de
+l’antenne-relais concernée. L’objectif de ces tests est d’aider à isoler la
+source du problème.
+OneAdvisor 800 de VIAVI offre une grande variété de modules et
+d’options permettant de diagnostiquer et de résoudre les problèmes
+provenant de chacune de ces sources.
+18 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 19 ===
+Table des matières Table des matières
+Analyse d’interférences 5G TDD
+Les signaux 5G TDD jouent un rôle important, car de larges fragments
+de spectre sont disponibles en bande moyenne (3 GHz à 7 GHz) et en
+fréquences d’onde millimétrique (24 GHz à 52 GHz), des fréquences qui
+ne prennent en charge que les communications basées sur TDD. Dans
+le schéma TDD, les signaux descendants DL et montants UL utilisent la
+même fréquence, mais se voient attribuer des créneaux de transmission
+et de réception différents. Dans ce scénario, l’identification d’un signal
+d’interférence est extrêmement difficile lorsque la station de base
+transmet le signal DL. Pour surmonter ce problème, une fonctionnalité
+de balayage par porte temporelle (Gated Sweep) qui ne mesure le signal
+que durant la période de transmission UL est utilisée. Le balayage par
+porte temporelle (Gated Sweep) est essentiel pour isoler les interférences
+pendant le créneau UL. Cependant, la 5G NR introduit des configurations
+de trame basées sur des symboles plutôt que sur des slots et l’allocation
+de délais change, la numérologie en 5G allant de 71 µs (SCS 15K Hz) à 4,46
+µs (SCS 240 KHz).
+La fonction de spectre sécurisé automatique TDD (TAGS) du
+module OneAdvisor 800 peut résoudre ce problème. Elle détecte
+automatiquement la configuration de trame 5G en identifiant la
+périodicité de trame et les symboles alloués pour les transmissions
+ascendantes, flexibles et descendantes. Elle effectue ensuite une analyse
+de spectre avec persistance ou de spectrogramme efficace en évaluant la
+présence d’interférences.
+19 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 20 ===
+Table des matières
+OneAdvisor 800 RTSA
+L’analyse de spectre en temps réel (RTSA) du OneAdvisor 800 fournit
+des mesures de spectre avec persistance avec un haut taux de
+rafraîchissement et permet ainsi une visibilité complète des signaux
+intermittents pour une caractérisation rapide et précise des signaux radio.
+De plus, elle identifie les signaux d’interférence intermittents grâce à ses
+mesures de spectrogramme 2D et 3D qui caractérisent les signaux en
+termes de puissance, de fréquence et de temps.
+L’outil OneAdvisor 800 RTSA est idéal pour caractériser des signaux ayant
+différents profils de communication dans le domaine temporel, comme
+les transmissions en duplex par séparation temporelle (TDD). Un même
+canal de fréquence alloue ici différents créneaux aux signaux de liaisons
+montante et descendante, ce qui est le cas des porteuses 5G au-delà
+de 3GHz. Cette fonction permet également d’identifier la présence et
+l’emplacement des signaux du faisceau directif 5G (ce que l’on appelle
+aussi block des signaux de synchronisation , ou SSB), grâce à sa bande
+passante d’analyse instantanée de 100 MHz.
+20 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 21 ===
+Table des matières Table des matières
+Analyse d’interférences
+Le spectre radio (plage de fréquence de 3 kHz jusqu’à 300 GHz) est une ressource limitée
+et la prolifération des applications et services sans fil a renforcé la nécessité d’utiliser de
+Principales fonctions de mesure d’analyse
+plus en plus de spectre RF. À mesure que le nombre d’émetteurs radio ajoutés au système
+des interférences :
+RF augmente, le potentiel d’interférences RF augmente lui aussi.
+y Analyse d’interférence RFoCPRI.
+Les interférences de fréquences radio caractérisent l’effet d’une énergie non désirée due
+y Indicateur de puissance du signal reçu (RSSI).
+à une émission, radiation, conduction ou induction, ou à une combinaison de ces dernières,
+affectant la réception au sein d’un système de communication radio. Elles se manifestent y Enregistrement et relecture de spectre.
+par une dégradation des performances, des interprétations erronées ou des pertes y Spectre sécurisé automatique TDD (TAGS).
+d’informations qui auraient pu être reçues en l’absence de cette énergie non désirée.
+y Spectre à balayage par porte temporelle
+Pour activer la 5G, des sections de spectre nouvelles et beaucoup plus importantes sont (Gated Sweep).
+mises à disposition dans les plages de fréquence moyennes et d’onde millimétrique. Bien
+y Localisateur d’interférence.
+que la probabilité d’interférences soit relativement faible du fait de la caractéristique
+y Chasse aux interférences.
+du spectre et de l’utilisation des bandes moyennes et d’onde millimétrique, des
+interférences peuvent se produire en l’absence de planification, d’installation et d’activités
+de maintenance de réseau appropriées. Afin de garantir une stratégie de prévention
+rigoureuse, il faut bien comprendre les causes, les caractéristiques et les effets des
+interférences, de même que la façon de les identifier et de les atténuer.
+Analyseur d’interférences OneAdvisor 800
+Les fonctions d’analyse des interférences de OneAdvisor 800
+offrent les techniques de mesure les plus complètes
+pour identifier, caractériser et localiser efficacement les
+signaux interférents.
+21 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 22 ===
+Table des matières
+Analyse d’interférence RFoCPRI Indicateur de puissance du signal reçu (RSSI)
+La technologie RFoCPRI réalise des mesures RF par le biais du fronthaul Le RSSI mesure de multiples signaux à un moment donné (jusqu’à
+de la fibre optique, qui est la liaison entre les unités de bande de base et 6 signaux simultanément) et évalue les variations de niveau de puissance
+les têtes radio distantes (RRH). La RFoCPRI vérifie les signaux de contrôle des signaux d’interférence au fil du temps.
+et extrait les données RF (IQ) transmises entre la BBU et la radio, depuis
+Il est possible de définir des limites de puissance pour les mesures RSSI
+le sol, sans avoir besoin de grimper en haut du pylône.
+grâce à des alarmes audibles dont le volume augmente chaque fois qu’un
+L’avantage clé de la technologie RFoCPRI est sa capacité à surveiller et signal dépasse la ligne de seuil définie.
+analyser les signaux des liaisons montantes (appareils mobiles), et à
+détecter l’intermodulation passive (PIM), exactement tels que reçus par
+l’antenne-relais.
+22 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 23 ===
+Table des matières Table des matières
+Enregistrement et relecture de spectre Spectre à balayage par porte temporelle (Gated Sweep)
+Le spectre peut être enregistré et relu pour identifier les signaux L’analyse des interférences dans les signaux TDD exige une technique de
+d’interférence intermittents. Les mesures de spectre enregistrées peuvent mesure différente de celle de l’analyse de spectre conventionnelle, car
+être relues en mode spectre, spectrogramme ou RSSI, et des lignes de les signaux des liaisons montantes et descendantes sont transmis sur la
+seuil peuvent être établies pour créer des référents de défaillance lorsque même fréquence, mais lors de créneaux temporels différents.
+les signaux les dépassent.
+Le module OneAdvisor 800 fournit des spectres à balayage par porte
+Le module OneAdvisor 800 affiche de manière claire les référents temporelle (Gated Sweep) simples ou doubles et parvient à mesurer
+de défaillance sur la trace temporelle, pour un accès rapide durant efficacement le spectre uniquement pendant les créneaux affectés à la
+la relecture. transmission de la liaison montante.
+23 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 24 ===
+Table des matières
+Localisateur d’interférence Chasse aux interférences
+Le localisateur d’interférence est un algorithme de triangulation Le logiciel InterferenceAdvisorTM de VIAVI est un outil de localisation
+automatique qui utilise les coordonnées GPS pour localiser d’interférences RF entièrement automatisé. Facile à configurer et à utiliser, il
+la source de l’interférence en se basant sur trois points de permet à un ingénieur RF d’identifier et de localiser une source d’interférence en
+référence de mesure. Le localisateur d’interférence calcule quelques heures seulement. Il lui suffit de suivre les instructions vocales d’une
+automatiquement les emplacements des interférences en application courante de style cartographie sur une tablette Android.
+utilisant une zone inscrite ou circonscrite basée sur les points
+Le logiciel InterferenceAdvisor communique avec le module OneAdvisor 800
+d’intersection mesurés.
+pour collecter des mesures de puissance RF (pic, RSSI, canal). Il crée une carte
+thermique de puissance lors d’un test de parcours et détecte automatiquement
+la zone d’incidence présentant la plus grande présence d’interférences. Il
+offre ainsi au technicien des instructions de navigations en option jusqu’à
+l’emplacement détecté de l’interférence.
+Hotspot
+InterferenceAdvisor
+Wi-Fi
+(système
+GPS Entrée RF d’exploitation
+Android)
+OneAdvisor 800
+Mesures de spectre
+24 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 25 ===
+Table des matières Table des matières
+Analyse de signal
+Une analyse détaillée du signal radio est nécessaire afin d’isoler les
+anomalies observées sur le terrain. Avec OneAdvisor 800, les ingénieurs
+La fonction d’analyse du signal radio sur l’air (OTA)
+peuvent rapidement analyser les signaux radio afin de valider les
+de OneAdvisor 800 mesure ce qui suit :
+paramètres et les signaux des réseaux LTE et 5G. Un bon RSSI facilite
+y Canaux de contrôle radio LTE : Analyse MIMO.
+l’identification de la présence d’un signal fort. Cependant, l’identification
+y Scanner d’ID radio LTE : Dominance PCI.
+des imperfections au niveau d’un canal, du PCI, d’une antenne ou du
+beam (faisceau directif) aide à isoler le problème. y Agrégation de porteuses LTE : Évaluation de qualité d’agrégation
+de porteuses (LTE CC 5x, MIMO 4x et LAA).
+Par exemple, l’agrégation de porteuses (CA) est la méthode grâce
+y Scanner de porteuses 5G : Agrégation de porteuses (toute bande,
+à laquelle les réseaux LTE et 5G-NR peuvent offrir un débit plus élevé.
+toute bande passante de canal).
+Mais dans le cas d’un débit cellulaire faible, comment le technicien
+y Disponibilité du beam (faisceau directif) 5G : Beams disponibles et
+peut-il isoler le problème de CA ? Dans un tel scénario, un test clé
+indicateur de qualité.
+consiste à analyser simultanément la performance de chaque porteuse
+y Vérification de la synchronisation et du délai 5G d’une radio, et
+individuelle et à déterminer si les porteuses sont réellement corrélées
+vérification de la synchronisation de la phase d’antenne-relais
+de manière à offrir une véritable expérience d’agrégation de porteuses. du réseau.
+OneAdvisor 800 permet aux ingénieurs de réaliser cette analyse afin de
+montrer comment les différentes porteuses se comportent au sein d’un
+signal agrégé.
+Un autre exemple de recherche de panne consiste à analyser le bloc de
+signaux de synchronisation (SBB) pour les réseaux 5G NR. Le SBB porte
+le signal de synchronisation primaire (PSS), le signal de synchronisation
+secondaire (SSS) et le canal de diffusion physique (PBCH). Le SSB est
+utilisé par les appareils des utilisateurs et CPE (téléphones, modems, etc.)
+dans le cadre de l’acquisition de réseau. Globalement, le SSB transmet
+les différents signaux de référence qui permettent aux appareils des
+utilisateurs de se lier au réseau. C’est pourquoi, lors de l’installation et
+de la mise en service d’une nouvelle antenne-relais 5G-NR, l’une des
+premières étapes consiste à vérifier que le SSB transmet correctement.
+Si ce n’est pas le cas, les appareils ne pourront pas se connecter au
+réseau. Une fois de plus, avec OneAdvisor 800, l’ingénieur peut effectuer
+cette tâche de manière efficace.
+25 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 26 ===
+Table des matières
+Cartographie 5G Analyse EMF
+La cartographie 5G donne une bonne idée de la zone de couverture Les radios déployées dans les antennes-relais doivent se conformer aux
+du réseau 5G NR au niveau du PCI et du beam, et elle identifie le normes d’émissions de champ électromagnétique (EMF) d’après des seuils
+serveur dominant. définis par les agences et régulateurs gouvernementaux responsables de
+la santé et de la sécurité publiques.
+OneAdvisor 800 avec fonction d’analyse de spectre EMF mesure la
+puissance de radiation dans une bande de fréquence définie en intégrant
+toute la puissance reçue durant une période de test configurable, de 1 à
+60 minutes. L’analyse de spectre EMF s’applique à la plupart des signaux
+RF, en particulier pour les signaux cellulaires avec duplex par séparation
+de fréquence (FDD). L’analyse de spectre EMF peut être réalisée à l’aide
+d’une antenne isotrope en effectuant une mesure de puissance à 3 axes
+avec OneAdvisor ou bien avec une antenne directionnelle.
+26 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 27 ===
+Table des matières Table des matières
+Procédures de tests automatiques Pour les fournisseurs de services, les équipementiers et les sous-traitants/
+installateurs, la meilleure stratégie pour résoudre les problèmes de
+StrataSyncTM
+délai de mise sur le marché causés et de qualité de réseau est d’utiliser
+Pour véritablement répondre au besoin d’un haut débit mobile (eMBB) des solutions de test, de validation et d’optimisation efficaces et
+amélioré, les fournisseurs de services doivent effectuer deux actions automatisées. Les objectifs pour les trois segments du marché diffèrent
+essentielles : déployer la fibre optique et ajouter des antennes-relais, en et sont directement liés à leur rôle au sein de l’écosystème 5G : les
+particulier dans la bande C et en ondes millimétriques. fournisseurs de services souhaitent activer et entretenir leurs réseaux
+facilement et avec un faible coût opérationnel, les sous-traitants
+Pour connecter un grand nombre de sites en ligne, les méthodes de
+souhaitent être payés rapidement et éviter les interventions multiples,
+déploiement traditionnelles ne suffiront pas. Trouver des techniciens
+et les équipementiers souhaitent une recette réussie du premier coup.
+expérimentés pour installer, optimiser et gérer un réseau complexe coûte
+Grâce à une automatisation des processus de test (TPA) cohérente,
+de plus en plus cher aux fournisseurs de services et à leurs partenaires.
+reproductible et harmonisée, chacun d’eux pourra poursuivre son
+Pour demeurer compétitifs, les fournisseurs de services doivent trouver évolution et sa croissance propres.
+les ressources, les outils et les solutions de gestion adaptés à l’évolution
+La TPA permet à toutes les parties prenantes du marché de déployer
+des réseaux mobiles. Il en va de même pour les fabricants d’équipements
+la 5G en toute confiance, c’est-à-dire avec l’assurance de disposer d’un
+pour réseaux (NEM) et de l’armée de sous-traitants qui les aident
+rendement de production plus élevé pour les fabricants, de solutions
+à déployer, activer et entretenir les réseaux. Dans un monde idéal,
+permettant à des techniciens débutants de fournir des résultats de
+toutes les installations sont bien réalisées, la construction et la mise en
+test de niveau expert et de clôturer les projets du premier coup et
+service sont « plug-and-play », sans qu’il soit nécessaire de tester les systématiquement, et de solutions de surveillance et d’assurance
+composants du réseau ou les câbles qui les relient. exploitant l’apprentissage machine pour prévoir avec précision les
+problèmes de réseau futurs et les défaillances. Tout se rejoint pour
+Pourtant, dans le monde réel, les problèmes suivants se posent
+produire un réseau 5G offrant une véritable fiabilité de service aux
+souvent :
+clients de la 5G, tout en restant abordable pour les parties prenantes
+y Des composants défectueux ou endommagés durant le processus
+de cet écosystème.
+d’installation.
+y Des installateurs n’ayant pas reçu la formation adéquate et/ou
+manquant d’expérience.
+y Des pressions pour atteindre des quotas quotidiens irréalistes qui VIAVI travaille en étroite collaboration avec des leaders du
+induisent des erreurs humaines ou poussent les équipes à prendre des marché afin de développer des solutions de test de plus en
+raccourcis, voire à ne pas réaliser certains tests. plus automatisées (telles que StrataSync) qui aident :
+y Des procédures de déploiement extrêmement complexes et presque y les fournisseurs de services à activer et maintenir leurs réseaux
+impossibles à suivre. facilement ;
+y les sous-traitants à être payés rapidement et les NEM à réussir
+la recette du site du premier coup.
+27 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 28 ===
+Table des matières
+StrataSync : une meilleure manière d’effectuer les tests
+Les processus de test traditionnels comprennent de nombreuses tâches manuelles et produisent des piles de rapports papier. À chaque
+étape, il existe un risque qu’un technicien ne suive pas toutes les étapes manuelles dans l’ordre préétabli par les spécifications.
+La manière à l’ancienne
+Tâches manuelles | Résultats manquant de cohérence | Ressources gaspillées
+Nommer et organiser
+correctement chaque
+rapport de test
+Transférer les
+spécifications des
+Mémoriser la façon
+documents papier
+d’effectuer chaque test et
+vers l’instrument
+les paramètres à utiliser
+Configurer
+correctement
+Se souvenir de la
+chaque test
+séquence de tests et
+s’assurer que rien n’a été
+oublié pour éviter les
+interventions multiples
+En savoir plus sur StrataSync et la suite complète de solutions dédiées à la 5G de VIAVI sur https://www.viavisolutions.fr/5G
+28 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 29 ===
+Table des matières Table des matières
+La suite d’automatisation des procédures de test StrataSync™ est un module logiciel de VIAVI qui vous permet de fournir des procédures de
+planification de test aux techniciens afin de simplifier et d’automatiser les tests. Associé à StrataSync JobManager, l’outil d’installation et de
+maintenance d’antenne-relais OneAdvisor 800 harmonise le processus de test complet pour que le technicien puisse suivre un workflow cohérent
+et effectuer son travail de manière rapide et sûre à chaque fois.
+La bonne manière : avec StrataSync
+Tâches automatisées | Résultats cohérents | Productivité élevée
+Définition de tâche et attribution :
+Synchronisation des tâches attribuées aux
+instruments pour éviter les manipulations
+manuelles, les pertes de tickets de tâches
+et les envois d’équipes de maintenance
+mal préparés.
+Mise en œuvre d’une procédure de test :
+Les modes opératoires sont directement
+transférés sur l’instrument pour que les
+techniciens suivent le processus de test
+étape par étape, tout en effectuant les
+tests appropriés.
+Rapports en temps réel avec stockage
+des données de test :
+Collecte automatique et assemblage des
+rapports de test et des KPI pour une recette
+du réseau et une résolution des problèmes
+plus rapides.
+Gestion des tests sous forme
+d’ensembles :
+Évite les inventaires d’e-mails et les outils
+de test perdus, tout en limitant l’achat
+excessif d’outils.
+En savoir plus sur StrataSync et la suite complète de solutions dédiées à la 5G de VIAVI sur https://www.viavisolutions.fr/5G
+29 Solution d’installation et de maintenance de réseau 5G
+=== PAGE 30 ===
+Contactez-nous +1 844 GO VIAVI © 2023 VIAVI Solutions Inc.
+(+1 844 468 4284) Les spécifications et descriptions du produit
++33 1 30 81 50 50 figurant dans ce document sont sujettes à
+modifications sans préavis.
+Pour contacter le bureau VIAVI le plus proche, 5g-installation-maintenance-etc-br-xpf-nse-fr
+rendez-vous sur viavisolutions.fr/contact 30193262 902 0523
+viavisolutions.fr

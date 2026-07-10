@@ -1,0 +1,74 @@
+document_id       : doc_009
+nom_fichier       : Fiche OTDR — comprendre la réflectométrie.pdf
+titre_document    : Comprendre la réflectométrie OTDR
+date_version      : Non renseignée
+type_document     : Fiche méthode
+domaine           : Métrologie Optique
+statut            : Retenu
+nb_pages          : 1
+qualite_extraction : bonne
+qualite_nettoyage : satisfaisant
+nb_mots           : 714
+reduction_pct     : 54.3%
+============================================================
+=== PAGE 1 ===
+Comprendre la réflectométrie optique (OTDR)
+Diodes laser
+Schéma fonctionnel
+Analyse de trace réflectométrique
+Le réflectomètre optique Photodiode
+(OTDR) injecte une impulsion 2 Détecteur
+l'atténuation et la réflexion totale
+de la fibre ainsi que mesurer et
+localiser la perte et la réflectance Perte Couple deux fibres de manière
+de chaque « événement » sur mécanique et crée un pic réflectif.
+la fibre. Réflectance : 7 Épissure mécanique
+Perte d’insertion : > 0,5 dB Aligne deux fibres de manière
+(Perte = 0,2 dB avec un très bon connecteur) mécanique à l’aide d’un assemblage La plage dynamique détermine la
+Que mesure un réflectomètre ? qui les maintient en position. longueur de fibre optique observable
+liaisons fibre optique, à partir d’une seule des extrémités de la fibre.
+Lorsque ça se produit, les échos apparaissent Le niveau d’injection fait référence au
+Atténuation (également nommée perte de la fibre optique) souvent après la fin de la fibre. 6 Gain niveau de puissance auquel le réflec-
+Exprimée en dB ou dB/km, l’atténuation représente la perte Réflectance : plus faible que la source de l’écho Un gain d’épissure apparaît après tomètre injecte la lumière dans la
+ou le taux de perte entre deux points le long de la fibre. Perte d’insertion : aucune la soudure de deux fibres ayant fibre optique testée.
+des coefficients de rétrodiffusion
+Perte d'un événement Gain différents. De mauvaises conditions d’émission,
+La différence entre un niveau de puissance optique avant et après Réflectance : aucune 9 Fin de fibre se traduisant par de faibles niveaux
+un événement, exprimé en dB. Perte d’insertion : faible gain d’injection, sont la raison principale
+La proportion de puissance réfléchie par rapport à la puissance reçue au Perte Bruit L'événement « Fin de fibre » indique où
+niveau d’un événement, exprimée sous forme d'une valeur négative en dB. 1 550 nm se termine la fibre (extrémité ou cassure).
+La macro courbure est causée par une La réflexion de fin de fibre dépend du type Applications Smart Link
+Perte par réflexion optique (ORL) Perte 1 310 nm contrainte physique sur la fibre optique. de connecteur ou de son environnement si Mapper (SLM)
+Proportion de puissance réfléchie par rapport à la puissance émise sur une La perte due à la courbure augmente avec la fibre est cassée.
+liaison ou système optique, exprimé sous forme d'une valeur positive en dB. la longueur d’onde. La distinction entre une Réflectance : L’application optique intelligente SLM
+de deux longueurs d’onde différentes. • APC à l’air : ~ –45 dB techniciens en mettant la réflectomé-
+Réflectance : aucune (en général) 0,19 dB/km Perte d’insertion : importante (en général) trie optique à la portée de tous. La
+Perte d’insertion : varie avec la longueur d’onde vue SmartLink affiche chaque événe-
+Comment configurer les principaux réglages du réflectomètre ment détecté sous la forme d’une
+icône. Les utilisateurs ont donc accès
+Largeur d’impulsion à un aperçu de la liaison complète
+La largeur d’impulsion contrôle la quantité de lumière injectée dans une sous la forme d’un schéma. Les traces
+zones mortes courtes mais limite la plage dynamique.
+0,33 dB/km
+Un événement est caché
+Une impulsion longue permet une grande plage dynamique mais avec Bobine amorce
+Temps d’acquisition au-delà de la zone morte générée zone, ADZ) est la distance minimale après un
+que la longueur de la zone morte et apparaissent fibres de manière thermique.
+Index de réfraction (IoR) comme un seul événement. La zone morte Réflectance : aucune
+d’événement
+1,5 dB
+Une analyse bidirectionnelle est utilisée pour
+minimiser les disparités possibles en mesurant la Pente Coupleur Un événement est caché Ici les événements sont moins Bruit
+seul événement. La zone morte
+OTU-8000 pour ONMSi
+Plateformes portables de test optique
+MTS-6000A & MTS-8000 km
+Bobine amorce Liaison fibre optique
+
+1 Paire de Macro- Paire de Épissure par Épissure par Épissure Paire de Extrémité de la
+Réflectomètres optiques SmartOTDR, Smart Link Mapper - SLM - une Connecteur d'entrée connecteurs courbure connecteurs fusion fusion mécanique connecteurs fibre optique
+MTS-2000 & MTS-4000 vue simplifiée de la liaison
+optique à l'aide d'icônes
+Pour de plus amples informations, consultez viavisolutions.fr ISATEL Electronic AG Tel. +41 (0)41 748 50 50
+Hinterbergstrasse 9 info@isatel.ch
+© 2020 VIAVI Solutions Inc. Les spécifications et descriptions du produit figurant dans ce document sont sujettes à modifications sans préavis. otdr-po-fop-tm-fr 30186057 904 0320 6330 Cham www.isatel.ch

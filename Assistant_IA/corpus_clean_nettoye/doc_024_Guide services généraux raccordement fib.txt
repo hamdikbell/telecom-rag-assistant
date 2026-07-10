@@ -1,0 +1,1163 @@
+document_id       : doc_024
+nom_fichier       : Guide services généraux raccordement fibre — ARCEP 2018.pdf
+titre_document    : Fascicule complémentaire - Guide fibre
+date_version      : 2018
+type_document     : Document d'exploitation
+domaine           : Exploitation FTTH
+statut            : Retenu
+nb_pages          : 40
+qualite_extraction : bonne
+qualite_nettoyage : peu_de_bruit
+nb_mots           : 8121
+reduction_pct     : 3.3%
+============================================================
+=== PAGE 1 ===
+NOUVELLE VERSION
+2 0 18
+FASCICULE COMPLÉMENTAIRE* - 2018
+Raccordement des services généraux
+à un réseau en fibre optique mutualisé
+dans les constructions neuves
+=== PAGE 2 ===
+(*) Les chapitres traités dans ce fascicule sont complémentaires à ceux précédemment développés dans les guides pratiques :
+« Installation d’un réseau en fibre optique dans les constructions neuves à usage d’habitation ou à usage mixte » (2016) et
+« Raccordement et câblage des locaux individuels neufs, maisons individuelles ou locaux professionnels à un réseau en fibre optique »
+(2017). Ainsi, les réponses aux questions relevant du cadre juridique, de l’adduction, du local technique, de la formation et des
+prérequis à la réception se retrouvent dans les guides pratiques déjà publiés.
+=== PAGE 3 ===
+PRÉFACE
+« Chasser le diable des une régulation moins intrusive s’appuyant sur les
+détails pour favoriser la espaces de débats et d’échanges entre acteurs
+migration vers la fibre » institutionnels et économiques.
+Le chantier de la fibre Rien d’étonnant, dès lors, que l’Arcep soutienne les
+progresse rapidement. Près travaux d’Objectif Fibre en participant à ses ateliers
+étaient raccordables au des guides sur son site internet.
+FttH au début de l’été
+2018, un tiers de plus qu’au Dans le cas de la fibre, l’enjeu est d’autant plus
+début de l’été 2017. Si elle ne peut que s’en réjouir, important que cette technologie va rapidement
+l’Arcep appelle aussi de ses vœux l’accélération des constituer l’infrastructure de référence des
+déploiements. La fibre est en effet essentielle pour services fixes à l’instar du réseau cuivre jusqu’à
+répondre à l’appétence croissante des utilisateurs, aujourd’hui. Les industriels proposent ainsi déjà des
+en demande de débits toujours plus importants. solutions modernisées s’appuyant sur ces nouvelles
+technologies dans le cas par exemple de la
+Pour mener à bien cette accélération sans numérisation de la téléphonie fixe : elle s’accompagne
+dégrader la qualité et l’interopérabilité des réseaux, de la migration des technologies historiques telles
+l’application d’un cadre juridique et de règles que le RTC vers des technologies plus modernes (voix
+économiques pertinentes n’est pas suffisante. Il est à large bande). Cela est encore plus vrai dans les
+aussi essentiel de définir des « bonnes pratiques » territoires qui bénéficieront du statut de « zone fibrée »
+partagées par l’ensemble du secteur. L’efficacité car ils verront l’érection des premiers immeubles
+de la régulation suppose en effet de savoir ajuster neufs sans lignes téléphoniques « en cuivre ».
+et articuler des grands principes de base et des
+règles plus concrètes d’architecture des réseaux. Il reste pourtant des derniers freins à la migration
+Loin de répondre à la tentation d’un contrôle de l’ensemble des services de communications
+technocratique, le souci d’entrer dans les détails électroniques fixes du cuivre vers la fibre. Des
+opérationnels est la condition sine qua non pour solutions restaient notamment à inventer pour
+assurer l’interconnexion et l’accès réciproques des assurer le transfert des accès dits « techniques »
+opérateurs à leurs réseaux. que sont les téléalarmes, les lignes d’urgence des
+ascenseurs, vidéosurveillance, etc. et en tirer toutes
+C’est à une telle articulation que contribue la les conséquences en matière de pré-équipement
+plateforme Objectif Fibre, en réunissant les parties des immeubles neufs. En effet, jusqu’à présent, il
+prenantes pour définir des « bonnes pratiques » n’existait pas de consensus technique sur la manière
+communes. La diversité des acteurs impliqués de réaliser une telle bascule.
+(industriels, opérateurs, utilisateurs) permet d’assurer
+la pertinence des solutions et propositions techniques Avec ce fascicule, les professionnels de l’immobilier
+qui y sont définies tout comme elle contribue à trouveront pour la première fois un mode d’emploi
+favoriser leur partage et leur diffusion. pour que le pré-équipement des immeubles en FttH
+réponde non seulement aux besoins de connectivité
+Face à la complexité des technologies et à la des habitants mais également à ceux du bâtiment,
+multitude des acteurs, la plupart des régulateurs, avec l’assurance de pouvoir réaliser des accès
+et l’Arcep n’échappe pas à la règle, s’éloigne de « techniques » sur fibre.
+formes d’intervention sur le marché trop volontariste
+en jouant davantage sur le registre de l’arbitre. Il ne Pierre-Jean Benghozi
+s’agit pas d’organiser un laissez-faire où les normes Professeur à l’Ecole polytechnique
+et cadres d’action émergeraient spontanément des Membre du Collège de ARCEP
+interactions entre acteurs. Il s’agit plutôt de favoriser
+=== PAGE 4 ===
+TABLE DES MATIÈRES
+#1 INTRODUCTION p 5
+#1.1 PREAMBULE p6
+#1.2 PRINCIPES GENERAUX p6
+#1.3 ENJEUX p6
+#1.4 DE QUOI PARLE-T-ON ? p7
+#1.5 ORGANISATION GENERALE DES SERVICES DANS L’IMMEUBLE p8
+#1.5.1 LE COFFRET D’INTERFACE DES SERVICES AVEC LE RÉSEAU FttH P9
+#1.5.2 LA COLONNE DE COMMUNICATION : PRINCIPE DIMENSIONNEMENT P10
+#2 INGENIERIES REQUISES p 13
+#2.1 PRESENTATION DES EQUIPEMENTS D’INTERFACE p14
+#2.1.1 LOCALISATION DES EQUIPEMENTS p14
+#2.1.2 EQUIPEMENT D’INTERFACE TYPE p14
+#2.1.3 PRINCIPES GÉNÉRAUX POUR LA MISE EN PLACE DES EQUIPEMENTS p14
+#2.1.4 COMPOSITION MINIMALE D’UN COFFRET p17
+#2.2 PRINCIPES DE CÂBLAGES p20
+#2.2.1 CÂBLAGE DU COFFRETS p20
+#2.2.2 CÂBLAGE DES PARTIES COMMUNES p20
+#2.2.3 RACCORDEMENT DES RESEAUX DE SERVICES AU RESEAU FTTH p21
+#3 DIFFÉRENTES CONFIGURATIONS TECHNIQUES p 23
+#3.1 SCHEMA DE PRINCIPE D’UN IMMEUBLE CONNECTE p24
+#3.2 TROIS SOLUTIONS PRINCIPALES POUR LA DISTRIBUTION DES SERVICES p26
+#3.2.1 SOLUTION A p26
+#3.2.2 SOLUTION B p27
+#3.2.3 SOLUTION C p28
+#3.3 LA CHECKLIST D’UNE BONNE PRATIQUE POUR UNE INSTALLATION DURABLE, EFFICACE ET
+DE QUALITE p30
+#4 ANNEXES p33
+#4.1 GLOSSAIRE p34
+#4.2 ACRONYMES p37
+#4.3 TEXTES DE RÉFÉRENCE p37
+=== PAGE 5 ===
+INTRODUCTION
+=== PAGE 6 ===
+#1.1 PRÉAMBULE
+Ce fascicule complète les guides pratiques déjà publiés. Il a vocation à aider les professionnels en matière
+d’appropriation des bonnes pratiques s’appliquant à la construction d’un réseau optique de qualité dans
+les projets immobiliers d’habitation ou professionnels (y compris les lotissements et les zones d’activités). Il
+vise à apporter des réponses opérationnelles au principe de la dématérialisation du traitement de certains
+services qualifiés de généraux et de leur raccordement au réseau optique mutualisé (FttH), en s’appuyant
+sur les normes et la règlementation en vigueur. Ce document s’adresse à toutes les parties prenantes
+composant la chaîne de réalisation des projets en définissant les obligations des maîtres d’ouvrage et
+d’œuvre, affichant une installation standardisée et répondant aux besoins de tous les fournisseurs d’accès
+à Internet (FAI). Fruit de nombreuses réunions thématiques, associant lotisseurs, promoteurs, constructeurs,
+donneurs d’ordres, installateurs, équipementiers, intégrateurs, opérateurs, centres de formations et le
+régulateur, le présent fascicule sur le raccordement d’équipements de collecte de services généraux¹ à
+un réseau en fibre optique mutualisé a reçu l’adhésion des Pouvoirs publics et devient ainsi LE REFERENT en
+la matière.
+¹ Les services généraux, tels que définis dans la norme expérimentale XP C 90-486 et la norme NF C 15-100 (772.1.2)
+Puisqu’il n’existe pas de pratiques règlementées
+#1.2 PRINCIPES GÉNÉRAUX
+ni normalisées pour la gestion de ces services sur
+La réglementation impose d’installer un réseau de la BLOM, ce fascicule rédigé avec l’ensemble des
+communications électroniques à très haut débit parties prenantes tient lieu de recommandation en
+en fibre optique dans toutes les constructions la matière.
+soumises à un permis de construire. Seuls les
+locaux résidentiels et professionnels reliés au #1.3 ENJEUX
+de Mutualisation), disposeront de services VDI Parmi la liste des différents usages propres à la gestion
+(Voie - Données - Image) associés à la box de l’immeuble (téléalarme, télémesure, télérelève,
+du résident. Par ailleurs, cette réglementation télémaintenance, télésurveillance, capteurs énergie,
+n’interdit pas le raccordement des locaux contrôle d’accès, appels d’urgence et de sécurité,
+techniques de l’immeuble. vidéo surveillance, ascenseurs, etc.), seuls certains
+Ce fascicule traite de la mise en place ont vocation à être gérés à distance. Considérant
+d’équipements et ressources complémentaires qu’une minorité d’entre eux nécessite un support
+pour l’échange de données propres à la gestion très haut débit, la base d’au moins un accès serait
+de certains services de l’immeuble ou du suffisante pour remonter dans le réseau (vers le cloud
+lotissement ayant vocation à être dématérialisés ou des plateformes de pilotage) les données qu’un
+sur un réseau très haut débit en fibre optique. CPE (Customer Premises Equipment) collecterait
+Sachant que le réseau téléphonique commuté au sein d’un ou plusieurs bâtiments, voire d’un
+(RTC) est amené à disparaitre, que le statut de lotissement. Pour rappel, un accès permet la mise à
+« zone fibrée » exempte la pose de lignes de disposition de plusieurs adresses IP suivant qu’on ait
+communication électronique en cuivre pour choisi une box ou un CPE.
+tout projet immobilier faisant l’objet d’un permis Les opérateurs fournisseurs de services de
+de construire dans ladite zone, certain de ces communications électroniques (FAI) ne sont
+services devront utiliser le réseau très haut débit contraints par aucune obligation réglementaire en
+sur fibre optique. termes de télé-alimentation. Ils sont responsables de
+=== PAGE 7 ===
+INTRODUCTION
+la mise en place des moyens nécessaires au bon fonctionnement du réseau et du service jusqu’au point
+de terminaison de l’infrastructure physique (DTIo). La garantie de fonctionnement de la transmission des
+données (par exemple des alarmes, de la sécurité ou des téléphones d’urgence) étant liée au maintien
+d’une alimentation électrique de la box et/ou du CPE, il appartient au propriétaire/gestionnaire de
+l’immeuble de fournir l’équipement adapté¹ (onduleur/batterie, alimentation secourue) et d’en assurer
+l’entretien.
+#1.4 DE QUOI PARLE-T-ON ?
+En préambule, le tableau qui suit permet l’identification des services dits à l’immeuble répartis sur une
+ingénierie filaire et/ou radio, garante de la distribution de services multi-usages au sein des parties
+communes, communément appelés services généraux. Cette liste, loin d’être exhaustive, présente un
+écosystème évolutif de services types de l’immeuble connecté.
+CATÉGORIE SERVICES USAGES
+
+EDNAMMOC
+NOISIVREPUS
+EUQINHCET
+télémesure jauges, capteurs chaudière
+compteurs, capteurs énergie,
+télérelève autoconsommation, gestion
+énergétique extériorisée
+télémaintenance - téléassistance automates
+gestion technique des espaces gestion de l’éclairage des espaces
+communs (GTB) communs, etc.
+télésurveillance centrales d’alarmes techniques
+capteurs, ascenseurs, jauges, pompes
+téléalarme de machine
+de relevage, report domotique privée
+télécommande VMC, désenfumage
+ÉTIRUCÉS
+appels d’urgence et de sécurité pompiers, police, astreinte technicien
+vidéo surveillance parties communes de la propriété
+détection incendie parties communes de la propriété
+interphonie, claviers codés, parkings,
+contrôle d’accès
+halls d’entrée
+ECIVRES
+ENNOSREP
+1 Son dimensionnement devra tenir compte de la puissance totale des composants concernés, du temps d’autonomie souhaité lors
+d’une coupure du secteur et d’un éventuel report d’alarme.
+réseau de radio fréquences
+services «uni Play»
+distribution TV
+informations ouvertes à tous (bailleur,
+intranet - conciergerie
+CL, autres ...), services à la personne
+=== PAGE 8 ===
+INTRODUCTION
+#1.5 ORGANISATION GÉNÉRALE DES SERVICES DANS L’IMMEUBLE
+En partie privative, les services VDI (Voie - Données - Image) associés à la box du résident répondent aux
+recommandations décrites dans les guides pratiques publiés en 2016 et 2017 (PARTIES PRIVATIVES). Pour les
+parties communes, seul ce "FASCICULE COMPLEMENTAIRE – 2018" traitant d’une ou toute partie relative aux
+services dits généraux (PARTIES COMMUNES), recommande la création d’une zone d’interface spécifique.
+Le raccordement au réseau optique mutualisé des services propres à la gestion des immeubles ou du
+lotissement est effectué au niveau de cette interface en un point unique par ensemble immobilier, campus,
+lotissement ou bâtiment seul. Cette interface du réseau comporte les équipements qui fixent la limite de
+responsabilité entre les opérateurs commerciaux (FAI) et les opérateurs de services des parties communes.
+Ces équipements permettront l’externalisation des données collectées par le ou les réseaux de services
+internes à l’immeuble, garants de la qualité de services et de sécurisation attendue lors d’un pilotage à
+distance.
+Figure 1 : Organisation générale des services de l’immeuble
+INFRASTRUCTURES D’INTERCONNEXION INTERNET SUR FIBRE OPTIQUE
+FAI A FAI B FAI B
+3G/4G 3G/4G 3G/4G
+FAI
+Box Services
+FAI FAI FAI (A ou B)
+DTIo DTIo DTIo
+COFFRET D’INTERFA
+FAI IC
+GSM / RADIO GSM / RADIO GSM / RADIO
+RJ45 Supervision RJ45 RJ45 DTIo
+Services
+et commande Sécurité
+à la personne Local technique
+technique
+Réseau de services dans les parties communes
+IMMEUBLE
+=== PAGE 9 ===
+INTRODUCTION
+#1.5.1 LE COFFRET D’INTERFACE DES SERVICES AVEC LE RÉSEAU FTTH
+Par convention, le réseau optique passif de l’immeuble ou du lotissement est mis à disposition d’un
+opérateur d’immeuble dont le périmètre de responsabilité d’exploitant va du PR au DTIo (y/c ceux de
+services). Le complément principal aux guides précédemment publiés se caractérise par la création d’une
+zone d’interface dédiée aux services ayant vocation à échanger des données avec le cloud ou des
+plateformes de pilotage via un réseau très haut débit en fibre optique (FttH).
+Le visuel ci-dessous met en exergue les éléments complémentaires à apporter au contenu des guides
+pratiques 2016 et 2017.
+Figure 2 : Emplacement du coffret d’interface des services
+SERVEUR
+SERVEUR
+CLOUD A
+CLOUD B
+RÉSEAU INTERNET FttH
+GSM / RADIO GSM / RADIO
+Logement 1 Logement 2
+Services Services
+Communs Communs
+GSM / RADIO GSM / RADIO GSM / RADIO
+Supervision
+Services
+et commande Sécurité
+à la personne
+technique
+O E S
+FFR
+D’INTERFACE
+SER
+=== PAGE 10 ===
+INTRODUCTION
+ses équipements associés sont à la charge du propriétaire de l’immeuble ou de son délégataire. Inspiré
+du mode de gestion des services généraux sur le segment du tertiaire et de l’entreprise, l’exploitation du
+coffret d’interface devra être sous contrôle d’un gestionnaire¹ (ou d’un intégrateur), chargé d’administrer
+et de gérer les interventions des différents opérateurs de services de l’immeuble au niveau de la box
+dédiée ou du CPE. Sa mise à disposition auprès du gestionnaire assurant la relation entre le gestionnaire
+d’immeuble, l’opérateur internet, l’opérateur d’immeuble et les différents prestataires de services peut
+faire l’objet d’un contrat ou d’une convention spécifique. Cependant, les lignes en fibre optique et les DTIO
+installés à l’intérieur du coffret de services font partie des infrastructures gérées par l’opérateur d’immeuble
+au titre de la convention de gestion, d’entretien et de remplacement des lignes qu’il a signée.
+Personne physique ou morale en charge de l’entretien du coffret d’interface, de l’infrastructure ‘‘Lan’’ (Local Area Network) dédiée
+aux services, ainsi que l’ensemble des équipements actifs permettant le bon fonctionnement de l’accès au cloud (câblage de la box
+ou du CPE), y compris la batterie et son onduleur, s’ils existent.
+#1.5.2 COLONNE DE COMMUNICATION : PRINCIPE ET DIMENSIONNEMENT
+Les règles applicables en matière de déploiement des réseaux optiques mutualisés ont été définies par
+l’ARCEP, fixant le dimensionnement de la colonne de communication sur la base d’un accès (mono ou
+quadrifibre) par logement ou local professionnel. Le nombre de lots identifiés sur un projet permet de
+catégoriser le type d’ingénierie à mettre en place (‘‘moins de 12’’ ou ‘‘ supérieur ou égal à 12’’).
+Ainsi, en matière de dénombrement de lots à pré-équiper en liens optiques, en sus du nombre de logements
+et locaux professionnels, un local supplémentaire devra être identifié : le local ou l’emplacement technique
+immobilier l’exige, et si le PBO d’étage se trouve éloigné du point d’interface, alors un PBO réduit dédié
+au coffret de service peut être posé. Ce dernier devra être identifié comme tel. La qualification du projet
+immobilier dans la catégorie ‘‘moins de 12’’ ou ‘‘ supérieur ou égal à 12’’, reste associée au nombre de
+locaux à usage résidentiels ou professionnels et non au nombre d’accès (liens). Cet accès surnuméraire
+reste donc fidèle à l’ingénierie type issue de la règlementation en vigueur dans la zone accueillant le projet
+de construction.
+Sauf exceptions préalablement identifiées, en matière de dénombrement du nombre d’accès
+pour les projets multi-sites (1 accès par immeuble ou 1 accès pour le campus), il est préconisé
+1 (voire 2) accès par PR.
+L’ingénierie présentée ci-après est conforme à la règlementation (au moins un accès). Porter à deux le
+nombre d’accès pour les locaux ou espaces techniques destinés à accueillir l’équipement de collecte des
+services dits «généraux» est une recommandation Objectif fibre.
+=== PAGE 11 ===
+INTRODUCTION
+Figure 3 : Principe du dénombrement d’accès
+1 DTIo
+aspect réglementaire
+GTL
+LOG LOG
+DTIo
+Logement
+LOG LOG
+Limite de
+propriété PBO
+LOG LOG
+2 DTIo
+préconisation Objectif fibre
+pour les locaux professionnels
+PMZ
+PRO PRO
+Local professionnel
+Adduction
+Point de démarcation
+2 DTIo
+préconisation Objectif
+fibre pour la gestion des
+services généraux
+=== PAGE 12 ===
+INTRODUCTION
+=== PAGE 13 ===
+# 2 INGÉNIERIES REQUISES
+=== PAGE 14 ===
+INGÉNIERIES REQUISES
+#2.1 PRÉSENTATION DES ÉQUIPEMENTS D’INTERFACE
+#2.1.1 LOCALISATION DES EQUIPEMENTS #2.1.2 EQUIPEMENT D’INTERFACE TYPE
+Le point d’interface a vocation à être un Le point d’interface sous la forme d’un tableau
+équipement actif (a minima une box). Pour cette de communication pour les espaces communs
+raison, le point d’interface doit être localisé dans accueillant divers équipements actifs (box,
+un lieu accessible (24/24 – 7/7), salubre et non switch, CPE) sera dans un coffret 19’ ou similaire.
+inondable. Le local ou l’emplacement technique Au regard de son niveau de vulnérabilité lié à son
+destiné à accueillir l’ensemble des réseaux de implantation dans les parties communes, le coffret
+communications électroniques de l’immeuble doit être équipé d’une fermeture à clé, ventilé et
+ou du lotissement, tel que défini dans le guide avec un branchement électrique issu d’une ligne
+UTE C 15-900, semble être la réponse la plus directe au TG BT (Tableau Général Basse Tension).
+appropriée.
+Figure 4 : coffret simple
+Le coffret de communication des réseaux
+des services communs est destiné à
+DTIo DTIo
+recevoir exclusivement les équipements
+d’interface entre le réseau FttH et les
+1 2 3 4
+réseaux de services des parties communes.
+Seuls les connecteurs RJ45 et câbles, destinés ONT
+à l’externalisation de données des réseaux
+ONT
+de services, seront installés dans ce coffret.
+Son installation au plus près du PR n’est pas une Selon la taille du site (mono ou multi-site) et
+obligation, notamment lorsque le PR se trouve le besoin de collecte des services destinés à
+être sous forme de boîtier (type BPE) en chambre remonter dans le réseau, deux modèles sont
+souterraine. Toutefois, l’espace d’accueil du point envisageables : un de base et un assorti d’une
+d’interface doit être clairement identifié au sein zone attenante qui offrira des solutions évolutives
+du site (au même titre que le sont les logements en matière d’exploitation.
+ou locaux professionnels dans l’immeuble) afin Selon le niveau de sécurisation attendu,
+d’en faciliter toute exploitation par les opérateurs l’alimentation de ce coffret devra être secourue
+commerciaux amenés à intervenir sur la (les) box. par un onduleur et une batterie.
+#2.1.3 PRINCIPES GÉNÉRAUX POUR LA MISE EN PLACE DES ÉQUIPEMENTS
+L’implantation du point d’interface sous forme d’un coffret 19’ ou similaire nécessite une préparation au
+préalable des surfaces d’accueil avec un dimensionnement adapté au sein du local ou de l’emplacement
+technique¹ clairement identifié sur site (adressage complet pour le futur opérateur commercial).
+1 voir l’ensemble du chapitre 4 du guide pratique publié en 2016 « Installation d’un réseau en fibre optique dans les constructions
+neuves à usage d’habitation ou à usage mixte »
+=== PAGE 15 ===
+INGÉNIERIES REQUISES
+Figure 5 : Cas d’un local technique dans un immeuble > 25 logements en ZTD
+Point de pénétration
+dans l’immeuble Conduit continu de
+Gaine technique
+nombre et taille identique à PBO
+réservée aux réseaux
+l’adduction
+Conduit Percement de communication
+Adduction de réserve et pose de fourreau
+Percements
+Dalle marine ou similaire
+suivant UTE C15-900
+ONT
+ONT
+PR 12345678
+Coffret
+d’interface
+#2.1.3.1 CAS D’UN MONO SITE
+S’il est installé dans une loge, il le sera sur un
+emplacement accessible à tout moment et
+Le coffret 19’ ou similaire est implanté dans le local
+dégagé en partie avant de 0,70m. La partie
+ou emplacement technique, ou tout autre endroit
+haute du coffret ne devra pas être > 1,80m.
+tel que la loge du gardien si elle existe.
+Figure 7 : Implantation du coffret dans une
+Figure 6 : Principe d’implantation
+loge de gardien ou un local technique
+du coffret dans un immeuble
+Gaine Colonne de communication
+technique Gaine
+du logement technique
+(GTL) du logement
+(GTL)
+DTIo
+Coffret
+PBO
+1 câble au
+moins 1 FO
+Coffret dans le
+local technique
+Câble de
+Zone réservée
+colonne
+exclusivement
+montante
+au réseau de
+communication
+Adduction optique
+Emplacement ou local technique
+Local technique
+
+mini
+1,00
+max
+1,80
+Périmètre
+coffret étendu
+0,80 cm
+Périmètre
+coffret simple
+=== PAGE 16 ===
+INGÉNIERIES REQUISES
+#2.1.3.2 CAS D’UN MULTI BÂTIMENTS (CAMPUS) OU D’UN LOTISSEMENT
+Le coffret de communication, comportant des équipements actifs tels que box ou routeur et équipements
+associés, ne peut être installé en extérieur. Alors que le PR peut être installé en chambre de tirage, le coffret
+de communication des espaces communs sera installé dans un local au plus près du PR, hors de locaux
+techniques tels que TGBT, chaufferie, local poubelles, etc.
+Le coffret sera installé dans un emplacement communication étendu dans le local
+protégé (dimensions : toute sa hauteur
+x0,80) et accessible à tout moment,
+dégagé en partie avant de 0,70m. La partie
+haute de ce dernier ne devra pas être
+>1,80m et la partie basse <1,00m.
+Dans les campus disposant de locaux techniques, Coffret
+le coffret 19’ ou similaire est implanté dans le local
+technique principal.
+Zone réservée
+exclusivement
+au réseau de
+communication
+optique
+Local technique secondaire
+COFFRET DANS LE
+LOCAL PRINCIPAL
+Local technique principal
+Chambre GC
+public
+Chambre
+GC privé
+Chambre télécom Local technique secondaire
+avec PBO
+Figure 9 : Principe d’implantation du coffret dans un campus
+
+mini
+1,00
+max
+1,80
+Périmètre
+coffret étendu
+0,80 cm
+Périmètre
+coffret simple
+=== PAGE 17 ===
+INGÉNIERIES REQUISES
+#2.1.3.3 CAS D’UN SITE MULTI BÂTIMENTS SUR UN SOUS-SOL COMMUN
+Le coffret 19’ est implanté dans le local ou emplacement technique principal au plus près du PR, ou tout
+autre endroit clairement identifié, tel la loge du gardien.
+Figure 10 : Cas d’implantation du coffret sur un site multi bâtiments
+Du PBO 1
+Du PBO 2
+Du PBO 1
+ONT
+ONT
+PR 12345678
+Coffret
+d’interface
+LOG LOG LOG LOG
+LOG LOG LOG LOG
+Chambre de tirage LOG LOG LOG LOG
+Adduction
+2 accès PBO 1 PBO 2
+Adduction
+#2.1.4 COMPOSITION MINIMALE D’UN COFFRET
+Ce coffret est l’équivalent du tableau de communication installé dans les logements.
+• Largeur minimale 380 mm ou format 19 pouces
+• indice d’étanchéité minimal IP 41
+• Indice de résistance aux chocs minimal IK05
+• Fixation murale
+• Ouïes de ventilation haute
+• Porte (s) avec fermeture à clef
+• Entrée des câbles en partie haute, basse ou arrière
+=== PAGE 18 ===
+INGÉNIERIES REQUISES
+#2.1.4.1 ÉQUIPEMENT DE BASE
+Le coffret de base de hauteur minimale de 300 mm est destiné à recevoir des équipements simples où
+l’utilisation d’une box est suffisante pour traiter l’externalisation des données. Seules les sorties natives Ethernet
+et téléphonie IP seront mise à la disposition des opérateurs de services communs.
+Equipé d’un ou 2 DTIo câblés de 1 à 4 fibres selon la zone, pour une ou deux box, le coffret se présente ainsi :
+- 1 à 2 DTIo
+- le connecteur Terre
+- les connecteurs RJ45 correspondant à la partie terminale des réseaux de services communs
+nécessaires à l’externalisation de données
+• 3 socles 220V 2P+T
+• un emplacement pour recevoir les équipements d’externalisation des données (box)
+Les opérateurs de services se connecteront aux entrées disponibles (téléphoniques ou réseau) de ces box,
+soit directement soit via un switch si les sorties disponibles de la box ne sont pas en nombre suffisant.
+Figure 11 : Coffret de communication simple
+Rail DIN
+DTIo DTIo
+1 2 3 4
+Bandeau de connexion
+des services +
+PC 220V+T
+ONT
+BOX ou CPE +ONT
+ONT
+Largeur minimale 380 mm ou format 19 pouces
+
+
+lagé
+rueirépus
+Aération
+Borne terre
+Serrure
+
+L’emplacement de la 2ème box peut
+accueillir l’onduleur
+=== PAGE 19 ===
+INGÉNIERIES REQUISES
+#2.1.4.2 ÉQUIPEMENT À SOLUTION ÉVOLUTIVE • Une partie basse, réservée aux équipements de
+AVEC SA ZONE ATENANTE connexion des réseaux de services, d’une hauteur
+minimale de 300 mm. Cette partie comprend :
+Un coffret de grande capacité pour cas spécifiques : - les connecteurs RJ45 correspondant à la partie
+Pour les ensembles immobiliers, le(s) terminale des réseaux de services communs
+gestionnaire(s) des réseaux de services nécessaires à l’externalisation de données
+peut être en présence d’accès séparés et - 5 socles 220V 2P+T
+différentiés par fonction et/ou réseau. La box sera - un emplacement disponible pour l’installation
+alors remplacée par un routeur concentrateur éventuelle d’un onduleur.
+(CPE) pour permettre la mise à disposition de - une porte séparée avec serrure
+multiples adresses individualisées. Il sera équipé d’un ou 2 DTIo câblés de 1 à 4 fibres
+selon la zone, pour une ou deux box.
+Un coffret d’une hauteur minimale de 500mm
+• Une partie haute réservée aux FAI d’une hauteur d’interface accueillera un concentrateur (routeur)
+minimale de 200 mm, pour les équipements de ainsi qu’un onduleur pour une sécurisation
+l’opérateur commercial comprenant : électrique des équipements.
+avant destiné à recevoir 2 DTIo et le connecteur Terre A l’identique de la zone attenante dans le
+- un emplacement destiné à recevoir les logement, une zone réservée aux opérateurs
+équipements d’externalisation des données (box de services permettra l’accès à des ressources
+ou CPE) personnalisées (adresses IP différentes, etc.).
+- une porte séparée avec serrure
+Figure 12 : Coffret de communication étendu
+Rail DIN
+DTIo DTIo
+BOX ou CPE
+ONT
+ONT
+Bandeau de
+connexion des services
+Largeur minimale 380 mm ou format 19 pouces
+
+
+lagé
+rueirépus
+Borne terre
+Bandeau de
+PC 220V+T
+Onduleur
+
+
+lagé
+pus
+
+lagé
+pus
+Aération
+Serrure
+Serrure
+=== PAGE 20 ===
+INGÉNIERIES REQUISES
+#2.2 PRINCIPES DE CÂBLAGES
+#2.2.1 CÂBLAGE DU COFFRET notamment si le PBO d’étage se trouve être trop
+éloigné du point d’interface.
+#2.2.1.1 CÂBLAGE ÉLECTRIQUE
+#2.2.2 CÂBLAGE DES PARTIES COMMUNES
+A l’identique des baies 19’, il est recommandé
+d’installer un bandeau laissant l’accès à plusieurs A l’identique de la prescription règlementaire pour
+prises en toute sécurité. Le branchement le logement, il est conseillé de réaliser un câblage
+électrique est issu d’une ligne directe au TG BT des à paires torsadées en étoile (catégorie 6a), du
+parties communes. tableau de communication (dans la baie 19’)
+vers des socles de prise de communication RJ45.
+• La source d’alimentation électrique des services ayant vocation à être pilotés à distance.
+prises d’énergie sera directe depuis le TGBT et Le nombre minimal de prises de type RJ45 ainsi
+protégée par un disjoncteur différentiel 30mA. que leur localisation sera précisé suivant le cahier
+• Une arrivée Terre sera connectée sur une des charges du Maitre d’Ouvrage.
+borne fixée sur le rail DIN
+• Une mise en équipotentialité sera réalisée
+Figure 13 : Installation type
+entre les différentes masses métalliques du
+coffret.
+DTIo DTIo
+#2.2.1.2 CÂBLAGE DU (DES) DTIO(S)
+ONT
+PBO
+ONT
+Les branchements à la colonne de communication
+12345678
+seront réalisés conformément :
+• Au chapitre 5-3 du guide pratique 2016 relatif
+aux logements collectifs 2 accès
+• Au chapitre 5-3 du guide pratique 2017 relatif
+aux locaux individuels Ligne directe au TG BT
+Dans la configuration sans PBO pour les immeubles
+l’identique des logements, le DTIO de services
+est relié directement au point de raccordement
+Services
+situé dans le local technique ou l’emplacement à la personne
+technique.
+Supervision et
+Dans tous les autres cas, où l’ensemble des
+commande
+branchements sont réalisés à partir des PBO technique
+composant la colonne de communication, le Sécurité
+DTIO de services sera également relié à un PBO.
+Il est conseillé de poser un PBO réduit dédié
+à l’alimentation du coffret 19’ ou similaire,
+=== PAGE 21 ===
+INGÉNIERIES REQUISES
+Il appartient au Maitre d’Ouvrage ou son bureau d’études d’adapter le type de liaison ainsi que le matériel
+actif aux contraintes techniques, normatives et règlementaires (notamment pour les distances entre le
+#2.2.3 RACCORDEMENT DES RESEAUX DE SERVICES AU RESEAU FttH
+#2.2.3.1 PRINCIPE DE DISTRIBUTION DES SERVICES
+Colonne de
+communication FttH Chaufferie
+vers la BLOM Transmetteur
+téléphonique mixte IP et PR GSM a entrées sélectives
+Local des réseaux de
+communication
+
+HttF
+notiacinummoc
+xuaesér
+sed
+sennoloC
+sftiavirp
+notiacinummoc
+)x(uaeséR
+Figure 14 : Configuration générale dans un immeuble
+Skidôme
+de services services aux
+logements
+Pompe de relevage
+Câble de branchement d’alarmes techniques
+Réseau(x) de distribution des services
+Colonne de communication optique FttH
+Lien de connexion des services sur adresses IP des parties privées
+Lien de connexion des services Téléphonie IP
+Lien de connexion optique sur adresses IP des parties communes (accès au PBO)
+=== PAGE 22 ===
+INGÉNIERIES REQUISES
+Figure 15 : Détail du raccordement des réseaux dans le coffret
+ONT
+PR ONT
+Réseau(x) LAN
+des services en
+parties communes
+Poste de gestion
+local
+ROUTEUR P
+Transmetteur
+d’alarmes
+@ sélectif
+Intranet cBhoarrngee
+Skidôme Ventilation VMC Ascenseur Chaufferie Pompe de relevage
+#2.2.3.2 DOSSIER DE RECOLEMENT
+Le dossier de récolement (remis au format papier ou/et électronique) rassemblant tous les documents
+techniques et administratifs concernant les câblages de communication de l’immeuble devra intégrer
+les informations relatives aux installations mises en place pour la collecte des services dits à l’immeuble
+raccordés sur la BLOM.
+=== PAGE 23 ===
+# 3 DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+=== PAGE 24 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+#3.1 SCHÉMA DE PRINCIPE D’UN IMMEUBLE CONNECTÉ
+Différents services peuvent être proposés aux habitants comme aux gestionnaires des parties communes
+d’un ensemble immobilier.
+Ces services doivent répondre à différents critères, selon qu’ils soient de :
+• confort
+• gestion privative ou collective
+• sécurité sûreté
+• communication
+L’économie numérique apporte de nombreuses applications nouvelles qui répondent aux demandes des
+usagers et elles doivent pouvoir être accessibles par les différents réseaux de services mis à disposition
+Le tableau non exhaustif ci-dessous mentionne les principaux services attendus par les usagers et
+gestionnaires de patrimoine.
+Les services Les services Les services liés à Les services
+collectifs à usage privatif privatifs l’économie numérique aux parties communes
+SAT TV satellite Commande P Parking Partagé
+volets Vidéosurveillance
+Contrôle Borne de
+TV TNT Télésurveillance
+température recharge VE
+Borne
+charge
+Surveillance des
+Scénarï
+Vidéosurveillance Télétravail consommations
+éclairage
+collectives
+Télémédecine / Alarme et
+Platine Portier Télésurveillance maintien de détection des
+Interphone personnes à domcile systèmes collectifs
+Contrôle d’accès Surveillance des Contrôle d’accès des
+des parties consommations parties techniques
+communes individuelles (VIGIK)
+Interphone Gestion de l’éclairage
+Intranet
+visiophone des parties communes
+Intranet
+Information Alarme et
+résidents détection
+=== PAGE 25 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+Architecture globale des réseaux de communications d’un immeuble
+connecté.
+Un ensemble immobilier « connecté » doit permettre aux habitants, comme aux gestionnaires d’accéder
+à différents services.
+Ces services peuvent être issus :
+• d’une connexion personnelle au réseau optique des opérateurs
+• de connexions à des réseaux collectifs mais à usage privatifs
+• de connexions à des réseaux de gestion des parties communes
+Figure 16 : Architecture et interconnexion des réseaux d’un immeuble connecté
+SERVEUR SERVEUR SERVEUR SERVEUR
+GSM
+INFRASTRUCTURES D’INTERCONNEXION INTERNET 3G/4G
+GSM GSM GSM
+Zone attenante Zone attenante Zone attenante
+Services Services Services
+aux parties aux parties aux parties
+privatifs GSM privatifs GSM privatifs GSM
+Radio Radio Radio
+Colonne de communication FttH
+Réseau(x) des services privatifs
+GSM GSM GSM Box simple CPE 6 entrées
+Supervision et
+Services Sécurité
+commande
+à la personne Sûreté
+technique 12345678
+Espace réservé au matériel
+antenne
+Colonne optique de services
+Espace réservé au matériel Coffret d’interface des
+Contrôle d’accès réseaux de services FttH
+Cordon de brassage pour adresses IP individualisées (CPE)
+Cordon de brassage pour ligne téléphonique IP (Box) SOLUTIONS A et B (p26-27)
+avec utilisation BOX/CPE par FAI
+Cordon de brassage pour adresse IP commune (Box)
+Espace réservé au matériel
+Lien de connexion des services sur adresses IP individualisées de réseau de services
+Coffret des équipements
+Lien de connexion des services sur téléphonie IP de gestion des réseaux
+des services
+Lien de connexion des services sur adresse IP commune
+Colonne de communication optique FttH
+Colonne de communication des services privatifs et communs SOLUTIONS C (p28-29)
+=== PAGE 26 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+#3.2 TROIS SOLUTIONS PRINCIPALES POUR LA DISTRIBUTION DES SERVICES
+#3.2.1 SOLUTION A (OU DITE DE BASE)
+Cette solution permet de remonter dans le réseau un nombre restreint de services généraux. Il est nécessaire
+de prévoir au moins un accès supplémentaire avec une «box immeuble» sur laquelle sont repris plusieurs
+services (en direct via câblage Ethernet et RJ45 ou radio). Des services tels que téléalarmes, contrôle
+d’accès, appels d’urgence et de sécurité, vidéo surveillance, capteurs énergie, ascenseurs, etc. ayant
+vocation à être pilotés à distance peuvent être gérés à partir de ce concept de base.
+Figure 17 : Configuration restreinte
+1 2 3 4
+ONT
+ONT
+Concentrateur
+vers capteurs
+dans GT
+Centrale
+d’accès Concentrateur
+vers capteurs
+dans GT
+DTIo
+Contrôle d’accès
+HALL
+12345678 ONOTNT Centrale accès
+Contrôle
+d’accès
+=== PAGE 27 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+#3.2.2 SOLUTION B (OU DITE ÉTENDUE)
+Cette solution est adaptée aux sites où un grand nombre de données sont appelées à remonter dans
+le réseau : campus, grands ensembles, lotissements. La baie 19’ avec sa zone attenante accueillera
+plusieurs équipements actifs tel que box, ONT, switch, concentrateurs, passerelles d’interconnexion, etc….
+afin de répondre aux besoins de connexions individualisées via un ou plusieurs CPE (X lignes de sécurité,
+d’ascenseurs, vidéo-surveillance, etc…). Cette zone permet aussi aux opérateurs de services à l’immeuble
+de disposer d’une zone d’accès à des sources personnalisées.
+Figure 18 : Configuration étendue
+ONT
+ONT
+Concentrateur
+vers capteurs dans GT
+12345678
+Concentrateur
+vers capteurs
+dans GT
+Machinerie
+d’ascenseur Centrale Chaufferie
+d’accès
+Vidéo-surveillance Serveur
+Vidéo
+Ligne de
+sécurité
+12345678
+ONOTNT
+Contrôle
+d’accès
+Serveur Centrale Rampe d’accès au garage
+vidéo d’accès
+Dans cet exemple, plusieurs services (télémaintenance, télésurveillance, téléalarmes, contrôle d’accès,
+renvois d’alarmes, appels d’urgence et de sécurité, vidéo surveillance, capteurs énergie, ascenseurs, etc.)
+sont repris via un serveur installé dans la baie 19’. Des prises RJ45 sont au plus près des capteurs ou des
+équipements à piloter. Pour rappel, la gestion de la partie intelligente (active) en pied d’immeuble, derrière
+le(s) DTIO (s) n’est pas sous la responsabilité de l’opérateur d’immeuble telle que définie à date pour le
+déploiement du FttH. L’ingénierie adaptée à ce cas repose sur le principe d’un tableau de communication
+(habituellement dans la GTL) installé dans le local technique, s’il existe, dans un coffret sécurisé car présent
+dans les parties communes de l’immeuble (local ou espace technique, sous-sol, couloir des caves, parkings,
+etc.). A minima, il est recommandé que son branchement électrique soit une ligne directe issue du TG BT.
+=== PAGE 28 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+#3.2.3 SOLUTION C (OU DITE ENRICHIE)
+Cette solution est basée sur une colonne spécifique en fibre optique distribuant les services généraux
+collectifs identique à la solution B, communs et privatifs. Elle illustre les travaux de révision de la norme XPC
+90-486 (chapitre 8). Ces derniers traitent de la partie services à l’immeuble via l’installation possible d’une
+colonne de services en fibre optique, distincte du réseau optique mutualisé. Ce concept nécessite une
+exploitation sous contrôle d’un gestionnaire du coffret d’interface chargé d’administrer et de gérer les
+interventions des différents opérateurs de services de l’immeuble au niveau du concentrateur (du routeur).
+La gestion de cette colonne en fibre optique se retrouve dans une baie 19’ dédiée dont seuls quelques
+services se retrouvent à revenir dans le réseau via la BLOM.
+Figure 19 : Principe général d’un immeuble avec une colonne optique de services (XP-C 90.486)
+ONOTNT escaliers
+12345678 ou bâtiments
+Vers autres
+services
+Moduolep péorautre euxrste 1nsions
+à l’immeuble
+Moduolep péorautre euxrste 2nsions
+Module disponible
+=== PAGE 29 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+Les caractéristiques de cette installation se résument en priorité à construire une colonne optique de
+services, parallèlement à celle dédiée au FttH. L’ingénierie retenue, toutes zones confondues est «quadri»
+démarrant de la baie 19’ (à proximité du PR) vers des ‘‘DTIO Services’’ dans le TC dans le logement, à côté
+du DTIO FttH. La vocation de cette colonne est de créer une infrastructure de câblage unique reprenant les
+diverses colonnes séparées comme les Réseaux radiofréquence MATV – SMATV, contrôle d’accès, gestion
+technique des espaces communs (GTB). Il appartient à chaque opérateur de services de maîtriser les
+contraintes législatives et normatives liées aux services proposés, empruntant cette nouvelle autoroute
+passive en FO faisant partie intégrante du bâti. La colonne de services sur fibre optique sera installée dans
+la gaine des services généraux conformément à la norme NF C 15-100.
+Une infrastructure commune optique de services (ici au centre en vert) peut faire cohabiter les différents
+réseaux (TV, portier, etc.). Les gaines techniques des immeubles ne comporteraient alors plus que deux
+réseaux (FttH et colonne optique de services), éventuellement trois si le cuivre est maintenu. Dans cet
+exemple, sont à disposition un DTIo supplémentaire dans le TC côté logement, et une baie 19’ dans le local
+technique, proche du PR.
+Figure 20 : Principe de la distribution d’une colonne optique de service
+PBO Test
+6 4 4 S
+24Fo
+PBO PBO
+24Fo 24Fo
+PBO PBO Zone attenante
+24Fo 24Fo
+PBO PBO
+24Fo 24Fo
+PBO PBO
+24Fo 24Fo
+Espace dédié à l’arrimage des
+24Fo 24Fo en attente (vertes et bleues)
+PBO PBO
+24Fo 24Fo
+Module pour extensions
+opérateurs 1
+S/S ONT
+ONT
+12345678
+Module pour extensions
+opérateurs 2
+Module disponible
+=== PAGE 30 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+#3.3 LA CHECKLIST D’UNE BONNE PRATIQUE
+POUR UNE INSTALLATION DURABLE, EFFICACE ET DE QUALITÉ
+Cette fiche vise à préparer le raccordement d’équipements garants de l’échange de données propres
+à la gestion de certains services dits à l’immeuble à un réseau en fibre optique mutualisé, désigné par
+le terme FttH (Fiber to the Home). Le respect, tant des obligations communes aux différents acteurs (OI,
+propriétaire de l’immeuble, FAI et opérateurs de services) que des points structurants pour une installation
+et une exploitation de qualité, sera une garantie suffisante pour les futurs résidents d’un accès aux services
+(privés et communs) qu’offre un immeuble connecté.
+Pages Points de vigilance Responsable Livrable
+AVANT-PROJET
+P.07 Identifier par catégorie, le Maître d’Ouvrage Définir l’ingénierie type, filiaire et/
+nombre de services dits à ou radio, par catégorie, garante
+l’immeuble présents sur le site. de la distribution des services multi
+usages.
+Identifier le nombre de Maître d’oeuvre Définir l’ingénierie et le nombre
+P.07 à 11
+services, ayant vocation à d’exécution de ressources nécessaires pour
+être pilotés à distance qui satisfaire le besoin : 1 ou deux
+devront migrer sur la BLOM, de accès (DTIo).
+par l’arrêt du RTC.
+P.14
+Identifier le nombre d’usages Maître d’Ouvrage Cahier des charges spécifique
+dont les équipements et Maître d’oeuvre au maintien d’une alimentation
+d’interface exigent une d’exécution électrique secourue : onduleur
+connexion permanente. batterie, branchement électrique
+issu d’une ligne directe au TG BT
+des parties communes.
+Choix du coffret d’interface Maître d’oeuvre Son dimensionnement prend en
+P.14
+tenant compte de d’exécution compte le nombre d’équipements
+P. 17 à 19
+l’environnement de son actifs répondant aux besoins
+hébergement ainsi que du exprimés dans le cahier des
+nombre d’équipement qu’il charges initial : box et/ou CPE,
+abritera. switch, onduleur, batterie ou pas,
+etc.
+=== PAGE 31 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+Pages Points de vigilance Responsable Livrable
+EXÉCUTION DU PROJET
+P. 20 Harmonisation des matériels Maître d’oeuvre Utilisation de matériels conformes
+d’exécution et aux exigences françaises et de
+installateur préférence homologués par les
+opérateurs (recommandations
+identiques à celles des guides
+2016 et 2017).
+P.14 à 17 Conformité du local ou Maître d’Ouvrage, Doit être en capacité d’accueillir
+emplacement technique Maître d’oeuvre le coffret d’interface sur la base
+d’exécution et des recommandations émises
+installateur au chapitre 4 du guide pratique
+publié en 2016.
+Fourniture et pose des Maître d’Ouvrage, Les câbles de branchement
+P.20 à 22
+matériels Maître d’oeuvre optique allant du PBO aux DTIo
+d’exécution et (compris) ainsi que le coffret (y/c
+installateur l’onduleur).
+P.22
+Le dossier de recolement Installateur Doit intégrer les informations
+relatives aux installations mises en
+place pour la collecte des services
+dits à l’immeuble raccordés sur la
+BLOM.
+P.21 - 22 Zone arrière du coffret de Maître d’Ouvrage, La construction du (ou des) réseau (x)
+service Maître d’oeuvre de distribution des services.
+d’exécution et
+installateur
+=== PAGE 32 ===
+DIFFÉRENTES CONFIGURATIONS TECHNIQUES
+Pages Points de vigilance Responsable Livrable
+EXPLOITATION
+P.09 Câbles de branchement Opérateur Tout comme les DTIo (dans le
+P.20 optique et DTIo d’immeuble coffret), le câble reliant ces
+derniers jusqu’au PBO sont sous la
+responsabilité de l’OI.
+Coffret d’interface (19’ ou Propriétaire de Son entretien reste à la charge du
+P.10 similaire) l’immeuble ou son propriétaire de l’immeuble ou de
+délégataire son délégataire.
+Gestionnaire de Son exploitation est sous contrôle
+services d’un gestionnaire en charge
+d’administrer et de gérer les
+interventions des différents
+opérateurs de services du site au
+CPE.
+=== PAGE 33 ===
+ANNEXES
+=== PAGE 34 ===
+ANNEXES
+#4 GLOSSAIRE
+BANDEAU DE SOCLE RJ45 communication type téléphone, Internet, réseau
+Bandeau de prises Ethernet localisé dans le tableau informatique et multimédia.
+de communication qui permet l’affectation des
+services et applications, telles que l’informatique, CPE (Customer Premises Equipment)
+vers les différents points de collecte sur le site. Equipement réseau se trouvant dans le site
+d’un client, permettant la collecte de services,
+BLOM raccordé à l’infrastructure d’un opérateur dans un
+La boucle locale optique mutualisée est définie Point Of Presence (POP), via une boucle locale.
+comme le réseau d’infrastructures passives qui
+permet de connecter en fibre optique l’ensemble COMMUTATEUR ETHERNET (aussi appelé Switch)
+des logements et des locaux à usage professionnel Equipement réseau permettant l’interconnexion
+d’une zone donnée depuis un nœud unique, le d’équipements informatiques en réseau local
+nœud de raccordement optique (NRO). La BLOM en optimisant la bande passante. Il permet de
+s’étend ainsi du NRO jusqu’aux DTIo installés dans distribuer le Gigabit Ethernet vers l’ensemble des
+chaque logement, local à usage professionnel ou prises réseau.
+technique de la zone desservie.
+BRANCHEMENT COLONNE DE COMMUNICATION
+BOX OPÉRATEUR Réseau optique pour le très haut débit qui relie le
+Equipement d’accès aux services opérateurs, réseau d’accès opérateur sur le domaine public
+aussi nommé modem. La box opérateur offre en au câblage résidentiel du logement, du local à
+sortie des ports RJ45 (Switch Ethernet), une prise usage professionnel ou technique (voir XP C 90-486
+téléphonique et un point d’accès Wifi. paragraphe 3.1.5)
+BRANCHEMENT OPTIQUE DISPOSITIF DE TERMINAISON INTERIEUR OPTIQUE
+Liaison entre le PBO et le DTIo qui inclut le câble (DTIo)
+de branchement optique et le dispositif de Le DTIo est l’élément optique passif situé à l’intérieur
+terminaison intérieur optique (DTIo). du logement, du local à usage professionnel
+ou technique qui constitue la frontière entre
+CÂBLE DE BRANCHEMENT OPTIQUE (ACCES) la BLOM, qui relève de la responsabilité de
+Câble individuel qui relie le DTIo au point de l’opérateur de réseau et la desserte interne, qui
+branchement optique (PBO) s’il existe, ou à défaut relève de la responsabilité de l’abonné. Le DTIo
+(voir XP C 90-486 paragraphe 3.1.2) de communication, dans la gaine technique
+du local ou, pour les DTIo de service, dans le
+COFFRET 19’ coffret d’interface. Il matérialise le point optique
+Equipement fixé au mur, permettant l’installation connectorisé au niveau duquel est raccordé
+de divers modules électriques ou électroniques l’équipement actif optique fourni par l’opérateur
+les uns au-dessus des autres, en assurant leur à son abonné.
+protection. Il est utilisé pour les réseaux de
+=== PAGE 35 ===
+ANNEXES
+EMPLACEMENT OU LOCAL TECHNIQUE LOCAL AREA NETWORK (LAN)
+Emplacement ou local (selon la capacité Le LAN est généralement un réseau ethernet
+d’accueil en nombre de lots) situé en pied dont l’échelle géographique est relativement
+d’immeuble destiné à recevoir les arrivées des restreinte (par exemple une salle informatique,
+réseaux de communication des opérateurs ainsi une habitation particulière, un bâtiment ou un
+que les équipements liés à la commande, la site d’entreprise). Ce réseau local, initialement
+protection et la répartition de ces réseaux. réalisé par des câbles en cuivre (coaxial ou paires
+torsadées) se retrouve aussi constitué de liens en
+FIBER TO THE HOME (FttH) fibre optique.
+Fibre déployée jusqu’au logement ou local.
+LOCAL RACCORDABLE
+GAINE TECHNIQUE DU LOGEMENT (GTL) Un local raccordable est un logement ou local
+Emplacement du logement prévu pour regrouper à usage professionnel ou technique desservi par
+en un seul endroit toutes les arrivées des réseaux un réseau de BLOM pour lequel un raccordement
+d’énergie et de communication. La GTL final peut être réalisé afin d’établir une ligne
+contient le panneau de contrôle s’il est placé à optique depuis le NRO. Concrètement, il s’agit
+l’intérieur du logement, le tableau de répartition d’un logement ou local à usage professionnel ou
+principal et le tableau de communication, ainsi technique pour lequel toutes les infrastructures de
+que les équipements d’autres applications de fibre optique ont été déployées depuis le NRO
+communication (TV, satellite, interactivité, réseau jusqu’au PBO de rattachement.
+local, ...) lorsque ces applications sont prévues.
+OPERATEUR DE COMMUNICATIONS ELECTRONIQUES
+GAINE TECHNIQUE DE L’IMMEUBLE Toute personne physique ou morale exploitant un
+Infrastructures verticales de l’immeuble permettant réseau de communications électroniques ouvert
+le passage et l’accueil des matériels et des câbles. au public ou fournissant au public un service de
+communications électroniques.
+GESTIONNAIRE DE COFFRET D’INTERFACE
+Personne physique ou morale chargée OPERATEUR D’IMMEUBLE (OI)
+d’administrer et de gérer les interventions des Toute personne chargée de l’établissement
+différents opérateurs de services de l’immeuble ou de la gestion d’une ou plusieurs lignes dans
+au niveau de la box dédiée ou du CPE. Il assure un immeuble bâti, notamment dans le cadre
+l’entretien du coffret d’interface, de l’infrastructure d’une convention d’installation, d’entretien,
+«Lan» dédiée aux services, ainsi que l’ensemble de remplacement ou de gestion des lignes
+des équipements actifs associés (câblage de la signée avec le propriétaire ou le syndicat
+box ou du CPE, batterie et son onduleur). de copropriétaires, en application de l’article
+L. 33-6 du CPCE; l’opérateur d’immeuble n’est pas
+nécessairement un opérateur au sens de l’article
+L. 33-1 du même code.
+=== PAGE 36 ===
+ANNEXES
+OPTICAL NETWORK TERMINAL (ONT) le câble de desserte optique de l’opérateur de
+Equipement actif installé chez l’abonné qui BLOM aux câbles de distribution de la colonne de
+permet de transformer le signal optique en signal communication de la zone à desservir et/ou aux
+électrique. Une box opérateur lui est connectée câbles de branchement dans le cas où il n’y a pas
+pour la livraison des services triple-play. Ce de PBO entre les logements concernés et le PR
+modem pourra à terme évoluer vers des solutions (voir XP C 90-486 paragraphe 3.1.15).
+plus intégrées.
+POINT DE BRANCHEMENT OPTIQUE (PBO) PRISE TERMINALE OPTIQUE (PTO)
+Le PBO est le nœud de la BLOM situé au plus près Extrémité de la ligne sur laquelle porte l’obligation
+des logements et locaux à usage professionnel, d’accès imposée par les décisions ARCEP
+à partir duquel sont réalisées les opérations de n° 2009-1106 et n° 2010-1312.
+raccordement final.
+Dans les immeubles collectifs, le PBO est PRISE DE COMMUNICATION RJ45
+généralement installé dans la gaine technique de Connecteur à 8 contacts, pour câble à paires
+l’immeuble, en parties communes. torsadées.
+En dehors des immeubles collectifs, le PBO,
+rattaché à un unique SRO, est généralement RESEAU DE COMMUNICATION
+installé en façade, en borne, en chambre de Ensemble des câbles et des équipements
+génie civil ou sur poteau. permettant de transmettre des services de
+communication, les signaux véhiculés pouvant
+POINT DE MUTUALISATION (PM) OU POINT DE être numériques ou analogiques.
+MUTUALISATION DE ZONE (PMZ)
+Point d’extrémité d’une ou de plusieurs lignes au TABLEAU DE COMMUNICATION (TC)
+niveau duquel la personne établissant ou ayant Ensemble d’éléments de connexion, pouvant
+établi dans un immeuble bâti ou exploitant une intégrer des systèmes de protection et de coupure,
+ligne de communications électroniques à très situé dans le logement, qui permet de configurer
+haut débit en fibre optique donne accès à des les liens entre les réseaux d’accès et les socles de
+opérateurs à ces lignes en vue de fournir des prise de communication.
+services de communications électroniques aux
+utilisateurs finals correspondants, conformément à
+l’article L. 34-8-3 du CPCE.
+POINT DE PENETRATION
+Point d’entrée des câbles dans le bâtiment (voir
+UTE C 15-900 § 3.31).
+POINT DE RACCORDEMENT (PR)
+Point de la colonne de communication optique
+qui regroupe le raccordement de plusieurs lots
+et bâtiments sur une même propriété. Il raccorde
+=== PAGE 37 ===
+ANNEXES
+ACRONYMES
+AFNOR : Association Française de Normalisation MOA : Maitrise d’ouvrage
+ARCEP : Autorité de Régulation des Communication MOE : Maitrise d’œuvre d’exécution
+Electroniques et des Postes NF : Norme Française
+BLOM : Boucle Locale Optique Mutualisée NRO : Nœud de Raccordement Optique
+CEREMA : Centre d’Etude et d’Expertise sur les Risques, OC : Opérateur Commercial (FAI)
+l’Environnement, la Mobilité et l’Aménagement. OI : Opérateur d’Immeuble
+CPCE : Code des Postes et Communications ONT : Optical Network Terminal
+Électroniques OZ : Opérateur de Zone
+CPE : Custumer Premises Equipment PBO : Point de Branchement Optique
+DTIo : Dispositif de Terminaison Intérieure optique PM/PMZ : Point de Mutualisation de Zone
+ETEL : Espace Technique Electrique PME : Point de Mutualisation Extérieur (armoire de rue)
+FAI : Fournisseur d’Accès Internet TC : Tableau de Communication
+FttH : Fiber To The Home TGBT : Tableau Général Basse Tension
+GTL : Gaine Technique du Logement UTE : Union Technique de l’Electricité
+LAN : Local Area Network
+TEXTES DE RÉFÉRENCE
+Bien qu’il n’existe pas de textes de référence spécifiques en matière de règlementation et de normalisation
+pour la gestion des services dits «généraux» sur la BLOM, il est recommandé d’utiliser :
+• l’ensemble des textes de référence listés dans les guides pratiques Objectif fibre publiés en 2016 et 2017
+• la notion des services généraux, tels que définis dans les normes XP C 90-486 et NF C 15-100 (772.1.2),
+=== PAGE 38 ===
+Ce fascicule pratique est le fruit d’un travail collectif ouvert ayant réuni la plupart des acteurs de la filière des
+communications électroniques et de la filière électrique.
+Le groupe de travail sur les bonnes pratiques professionnelles est animé par :
+Marc LEBLANC Didier Cazes
+Président Objectif fibre Rapporteur des travaux
+marc.leblanc.fr@prysmiangroup.com didier.cazes@orange.com
+Ont collaboré à l’élaboration de ce guide pratique :
+Ainsi que l’ensemble des centres de formation référencés Objectif fibre
+Liste des centres
+référencés
+Objectif fibre remercie tout particulièrement les collaborateurs de ces entités qui ont apporté leur expertise
+=== PAGE 39 ===
+
+=== PAGE 40 ===
+Objectif fibre est une plateforme de travail ouverte
+aux acteurs concrètement impliqués dans le déploiement de la fibre optique,
+volontaires pour identifier et lever les freins opérationnels à un déploiement massif,
+en produisant des outils pratiques d’intérêt multisectoriel.
+Ce fascicule est le fruit d’un travail collectif ayant réuni
+la plupart des acteurs des filières des communications électroniques et électriques.
+objectif-fibre.fr
+etidretni
+noitcudorper
+rf.nilemah-ecapse@ladivm
+
+NILEMAH
+ECAPSE
+moC’HE
+saméhcs
+sed
+noitasilaér
+,egap
+esim
+,emsihparG
+Avec la participation de :

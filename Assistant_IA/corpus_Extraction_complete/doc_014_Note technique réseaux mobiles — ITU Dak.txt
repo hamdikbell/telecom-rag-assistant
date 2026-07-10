@@ -1,0 +1,1258 @@
+document_id      : doc_014
+nom_fichier      : Note technique réseaux mobiles — ITU Dakar.pdf
+titre_document   : Introduction aux réseaux mobiles
+type_document    : Note d'ingénierie
+domaine          : Topologie Réseaux Mobiles
+format_original  : PDF
+date_version     : Non renseignée
+nb_pages         : 116
+pages_avec_texte : 116
+pages_vides      : 0
+qualite          : bonne
+remarques        : 
+============================================================
+=== PAGE 1 ===
+Réseaux mobiles
+=== PAGE 2 ===
+Plan
+• Environnement radio-mobile
+• Concept cellulaire
+• Architecture des réseaux mobiles
+• Services
+• Interconnexion
+=== PAGE 3 ===
+Environnement radio-mobile
+Concept cellulaire
+Architecture des réseaux mobiles
+Services
+3
+=== PAGE 4 ===
+Phénomènes
+4
+=== PAGE 5 ===
+Propriétés du canal Radio-Mobile
+• 3 types de variation du canal radio-mobile :
+• Grande échelle : Fonction de la distance
+émetteur-récepteur. Pathloss ou affaiblissement
+de parcours.
+• Moyenne échelle : Shadowing ou effet de
+masque. Echelle de la taille des obstacles
+(quelques dizaines de mètres en milieu urbain et
+quelques mètres en indoor).
+• Petite échelle : Fading rapide ou évanouissement.
+Liés aux trajets multiples. Echelle de l'ordre de la
+demi-longueur d'onde.
+5
+=== PAGE 6 ===
+Dégradations de l’onde
+• Atténuation due à la distance parcourue
+(pathloss),
+• Effets de masques (shadowing effects),
+• Evanouissements (fadings) par propagation
+multitrajet.
+• Brouillages causés par d'autres émissions :
+- Interférences (co-canal ou canal adjacent),
+- Bruit ambiant.
+6
+=== PAGE 7 ===
+Caractéristiques de la propagation
+Les caractéristiques de propagation dépendent :
+• Morphologie du terrain,
+• Densité de végétation,
+• Hauteur, combinaison, nature et densité des
+bâtiments,
+• Conditions météo,
+• Etc.
+7
+=== PAGE 8 ===
+Multitrajets
+• Origine : Réflexions multiples sur les obstacles
+rencontrés par l'onde.
+• Deux effets :
+- Positif
+- Négatif
+8
+=== PAGE 9 ===
+Effets positifs du multitrajet
+• Communications réussies même en présence
+de masque : contournement des obstacles.
+9
+=== PAGE 10 ===
+Effets négatifs du multitrajet
+• Mutlipath spread = (longer path-shorter path)/c ;
+où c désigne la vitesse de la lumière.
+• Dépendance: Direction, réflectivité et distance
+entre les objets.
+10
+=== PAGE 11 ===
+Interférences
+• Co-canal
+• Canal adjacant.
+11
+=== PAGE 12 ===
+Interférence co-canal
+12
+=== PAGE 13 ===
+Interface radio-mobile
+• Caractéristiques :
+-Complexité,
+-Diffusion.
+• Environnement de transmission :
+-Changeant,
+-Emetteurs/Récepteurs mobiles,
+-Multitrajets,
+-Limitation du spectre.
+13
+=== PAGE 14 ===
+Modèles de prédiction de la
+propagation
+Différents types de modèles
+• Petite échelle : Rayleigh, Rice, Nakagami, ...
+• Grande échelle : Okumura-Hata, Walfish-
+Ikegami, ...
+14
+=== PAGE 15 ===
+Environnement radio-mobile
+Concept cellulaire
+Architecture des réseaux mobiles
+Services
+15
+=== PAGE 16 ===
+Architecture cellulaire
+• Réutilisation des fréquences:
+ Plus de capacité.
+ Plus de couverture.
+16
+=== PAGE 17 ===
+Spécificité des systèmes cellulaires
+• Gestion de la mobilité des abonnés.
+• Gestion de l’interface radio.
+17
+=== PAGE 18 ===
+Concept cellulaire
+• Problème de base = Comment desservir une région de taille
+importante (pays, continent)
+- Avec une bande de fréquences limitée,
+- Avec une densité de trafic importante, qui varie dans le temps et
+dans l’espace et pouvant augmenter,
+- Offrir des services téléphoniques et autres à des usagers
+fixes et mobiles ?
+ Concept cellulaire avec réutilisation des fréquences.
+• Mécanisme de réutilisation des fréquences :
+• Repose sur la propriété d’atténuation des signaux avec la distance.
+• Cellules utilisant la même fréquence.
+18
+=== PAGE 19 ===
+Réutilisation des fréquences
+• Principe: Repose sur l’utilisation des mêmes
+fréquences porteuses pour couvrir des zones
+différentes séparées par des distances suffisantes
+pour que l’interférence co-canal ne soit pas
+importante.
+19
+=== PAGE 20 ===
+Notion de motif
+Concept cellulaire : Spectre de
+fréquences disponible limité par
+opérateur et système =>
+réutiliser les mêmes fréquences
+à une distance suffisante pour
+éviter les interférences.
+D: Distance inter motif.
+“Réutiliser” F1,F2,F3 si
+C/I > seuil (e.g. 7 dB)
+C=signal utile
+I: signal d’interférence
+( Co-Channel interference)
+20
+=== PAGE 21 ===
+Cellule
+Surface géographique dont les limites sont fixées
+par :
+• Puissance transmise et la sensibilité des
+récepteurs,
+• Rapport C/I fixé par le système,
+• Capacité à gérer le maximum de communications
+possibles sur la surface allouée avec la QoS
+demandée,
+• Intégration de la cellule dans l’environnement
+(CEM, supports matériels, …)
+21
+=== PAGE 22 ===
+Structure interne d’une cellule
+1. Zone de service : partie où tout mobile ne peut être
+connecté qu’à cette cellule,
+2. Zone interne de la zone de service : couverture des mobiles
+proches de la station, fréquences utilisées moins protégées,
+3. Zones de transfert (pour le HO).
+22
+=== PAGE 23 ===
+Contraintes sur la taille des cellules
+Contraintes différentes selon l’environnement :
+• Milieu rural :
+- Grandes cellules (3 – 30 km),
+- Facteurs dimensionnant : puissance,
+sensibilité,
+• Milieu urbain :
+- Taille réduite (300 m à 3 km),
+- Facteur limitant : rapport C/I.
+23
+=== PAGE 24 ===
+Architecture cellulaire
+24
+=== PAGE 25 ===
+Couverture indoor et outdoor
+25
+=== PAGE 26 ===
+Conclusions
+• Environnement radio-mobile : complexe et en
+fluctuation constante,.
+• Environnement cellulaire : contraintes de
+réutilisation (QoS et capacité).
+• Planification, optimisation et exploitation
+complexes.
+26
+=== PAGE 27 ===
+Environnement radio-mobile
+Concept cellulaire
+Architecture des réseaux mobiles
+Services
+27
+=== PAGE 28 ===
+Architecture des réseaux Mobiles
+GSM
+GPRS
+UMTS
+NGN
+28
+=== PAGE 29 ===
+Historique
+1G - NMT ( )
+Nordic Mobile Telephone
+ Mise en service en 1981
+ Basée sur une technologie de téléphonie analogique sans-fil. Sa
+technologie de modulation radio est similaire à celle utilisée par les
+stations radio FM.
+AVANTAGES INCONVENIENTS
+1er radiotéléphones analogiques sans fils Taille imposante des équipements
+Pas de confidentialité de communications
+Réseaux saturés
+29
+=== PAGE 30 ===
+2G - GSM (
+Global system of mobile communication)
+ Développée à partir de 1990;
+ Représente la première technologie de téléphonie numérique sans fil ;
+ Son débit moyen est similaire à celui du FAX, c'est-à-dire 9,6 kbits/sec.
+AVANTAGES INCONVENIENTS
+Meilleure qualité d’écoute Débit: envoi de donnés lentes
+Taille réduite
+Confidentialité des communications
+30
+=== PAGE 31 ===
+2.5G – GPRS (General Packet Radio Service)
+ Débit théorique est de l’ordre de 171, 2 kbit/s, et le débit réel est de
+l’ordre de 30 kbit/s.
+ L’objectif principal de cette évolution est d’accéder aux réseaux IP.
+AVANTAGES INCONVENIENTS
+Débit Pas d’accès satisfaisant à internet
+Accès WAP (Internet allégé) Réseau GSM déjà saturés
+Facturation à la donnée Aucune application décisive pour le
+grand public
+Connexion permanente possible
+Support de plusieurs niveaux de qualité de
+service
+31
+=== PAGE 32 ===
+2.75G – EDGE (
+Enhanced Data for GSM Evolution )
+ développé au cours de l’année 2005;
+ débits réels de l’ordre de 177 kbits/s ;
+ introduit une nouvelle modulation : 8-Phase Shift Keying (8-PSK) .
+AVANTAGES INCONVENIENTS
+Solution alternative moins onéreuse que la 3G Obligation de changer de terminal
+Débit plus élevé que le GPRS
+32
+=== PAGE 33 ===
+3G – UMTS (
+Universal Mobile Telecommunication System)
+ développé en 2004 sous sa première version Release 99 (R99) ;
+ fonctionne sur la bande de fréquences 1900-2000 MHz et permet un débit
+réel de l’ordre de 384 kbits/s (8 fois plus rapide que le GPRS).
+AVANTAGES INCONVENIENTS
+Accès internet haut-débit depuis un coût
+équipement mobile ou un ordinateur
+Visiophonie Changement des équipements usagers
+Télévision
+33
+=== PAGE 34 ===
+Résumé
+2G 2.5G 3G
+GSM GPRS EDGE UMTS
+UMTS
+GSM GPRS EDGE
+5 MHz carrier
+200 KHz carrier 200 KHz carrier 200 KHz carrier
+2 Mbps peak data
+8 full-rate time slots 115 Kbps peak data rates Data rates up to 384
+rates
+16 half-rate time Kbps
+New IMT-2000 2 GHz
+slots 8-PSK modulation
+spectrum
+Higher symbol rate
+HSCSD
+HSCSD
+Circuit-switched data
+64 Kbps peak data
+rates
+34
+=== PAGE 35 ===
+Architecture des réseaux Mobiles
+GSM
+GPRS
+UMTS
+NGN
+35
+=== PAGE 36 ===
+Architecture du réseau GSM
+RTC
+RNIS
+2/3G
+BSC
+MS BTS
+MSC
+GMSC
+BTS BSC
+VLR
+MS
+EIR
+BTS
+AUC
+MS HLR
+36
+=== PAGE 37 ===
+Architecture GSM
+• Mobile Station (MS)
+Mobile Equipment (ME)
+Subscriber Identity Module (SIM)
+• Base Station Subsystem (BSS)
+Base Transceiver Station (BTS)
+Base Station Controller (BSC)
+• Network Switching Subsystem(NSS)
+Mobile Switching Center (MSC)
+Home Location Register (HLR)
+Visitor Location Register (VLR)
+Authentication Center (AUC)
+Equipment Identity Register (EIR)
+37
+=== PAGE 38 ===
+Mobile Station (MS)
+• La Mobile Station (MS)est composée du :
+- Mobile Equipment (le terminal GSM) et du
+- Subscriber Identity Module (SIM).
+38
+=== PAGE 39 ===
+Mobile Equipment
+• Le Mobile Equipment est identifié (exclusivement) à
+l'intérieur de n'importe quel réseau GSM par
+l'International Mobile Equipment Identity (IMEI).
+• Les terminaux GSM sont divisés en cinq classes en
+fonction de leur puissance maximale de transmission
+sur le canal radio, qui varie entre un maximum de 20
+Watt et un minimum de 0.8 watt.
+39
+=== PAGE 40 ===
+Carte SIM
+• La carte SIM contient l'International Mobile Subscriber Identity (IMSI), qui
+sert à identifier l'abonné dans
+n'importe lequel des systèmes GSM, et les procédures
+de cryptographie qui sauvegardent le secret de l'information de
+l'utilisateur ainsi que d'autres données telles que, par exemple, la
+mémoire alphanumérique du téléphone et la mémoire relative aux
+messages de texte (SMS).
+• L'IMSI présente la structure suivante: MCC / MNC / MSIN
+où:
+· MCC = Mobile Country Code (2 ou 3 chiffres, pour la France 33)
+· MNC = Mobile Network Code (2 chiffres, en France 06)
+· MSIN = Mobile Station Identification Number (maximum 10 chiffres)
+40
+=== PAGE 41 ===
+Le sous-système radio BSS
+(Base Station Sub-system)
+Sa fonction principale est la gestion de l'attribution des ressources radio
+indépendamment des abonnés, de leur identité ou de leur communication.
+41
+=== PAGE 42 ===
+La station de base BTS
+(Base Transceiver Station)
+La Base Transceiver Station contient tous les émetteurs-récepteurs
+appelés TRX reliés à la cellule et dont la fonction est de transmettre
+et recevoir des informations sur le canal radio en proposant une
+interface physique entre la Mobile Station et le BSC.
+42
+=== PAGE 43 ===
+Fonctions de la BTS
+(1/2)
+• Mesures des interférences sur les canaux non alloués à des communications (idle
+channels).
+• Mesures sur la liaison montante (uplink), servant à l'algorithme de décision du
+handover.
+• Calcul du Timing Advance (avance de temps) pour la synchronisation temporelle,
+selon la distance qui sépare la BTS du mobile.
+• Détection des demandes d'accès des mobiles reçus sur le canal de contrôle
+commun (RACH).
+• Détection des messages de handover access (HO ACCESS).
+• La capacité de gérer les canaux Full Rate et Half Rate.
+• La gestion de la Diversité d’Antennes, autrement dit l'utilisation de deux antennes
+de réception afin d'améliorer la qualité de signal reçu; les deux antennes
+reçoivent le même signal, indépendamment l'une de l'autre et sont atteintes
+différemment par le fading: la probabilité qu'elles soient atteintes en même temps
+par un fading important est presque nulle.
+• La supervision du Rapport des Ondes Statiques (ROS) en antenne.
+43
+=== PAGE 44 ===
+Fonctions de la BTS
+(2/2)
+• Le Frequency Hopping (FH): la variation de fréquence utilisée dans un canal radio
+à des intervalles réguliers afin d’améliorer la QoS à travers la diversité dans la
+fréquence.
+• Discontinuous Transmission (DTX) soit dans le uplink que dans le downlink.
+• Le Contrôle Dynamique de la Puissance (DPC) de la MS et des BTS: le BSC
+détermine la puissance optimale avec laquelle la MS et le BTS effectuent la
+transmission sur le canal radio.
+• La gestion des algorithmes de chiffrage: l'information de l'utilisateur est
+cryptographiée afin de garantir à l'abonné une certaine réserve sur le canal du
+trafic et sur celui de codage. Le processus de cryptographie des données
+doit être mis en oeuvre par le BTS sur les informations transmises sur
+le canal radio; l'algorithme de cryptographie qui doit être utilisé est
+transmis au BTS par le BSC sur la base des indications reçues par le
+MSC et la clef cryptographique est unique pour chaque utilisateur. Le standard
+GSM Phase II supporte 8 algorithmes de chiffrage.
+• Le monitorage de la connexion radio se fait en relevant les signaux
+radiofréquences, ces relevés sont ensuite envoyés au BSC pour l'élaboration afin
+d'assurer un haut niveau de qualité à la communication radio.
+44
+=== PAGE 45 ===
+BSC
+Le contrôleur de station gère les ressources radio pour une ou plusieurs BTS,
+à travers le monitorage de la connexion entre la BTS et les MSC (il s'agit de
+centrales de commutation qui offrent la liaison au réseau fixe ou à d'autres
+réseaux), et aussi à travers les canaux radio, le codage, le frequency hopping
+et les handovers.
+45
+=== PAGE 46 ===
+Fonctions du BSC
+• La gestion et la configuration du canal radio : il doit choisir pour chaque
+appel la cellule la mieux adaptée et doit sélectionner à l'intérieur de celle-
+ci le canal radio le plus adapté à la mise en route de la communication.
+• La gestion de handover intra BSC : il décide, sur la base des relevés reçus
+par la BTS, le moment pour effectuer le handover, autrement dit, le
+changement de cellule lors des déplacements de l'utilisateur pendant
+une conversation, à l'intérieur de la surface de couverture de sa
+compétence.
+• Les fonctions de décodage des canaux radio Full Rate (16 kbps) ou Half
+Rate (8 kbps) pour des canaux à 64 kbps.
+46
+=== PAGE 47 ===
+Le sous-système réseau NSS
+(Network Station Sub-system)
+Il assure principalement les fonctions de commutation et de routage. C'est
+donc lui qui permet l'accès au réseau public RTCP ou RNIS. En plus des
+fonctions indispensables de commutation, on y retrouve les fonctions de
+gestion de la mobilité, de la sécurité et de la confidentialité qui sont
+implantées dans la norme GSM.
+47
+=== PAGE 48 ===
+Le
+MSC (Mobile Services Switching Center)
+• Le MSC est l'élément central du NSS. Il gère grâce aux informations reçues
+par le HLR et le VLR, la mise en route et la gestion du codage de tous les
+appels directs et en provenance de différents types de réseau tels que
+PSTN, ISDN, PLMN. Il développe aussi la fonctionnalité du gateway face
+aux autres composants du système et de la gestion des processus de
+handover, et il assure la commutation des appels en cours entre des BSC
+différents ou vers un autre MSC.
+48
+=== PAGE 49 ===
+Fonctions du MSC
+(Mobile Services Switching Center)
+• L'authentification de l'auteur de l'appel: l'identification de la MS à l'origine
+de l'appel est nécessaire pour déterminer si l'utilisateur est en droit de
+bénéficier du service.
+• La discrétion quant à l'identité de l'utilisateur, pour pouvoir garantir la
+réserve sur son identité sur le canal radio, même si toutes les informations
+sont cryptographiées, le système se garde toujours de transmettre l'IMSI
+attribué lors de la signature du contrat par l'usager; par contre l'on
+attribue le Temporary Mobile Subscriber Identity (TMSI), au moment de
+l'appel car il ne présente qu'une utilité temporaire : le MSC a aussi pour
+mission de mettre en relation le TMSI et le IMSI et lorsque le mobile
+se déplace sur l'aire de location contrôlée par un autre MSC, il doit lui
+attribuer un nouveau TMSI.
+• Le processus de handover: Un utilisateur peut, sur le réseau GSM,
+continuer d'utiliser le service même quand, pendant une conversation,
+il franchit les limites de la cellule dans laquelle il se trouve.
+49
+=== PAGE 50 ===
+Le HLR (Home Location Register)
+• Lorsqu'un utilisateur souscrit à un nouvel abonnement au réseau GSM,
+toutes les informations qui concernent son identification (abonnés) sont
+mémorisées sur le HLR. Il a pour mission de communiquer au VLR
+quelques données relatives aux abonnés, à partir du moment où ces
+derniers se déplacent d'une location area à une autre. A l'intérieur du HLR
+les abonnés sont identifiés comme suit :
+MSISDN = CC / NDC / SN
+où :
+- CC = Country Code, indicatif international (le CC français est 33)
+- NDC = National Destination Code, indicatif national de l'abonné sans le
+zéro
+- SN = Subscriber Number, numéro qui identifie l'utilisateur mobile
+50
+=== PAGE 51 ===
+Fonctions du HLR (Home Location Register)
+• La sécurité : dialogue avec l'AUC et le VLR.
+• L'enregistrement de la position : dialogue avec le VLR et MSC.
+• La gestion des données relatives à l'abonné : dialogue avec l'OMC et le VLR.
+51
+=== PAGE 52 ===
+Le VLR (Visitor Location Register)
+1/2
+Le Visitor Location Register (VLR) est une base de données qui mémorise
+de façon temporaire les données concernant tous les abonnés qui
+appartiennent à la surface géographique qu'elle contrôle. Ces données sont
+réclamées à l'HLR auquel l'abonné appartient. Généralement pour simplifier
+les données réclamées et ainsi la structure du système, les constructeurs
+installent le VLR et le MSC côte à côte, de telle sorte que la surface
+géographique contrôlée par le MSC et celle contrôlée par le VLR
+correspondent.
+52
+=== PAGE 53 ===
+Le VLR (Visitor Location Register)
+2/2
+• Temporary Mobile Subscriber Identity (TMSI), il est employé comme
+garant de la sécurité du IMSI, et il est attribué à chaque changement de
+LA.
+• La condition de la MS (en veille, occupée, éteinte)
+• L'état des services complémentaires comme Call Waiting, Call Divert, Call
+Barring, etc.
+• Les types de services auxquels l'abonné a souscrit et auxquels il a droit
+d'accès (voix, service de données, SMS, d'autres services auxiliaires).
+• La Location Area Identity (LAI) qui comprend la MS faisant partie du
+groupe contrôlé par le MSC/VLR.
+53
+=== PAGE 54 ===
+L'AuC (Authentication Center)
+1/2
+• Le Centre d'authentification est une fonction du système qui a pour but
+de vérifier si le service est demandé par un abonné autorisé, et ceci en
+fournissant soit les codes pour l'authentification que pour le chiffrage.
+• Le mécanisme d' authentification vérifie la légitimité de la SIM sans
+transmettre, pour autant, sur le canal radio les informations personnelles
+de l'abonné, telles le IMSI et la clef de chiffrage dans le but de vérifier si
+l'abonné qui essaye d'accéder au service est autorisé et n'est pas abusif;
+le chiffrage par contre génère quelques codes secrets qui serviront pour
+cryptographier tous les échanges qui ont lieu sur le canal radio.
+54
+=== PAGE 55 ===
+L'AuC (Authentication Center)
+2/2
+L'authentification se fait de façon systématique chaque fois que la MS se
+connecte au réseau et plus précisément dans les cas suivants :
+• Chaque fois que la MS reçoit ou émet un appel.
+• A chaque mise à jour de la position de la MS (location updating).
+• A chaque demande de mise en activité, de cessation d'activité ou de
+l'utilisation des services supplémentaires.
+55
+=== PAGE 56 ===
+Le sous-système opérationnel OSS
+(Operating Sub-System)
+ Il assure la gestion et la supervision du réseau. C'est la fonction dont
+l'implémentation est laissée avec le plus de liberté dans la norme GSM. La
+supervision du réseau intervient à de nombreux niveaux :
+- Détection de pannes.
+- Mise en service de sites.
+- Modification de paramétrage.
+- Réalisation de statistiques.
+ Dans les OMC (Operation and Maintenance Center), on distingue l'OMC/R
+(Radio) qui est relié à toutes les entités du BSS, à travers les BSC, l'OMC/S
+(System) qui est relié au sous système NSS à travers les MSC. Enfin
+l'OMC/M (Maintenance) contrôle l'OMC/R et l'OMC/S.
+56
+=== PAGE 57 ===
+Les interfaces
+• L’interface Um
+C’est l’interface entre les deux sous systèmes MS et la BTS. On la nomme
+couramment "interface radio" ou "interface air".
+• L’interface Abis
+C’est l’interface entre les deux composants du sous système BSS : la
+BTS (Base Station Transceiver) et le BSC (Base Station Controler).
+• L’interface A
+C’est l’interface entre les deux sous systèmes BSS (Base Station Sub
+System) et le NSS (Network Sub System).
+57
+=== PAGE 58 ===
+Architecture des réseaux Mobiles
+GSM
+GPRS
+UMTS
+NGN
+58
+=== PAGE 59 ===
+Motivation
+• le transport des données sur le réseau GSM
+n'autorise qu'au mieux des débits de 9,6 kbit/s.
+• C'est pourquoi la technologie GPRS (General Packet
+Radio Service) a été définie, permettant de
+contourner le problème de monopolisation de canal,
+et par la même de résoudre le problème de la
+facturation à la durée, ainsi que de permettre des
+débits résolument plus importants.
+59
+=== PAGE 60 ===
+GPRS
+• Des débits élevés : Les débits proposés par GPRS sont supérieurs au débit de 9,6
+kbit/s offert par GSM pour le transfert de données: Ceci est possible en
+configurant l'équipement mobile afin d'utiliser plusieurs ITs (Intervalles de temps)
+dans les sens montants et descendants. En pratique, un équipement GPRS peut
+généralement utiliser 4 ITs dans le sens descendant et 2 ITs dans le sens montant.
+Les débits obtenus sont alors de 50 kbit/s et 20 kbits/s respectivement.
+• Une facturation au volume ou au contenu : Le GPRS permet de facturer les
+services en fonction du volume (nombre de paquets échangés) ou en fonction du
+contenu (e.g., par image envoyée), à la différence de la politique de facturation à
+la durée pour le transfert de données en mode circuit. Cela permet de disposer
+d'une session de données « permanente » sans que l'usager ait à payer pour les
+périodes d'inactivité et sans allocation de ressource de manière statique.
+60
+=== PAGE 61 ===
+GPRS Vs GSM
+GPRS Vs GSM
+1. Support des deux commutation de circuit uniquement.
+commutations de circuit
+et de paquet.
+2. MS utilises des Automatic Pas de re-transmission sur les MS
+retransmission (ARQ) pour
+retransmettre les trames erronnées.
+3. Multiple time slots peuvent Single time slot par usager
+être affectés à un usager.
+4. Un time slot peut être alloué Single time slot par usager
+à plusieurs usagers.
+5. Facturation complexe Facturation simple basée sur la durée
+(basée sur le volume, la Q.o.S. )
+61
+=== PAGE 62 ===
+Architecture GPRS
+BTS
+BSC
+BTS
+PSTN
+MSC/VLR Network
+BSC
+Iub
+BTS
+HLR/AuC
+EIR/SMSC
+SGSN
+Backbone
+Charging
+network Internet
+Border Gateway (CG)
+(IP based)
+Gateway (BG)
+GGSN
+Fire Wall
+(FW)
+Inter-PLMN
+Intranet
+network
+Domain Name Server
+(DNS) 62
+=== PAGE 63 ===
+Impact du GPRS sur GSM
+Entités GSM/GPRS Logiciel Matériel
+BTS Extension requise Aucun changement
+BSC Extension requise Interface PCU
+MSC/VLR Extension requise Aucun changement
+HLR Extension requise Aucun changement
+Nouvelles entités
+MS Mobile Station
+SGSN Serving GPRS Support Node
+GGSN Gateway GPRS Support Node
+CGF Charging Gateway Function
+OMC-G Operations and Maintenance Centre
+GPRS
+63
+=== PAGE 64 ===
+SGSN
+L’entité SGSN (Service GPRS Support Node) se charge dans son aire de service des
+transmissions de données entre les stations mobiles et le réseau mobile.
+Le SGSN est connecté à plusieurs BSC et présent dans le site d’un MSC.
+Le SGSN :
+• Authentifie les stations mobiles GPRS
+• Prend en charge l’enregistrement des stations mobiles au réseau GPRS.
+• Prend en charge la gestion de la mobilité des stations mobiles. En effet, une station
+mobile doit mettre à jour sa localisation à chaque changement de zone de routage.
+• Etablit, maintient et libère les contextes PDP, qui correspondent à des sessions de
+données permettant à la station mobile d'émettre et de recevoir des données.
+• Relaie les paquets de données de la station mobile au réseau externe ou du réseau à
+La station mobile
+• Collecte les données de taxation de l’interface air
+• S’interface à d’autres noeuds (HLR, MSC, BSC, SMSC, GGSN, Charging Gateway).
+64
+=== PAGE 65 ===
+GGSN
+L’entité GGSN (Gateway GPRS Support Node) joue le rôle d’interface à des réseaux de données
+Externes (e.g., X.25, IP). Elle décapsule des paquets GPRS provenant du SGSN les paquets de
+données émis par le mobile et les envoie au réseau externe correspondant. Egalement, le GGSN
+permet d’acheminer les paquets provenant des réseaux de données externes vers le SGSN du
+mobile destinataire. Le GGSN est généralement présent dans le site d’un MSC. Il existe un GGSN
+ou un nombre faible de GGSN par opérateur
+Le GGSN :
+• Joue le rôle d’interface aux réseaux externes de type IP ou X.25 même si en pratique
+seule l'interface vers des réseaux IP est mise en oeuvre.
+• Ressemble à un routeur. D’ailleurs dans de nombreuses implantations, il s’agit d’un
+routeur IP avec des fonctionnalités supplémentaires.
+• Relaie les paquets aux stations mobiles à travers un SGSN; Il faut noter que les paquets
+ne sont pas délivrés à la station mobile si cette dernière n’a pas activé un contexte PDP.
+• Route les paquets émis par la station mobile à la destination appropriée.
+• Filtre le trafic usager.
+• Collecte les données de taxation associées à l’usage des ressources entre SGSN et GGSN.
+• S’interface à d’autres noeuds (SGSN, HLR, Charging Gateway).
+65
+=== PAGE 66 ===
+PCU
+Pour déployer le GPRS dans les réseaux d'accès, on réutilise les
+infrastructures et les systèmes existants. Il faut leur rajouter une entité
+responsable du partage des ressources et de la retransmission des données
+erronées, l'unité de contrôle de paquets (PCU, Packet Control Unit) par une
+mise à jour matérielle et logicielle dans les BSCs.
+66
+=== PAGE 67 ===
+Backbones GPRS
+L’ensemble des entités SGSN, GGSN, des routeurs IP éventuels reliant les
+SGSN et GGSN et les liaisons entre équipements est appelé réseau fédérateur
+GPRS (GPRS backbone). On peut distinguer deux types de backbones GPRS :
+• Backbone intra-PLMN : il s’agit d’un réseau IP appartenant à l’opérateur de
+Réseau GPRS permettant de relier les GSNs de ce réseau GPRS.
+• Backbone inter-PLMN : Il s’agit d’un réseau qui connecte les GSNs de
+différents opérateurs de réseau GPRS. Il est mis en oeuvre s’il existe un
+accord de roaming entre deux opérateurs de réseau GPRS. Deux backbones
+Intra-PLMN peuvent être connectés en utilisant des Border Gateways
+(BGs).
+67
+=== PAGE 68 ===
+CGF
+La passerelle de taxation (CGF, Charging Gateway Function) permet le
+transfert des informations de taxation du SGSN et du GGSN au système de
+facturation (BS, Billing System). L'entité CGF peut être implantée de façon
+centralisée ou de manière distribuée en étant intégrée aux noeuds SGSN et
+GGSN. L'interface entre les GSNs et l'entité CGF est supportée par le
+protocole GTP.
+68
+=== PAGE 69 ===
+Débits GPRS
+Schéma de Débit (Kbit/s)
+Débit utilisable
+Codage Interface Air
+CS-1 9,05 6,8
+CS-2 13,4 10,4
+CS-3 15,6 11,7
+CS-4 21,4 16,0
+69
+=== PAGE 70 ===
+De GPRS vers EDGE
+Le GPRS est lui-même susceptible d'évoluer vers la technologie EDGE
+(Enhanced Data Rates for GSM Evolution). Cette dernière propose un débit
+supérieur (en pratique 100 kbit/s) et nécessite une modification technique
+moindre que pour l'UMTS (Elle est qualifiée à ce titre de technologie 2,75 G).
+Elle est en revanche beaucoup plus onéreuse que la migration GSM/GPRS car
+elle nécessite une nouvelle technologie de modulation.
+70
+=== PAGE 71 ===
+Architecture des réseaux Mobiles
+GSM
+GPRS
+UMTS
+NGN
+71
+=== PAGE 72 ===
+UMTS
+Universal Mobile Telecommunications System
+ C’est une des technologies de téléphonie mobile de troisième
+génération (3G)
+ Elle est parfois aussi appelée 3GSM
+ Le déploiement de l'UMTS a été freiné en raison de son coût.
+ La particularité des technologies 3G est d’avoir un réseau cœur IP.
+72
+=== PAGE 73 ===
+ L'UMTS repose sur la technique d'accès multiple W-CDMA (Wideband
+Code Division Multiple Access).
+ Les fréquences allouées pour l'UMTS sont 1885-2025 MHz et 2110-2200
+MHz.
+ L'UMTS permet théoriquement des débits de transfert de 1,920 Mbit/s,
+mais en pratique, autour de 384 kbit/s…
+73
+=== PAGE 74 ===
+Hiérarchie des cellules de L’UMTS
+Tout comme le réseau GSM, l’UMTS est divisé en plusieurs cellules de
+tailles variables. Chacune d’entre elles est présente en fonction de la
+densité de population à servir et de la vitesse de mobilité. L’accès par
+satellite est une extension.
+74
+=== PAGE 75 ===
+Les Services De L’UMTS
+Sur l’axe des ordonnées se trouve le débit demandé pour le service en
+question. Chacun des services est regroupé par leur type de connexion
+(bidirectionnel, unidirectionnel, diffusion point/multipoint).
+75
+=== PAGE 76 ===
+Réseau d’accès UTRAN
+Le réseau d’accès UTRAN est doté de plusieurs fonctionnalités:
+ Transférer les données générées par l’usager.
+ Permet la confidentialité et la protection des informations.
+ Permet une estimation de la position géographique
+ Se charge d’allouer et de maintenir des ressources radio nécessaires à la
+communication.
+76
+=== PAGE 77 ===
+Réseau cœur
+Le réseau coeur de l’UMTS est composé de trois parties :
+- Le domaine CS (Circuit Switched) utilisé pour la téléphonie .
+- Le domaine PS (Packet Switched) qui permet la commutation de paquets.
+- Les éléments communs aux domaines CS et PS .
+Ces deux domaines permettent aux équipements usagers de pouvoir gérer
+simultanément une communication paquets et circuits.
+77
+=== PAGE 78 ===
+Architecture globale du réseau UMTS
+78
+=== PAGE 79 ===
+ NodeB : Le rôle principal du NodeB est d’assurer les fonctions de réception
+et de transmission radio pour une ou plusieurs cellules du réseau d’accès
+de l’UMTS avec un équipement usager. Le NodeB travaille au niveau de la
+couche physique du modèle OSI . Nous pouvons trouver deux types de
+NodeB:
+NodeB avec antennes sectorielles NodeB avec antenne omnidirectionnelle
+ RNC : Le rôle principal du RNC est de router les communications entre le
+NodeB et le réseau cœur de l’UMTS. Il travaille au niveau des couches 2 et 3
+du modèle OSI (contrôle de puissance, allocation de codes).
+79
+=== PAGE 80 ===
+ Le GGSN (Gateway GPRS Support Node) est une passerelle vers les
+réseaux à commutation de paquets extérieurs tels que l’Internet.
+ Le SGSN (Serving GPRS Support Node) est une passerelle permettant
+l'acheminement des données dans les réseaux mobiles GPRS. Il maintient
+les informations identifiant l'abonné et les services utilisés. Il contrôle la
+localisation du mobile sur une "Routing Area".
+ Le GMSC (Gateway Mobile Switching Centre) fournit la fonction EDGE
+pour les réseaux GSM . Pour les appels mobiles, il interagit avec le HLR
+(Home Location Register) pour obtenir des informations de routage.
+ Le VLR (visitor local register) est une base de données temporaire
+contenant des informations sur tous les utilisateurs (Mobile Stations) du
+réseau.
+80
+=== PAGE 81 ===
+ Le MSC est un équipement de téléphonie mobile (2G/3G) en charge du
+routage dans le réseau, de l'interconnexion avec les autres réseaux et de
+la coordination des appels. à chaque MSC est associé un VLR qui connaît
+les informations détaillées sur les usagers que le MSC doit gérer.
+ Authentication Center (AuC), désigne une fonction d'authentification de
+la carte SIM(Subscriber Identity Module) utilisée sur un réseau de mobiles
+GSM. L'AuC est associé au HLR (Home Location Register).
+ Le registre des terminaux (noté EIR pour Equipement Identity Register) : il
+s'agit d'une base de données répertoriant les terminaux mobiles.
+81
+=== PAGE 82 ===
+Contraintes
+L’UMTS est une excellente solution du point de vue technique .ses
+contraintes proviennent essentiellement:
+ Investissement dans la licence?
+ Rentabilité (ARPU suffisant? Culture consommateurs?)
+ Achat de matériel
+ installation massive sur le territoire national
+ Achat de spectre d'émission
+ exploitation, nouveaux terminaux
+82
+=== PAGE 83 ===
+Architecture des réseaux Mobiles
+GSM
+GPRS
+UMTS
+NGN
+83
+=== PAGE 84 ===
+Evolution des Réseaux Télécoms
+• Avant: principalement le service téléphonique classique
+• Aujourd’hui: Développement des NGN + Multiplication des Opérateurs
+• Problématique de l’interconnexion et de la convergence.
+84
+=== PAGE 85 ===
+Quel genre d’architecture NGN?
+L’évolution des Télécoms répond principalement à une double
+
+attente:
+• La convergence des Réseaux (fixe/Mobile et Voix/données)
+• L’intégration de Services multimédias
+Objectif: • Découpler la fourniture du service de son transport
+indépendamment du mode d’accès .
+• Garantir l’intérêt du consommateur et la concurrence sur
+le marché.
+85
+=== PAGE 86 ===
+Principe de l’architecture NGN
+Le passage à une architecture NGN s’inscrit avant tout:
+Diminution des coûts Passage à une infrastructure unique basée sur IP
+le commutateur traditionnel est scindé en deux éléments distincts:
+Le Média Gateway Assurer le Transport
+Le Softswitch Assurer le contrôle d’Appel
+86
+=== PAGE 87 ===
+87
+=== PAGE 88 ===
+Architecture de référence
+• Ces couches sont :
+• Indépendantes
+• Communiquent entre elles via des interfaces ouvertes
+• Cette structure:
+Garantie une meilleure flexibilité et une implémentation de nouveaux
+services plus efficaces
+Assure une interconnexion d’un réseau NGN avec d’autres réseaux
+(NGN ou Traditionnels)
+88
+=== PAGE 89 ===
+Couche Accès
+• Regroupe les équipements des utilisateurs permettant la gestion de
+l’accès au réseaux
+(Selon une technologie d’accès)
+89
+=== PAGE 90 ===
+Couche Transport
+• Responsable de l’acheminement du trafic voix ou données
+(selon le protocole utilisé)
+• L’équipement important à ce niveau : MGW
+(responsable de l’adaptation des protocoles de transport)
+90
+=== PAGE 91 ===
+Couche de contrôle
+• Gère l’ensemble des fonctions de contrôle de services et de contrôle d’appels
+• L’équipement important à ce niveau est le Softswitch
+(Serveur d’appel)
+91
+=== PAGE 92 ===
+Couche d’exécution des Services
+• Regroupe l’ensemble des fonctions permettant la fourniture de services dans
+un réseau NGN.
+• Les équipements importants à ce niveau sont:
++les Serveurs d’applications
++les «Enablers» qui gèrent l’information
+• L’utilisation du :
++ SIP pour des sessions multimédia
++ IP pour le service de voix
+92
+=== PAGE 93 ===
+Couche Applications
+• Regroupe les différent services et applications susceptible d’être offerts dans une
+architecture NGN.
+• Regroupe l’environnement de création de service qui s’appuie sur les serveurs
+d’application et les « Enablers » (Couche d’exécution de services)
+93
+=== PAGE 94 ===
+La migration vers Les NGN
+Introduction de nouvelles
+technologies au cœur du réseau
+Nouvelles Problématiques en terme de
+Régulation
+Réseau
+94
+=== PAGE 95 ===
+Migration vers les Réseaux NGN
+Apparaît comme
+La Migration vers les NGN Processus inévitable
+(Double convergence Voix/Données et Fixe/Mobile)
+Longue
+(de 10 20ans)
+Cette Migration s’annonce: Incomplète
+(Architectures Traditionnelles)
+Difficile à court terme
+(solutions concurrentes)
+95
+=== PAGE 96 ===
+Environnement radio-mobile
+Concept cellulaire
+Architecture des réseaux mobiles
+Services
+96
+=== PAGE 97 ===
+GSM
+Déroulement d’une connexion
+(1/5)
+• Une BTS à plusieurs canaux (multiplexage en fréquence) dont un réservé à
+la signalisation
+• Lorsque qu’on allume un portable, il parcourt les canaux de signalisation
+• possibles pour trouver une ou plusieurs BTS
+■ S’il en trouve plusieurs, il sélectionne celle qu’il reçoit le mieux ou la
+moins occupée
+■ S’il n ’en trouve aucune, il réessaie périodiquement (watch dog)
+• Une fois la BTS sélectionnée, il effectue une requête de connexion sur
+celle-ci.
+97
+=== PAGE 98 ===
+GSM
+Déroulement d’une connexion
+(2/5)
+• Pour se connecter, le portable donne son identifiant
+■ stocké dans la carte SIM (carte à microprocesseur)
+■ + éventuellement l ’identifiant du portable (lutte contre le vol de
+portables)
+• La BTS vérifie si elle peut prendre la connexion
+■ pour éviter la surcharge d ’une BTS
+■ si elle ne peut pas, elle envoie un message ALERT pour que le portable
+cherche une autre BTS
+• La BTS transmet la demande de connexion à la BSC qui transmet au MSC
+auquel elle est associée.
+98
+=== PAGE 99 ===
+GSM
+Déroulement d’une connexion
+(3/5)
+• Le MSC enregistre la localisation du portale et transmet au VLR
+■ le VLR enregistre la localisation du portable (MSC et zone de localisation
+associée)
+■ Une « zone de localisation » est définie par un ensemble de MSC.
+• le VLR transmet au HLR (unique ou dupliqué pour le réseau complet)
+■ le HLR possède une table de tous les identifiants des abonnés ainsi que
+leur dernière localisation et leur clé secrète
+■ le HLR demande au VLR de la dernière localisation d ’annuler
+l’enregistrement
+(pb. si l ’abonné est actif dans le VLR en question…)
+99
+=== PAGE 100 ===
+GSM
+Déroulement d’une connexion
+(4/5)
+100
+=== PAGE 101 ===
+GSM
+Déroulement d’une connexion
+(5/5)
+• Une fois la connexion autorisée et la clé de session (CS) reçue, la BTS
+attribue un canal au portable
+• Toutes les communications seront dorénavant cryptées avec la clé de
+session
+■ C ’est la BTS qui décrypte… Les communications entre BTS et MSC,
+entre MSC et RTC sont câblées donc cryptage interdit...
+101
+=== PAGE 102 ===
+GSM
+Établissement d’une
+communication vers un portable
+• Le MSC (ou son équivalent pour le RTC) demande au HLR la
+confirmation que l ’abonné existe et sa dernière localisation
+• On interroge le MSC en question pour savoir si le portable est toujours
+connecté à une de ses BTS
+■ si oui, on établit la communication BTS-BSC-MSC-RTC pour un appel émis
+d ’un téléphone fixe ou BTS-BSC-MSC-MSC-BSC-BTS (voire BTS-BSCMSC-
+RTC-MSC-BSC-BTS ou BTS-BSC-MSC-BSC-BTS )
+■ si non, on effectue la même recherche sur les autres MSC de la zone de
+localisation
+■ si échec, on essaie les zones adjacentes...
+■ si encore échec, recherche exhaustive (sic ! à éviter… choix stratégique : la
+définition des zones de localisation)
+102
+=== PAGE 103 ===
+GSM
+Gestion de la mobilité en cours de connexion
+(1/4)
+• Deux cas : en-ligne ou hors-ligne
+■ en-ligne est prioritaire, il ne faut pas que la communication soit coupée
+103
+=== PAGE 104 ===
+GSM
+Gestion de la mobilité en cours de connexion
+(2/4)
+• Condition de hand-over :
+■ Quand la qualité de connexion passe en dessous d ’un seuil
+- Qualité du connexion = fonction qualité du signal, énergie du portable
+(handover= coûteux en énergie), surcharge de la BTS, date du dernier
+hand-over
+- seuil est différent si l ’on est en-ligne ou hors-ligne
+- lorsque l’on est en-ligne, il vaut mieux déclencher le hand-over le plus
+tôt possible pour pouvoir pré-router
+• Quand on reçoit un message ALERT de la BTS
+■ signifie que la BTS est surchargée et que la communication risque de
+couper (⇒ choix de positionnement des BTS est capital… zone urbaine plus
+maillée que zone rurale)
+104
+=== PAGE 105 ===
+GSM
+Gestion de la mobilité en cours de connexion
+(3/4)
+• Choix de la BTS cible :
+■ fonction de la qualité du signal (canal de signalisation), de la surcharge et
+de l ’appartenance ou non au même MSC.
+■ si la BTS cible appartient au même MSC
+- simple re-routage interne, la MSC valide la
+redirection en interrogeant la BTS cible et
+enregistre la nouvelle localisation
+- NB : les algos de hand-over sont confidentiels
+105
+=== PAGE 106 ===
+GSM
+Gestion de la mobilité en cours de connexion
+(4/4)
+• Si la BTS cible appartient à un autre MSC
+- le MSC associé à la BTS cible doit valider la redirection.
+- après validation la MSC cible met à jour la localisation vis-à-vis de la VLR
+qui lui associée (si différente de celle de la MSC source, il faut aussi
+annuler l ’enregistrement précédent)
+- mise à jour dans la HLR
+• Choix du regroupement des BTS et BSC puis MSC est important
+- s’il y a fréquemment des hand-over entre deux BTS (exemple le long d
+’une voie rapide), il vaut mieux qu’elles appartiennent au même MSC
+106
+=== PAGE 107 ===
+GSM
+Transfert de données
+• À l’instar des codecs qui transforment le signal de parole en un train de
+bits, le GSM a normalisé dès ses premières phases de développement des
+interfaces pour les données.
+• Ces interfaces se présentent comme des sortes de modems permettant
+d’adapter le passage d’un flux de données dans le terminal et entre le
+réseau mobile et le réseau public.
+• Cette fonction est réalisée côté mobile par un élément appelé TAF
+(Terminal Adaptation Function) et côté réseau par l’IWF (InterWorking
+Function).
+107
+=== PAGE 108 ===
+GSM
+Architecture type d’un transfert de données
+108
+=== PAGE 109 ===
+GSM
+Le service SMS
+(1/2)
+• Le service de messages courts offert par le réseau GSM (SMS, pour Short
+Messages Service) permet à un utilisateur de composer un message
+textuel d'au plus 160 caractères (codés à l'aide d'ASCII 7 bits sur 140
+octets) à partir de son terminal mobile et de l'envoyer à un destinataire
+possédant également un téléphone radio-mobile GSM ou à une entité
+extérieure au réseau GSM appelée SME (Short Message Entity).
+• Le service SMS nécessite la mise en place d'un ou plusieurs serveurs
+spécifiques dans le réseau. Le serveur de messages courts (SMSC) assure
+le stockage des SM (dans des bases de données), la distribution des SM
+aux terminaux mobiles destinataires (quand ceux-ci se sont manifestés
+dans le réseau GSM auquel ils appartiennent) et le traitement des dates
+de validité des SM.
+109
+=== PAGE 110 ===
+GSM
+Le service SMS
+(2/2)
+• Le SMSC est repéré par un numéro de téléphone appartenant au PLMN.
+Le dialogue entre le SMSC et le terminal mobile se fait à travers le MSC.
+• Pour l'acheminement d'un SM vers un terminal mobile destinataire, une
+passerelle (gateway ) est nécessaire : la SMS-G-MSC. Celles-ci routent les
+SM vers le MSC visité (VMSC pour Visited MSC) en interrogeant le HLR. Un
+SM issu d'un terminal mobile est routé vers le SMSC du MSC associé au
+terminal mobile vers le MSC associé au SMSC.
+110
+=== PAGE 111 ===
+GSM
+Canaux de signalisation
+(1/2)
+• le canal de la voix (abonnement classique): la voix est encodée et
+transmise numériquement par le réseau GSM : c'est le canal de téléphonie
+classique.
+• le canal des données (service Data/Fax de GSM): les données (issues d'un
+PC relié au téléphone mobile) sont encodées de manière différente de la
+voix et transmises par le réseau GSM. Les données et la voix sont
+transmises sur les mêmes canaux logiques de trafic (TCH, pour Traffic
+CHannel) ;
+• le canal de signalisation (canal sémaphore SS7) : les messages courts
+transitent sur ce canal. Un tel canal est désigné par SDCCH, pour Stand-
+alone Dedicated Control CHannel ;
+111
+=== PAGE 112 ===
+GSM
+Canaux de signalisation
+(2/2)
+• Les canaux logiques de trafic (TCH) permettent de transmettre la parole à 5,6 ou
+13 kbit/s (selon le mode plein ou demi-plein) ou des données jusqu'à 12 kbit/s. Par
+contre les canaux logiques de signalisation (SDCCH) n'autorisent qu'un débit de
+800 bits/s.
+• De plus, à ces 2 types de canaux logiques, il est nécessaire d'associer un canal
+logique de contrôle des paramètres physiques de la liaison (SACCH, pour Slow
+Associated Control CHannel). Ces 3 types de canaux logiques sont ensuite
+multiplexés dans des canaux physiques.
+• Un canal physique est constitué de l'association d'une fréquence porteuse et d'un
+intervalle de temps dans une trame multiplexée dans le temps (TDMA , pour Time
+Division Multiple Access). Un canal physique peut supporter soit un TCH et le
+SACCH associé, soit huit canaux de signalisation SDCCH et leurs SACCH associés.
+112
+=== PAGE 113 ===
+GPRS
+Services GPRS
+* Communications- E-mail, fax, intranet/ internet access.
+* Value added services - Information services, games,
+e-commerce.
+* Location-based applications - Navigation, traffic conditions,
+airline/rail schedule, location finder.
+* Location sensitive A user nearing a cinema hall or
+Advertising - a restaurant receives flashes of
+advertisement
+113
+=== PAGE 114 ===
+GPRS
+Facturation
+Billing System
+Ga
+Charging Gateway
+SGSN
+• Nokia Charging Gateway
+receives CDRs generated by
+•
+Operator
+SGSN and GGSN
+IP backbone
+Ga consolidates and merges
+•
+CDR to a suitable format for
+Border Gateway BS
+GGSN
+Inter operator
+IP network Internet
+114
+=== PAGE 115 ===
+GPRS
+Facturation
+(suite)
+BTS SMS-T-CDR’s Charging
+BSC’s Gateway (CG)
+SMS-O-CDR’s
+Billing System
+STEP 5
+S-CDR’s
+M-CDR’s CDR
+SGSN
+MCHU STEP 4
+SCGSDN R
+STEP 3
+Charging
+STEP 1 GMM
+Start charging
+PAPUs
+Intra-PLMN
+STEP 5
+IP backbone STEP 2
+Internet
+115
+=== PAGE 116 ===
+GPRS
+Options de facturation dans le GPRS
+• Flat Rate (Internet Access)
+• Traffic Volume based rate
+• Rate based on time spent on line
+• Per access point
+• Unified messaging service
+• QoS Negotiated
+• Access Point Name
+116

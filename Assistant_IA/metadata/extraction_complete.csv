@@ -1,0 +1,26 @@
+﻿document_id;nom_fichier;type_document;domaine;format_original;qualite_extraction;remarques
+doc_001;Guide installation immeubles neufs — ARCEP2016.pdf;Guide d'installation;Réglementation FTTH;PDF;bonne;2 pages vide(s) détectée(s)
+doc_002;Guide Objectif Fibre 2023.pdf;Guide d'installation;Réseau FTTH;PDF;bonne;1 page(s) vide(s) détectée(s)
+doc_003;Guide précâblage fibre optique lotissements — RIP BFC.pdf;Guide d'installation;FTTH;PDF;bonne;
+doc_004;Guide raccordement locaux individuels neufs.pdf;Guide d'installation;FTTH Zone rurale;PDF;bonne;2 pages vide(s) détectée(s)
+doc_005;Guide to the Installation of Telecoms Infrastructure.pdf;Guide d'installation;Infra Civile;PDF;bonne;
+doc_006;Cahier des charges DOE réseau fibre — Numérique 66.pdf;Procédure technique;Gestion de projet FTTH;PDF;bonne;
+doc_007;Guide procédures installation site GSM.pdf;Procédure technique;Réseaux Mobiles;PDF;bonne;
+doc_008;Règles ingénierie nouvelles constructions — CAP FIBRE.pdf;Procédure technique;Génie Civil;PDF;bonne;6 page(s) vide(s) détectée(s)
+doc_009;Fiche OTDR — comprendre la réflectométrie.pdf;Fiche méthode;Métrologie Optique;PDF;bonne;
+doc_010;Guide mesure et recette câblage optique — CREDO 1998.pdf;Fiche méthode;Métrologie Optique;PDF;bonne;1 page(s) vide(s) détectée(s)
+doc_011;Kit fibre optique FTTH — procédures TP.pdf;Fiche méthode;Formation / Épissurage;PDF;bonne;
+doc_012;Dossier technique fibres optiques — SYCABEL.pdf;Note d'ingénierie;Normalisation Câbles;PDF;bonne;
+doc_013;Note technique réseaux mobiles 4G_5G_ARCEP 2026.pdf;Note d'ingénierie;Réseaux Mobiles;PDF;bonne;
+doc_014;Note technique réseaux mobiles — ITU Dakar.pdf;Note d'ingénierie;Topologie Réseaux Mobiles;PDF;bonne;
+doc_015;Spécifications interfaces radioélectriques LTE — UIT-R.pdf;Note d'ingénierie;Standards Radio;PDF;bonne;
+doc_016;Compte rendu travaux GRACO — ARCEP 2011.pdf;Compte rendu technique;Régulation / Partage infra;PDF;bonne;
+doc_017;Document promoteurs DOE — Doubs THD.pdf;DOE textuel;Obligations Promoteurs;PDF;bonne;
+doc_018;Guide conformité raccordement et DOE — Altitude Infra.pdf;DOE textuel;Audit Réseau;PDF;bonne;
+doc_019;Règles ingénierie DOE — CAP FIBRE lotissements.pdf;DOE textuel;Clôture de Chantier;PDF;bonne;5 page(s) vide(s) détectée(s)
+doc_020;Brochure maintenance réseau 5G — VIAVI.pdf;Consigne de maintenance;Maintenance 5G;PDF;bonne;1 page(s) vide(s) détectée(s)
+doc_021;Guide technique travaux réseaux — INERIS.pdf;Consigne de maintenance;Sécurité Génie Civil;PDF;bonne;
+doc_022;Procédure installation antennes — Hypercable.pdf;Consigne de maintenance;Sécurité / Hauteur;PDF;bonne;
+doc_023;Guide pratique télécom TPE_PME — ARCEP 2019.pdf;Document d'exploitation;Services Télécoms;PDF;bonne;4 page(s) vide(s) détectée(s)
+doc_024;Guide services généraux raccordement fibre — ARCEP 2018.pdf;Document d'exploitation;Exploitation FTTH;PDF;bonne;1 page(s) vide(s) détectée(s)
+doc_025;Guide numérique entreprises — ARCEP 2026.pdf;Document de référence;Migration IP / Fin du Cuivre;PDF;bonne;

@@ -1,0 +1,93 @@
+document_id      : doc_009
+nom_fichier      : Fiche OTDR — comprendre la réflectométrie.pdf
+titre_document   : Comprendre la réflectométrie OTDR
+type_document    : Fiche méthode
+domaine          : Métrologie Optique
+format_original  : PDF
+date_version     : Non renseignée
+nb_pages         : 1
+pages_avec_texte : 1
+pages_vides      : 0
+qualite          : bonne
+remarques        : 
+============================================================
+=== PAGE 1 ===
+Comprendre la réflectométrie optique (OTDR)
+Diodes laser
+Schéma fonctionnel
+Analyse de trace réflectométrique
+du réflectomètre d G ’ é im né p r u a l t s e io u n r 1 Coupleur dB
+Le réflectomètre optique Photodiode
+(OTDR) injecte une impulsion 2 Détecteur
+o la p f t i i b q r u e e o à p t u i n q e u e e x e t t r é a m na it ly é s d e e l e Am t p e l u if r ica- 1 Événement réflectif connecteur d'entrée dB
+s e U d i t ’ g n u r n n t é e e a f c l l f é h d ib c n e r h i e c i r i . e e o n t p o t à u iq u r u n r e é e p t e r e x o u t d t ré i f m m fu e it s s é u é r er te U c m à o n n i b p t t a o é r s ô r d e e le l e l e d T ’é r m c a h i o t a y e n A e m t D n il e l C n o n a n t g n d a e g e e Perte C e d t o e n l b e n o c e b o x i n i n o n e n e a c e m t n e t o u r r e r c d e le . e r j é a f r l r e e c t t iè o r m e è o t u re 2 Connecteur d'in N je i c v t e io au n ( b N d r r a e i u v p b i e p t r a o u = u r i t t 1 ) ( s R ig M n S al ) / P d R l y M a n g S a e m ique
+l'atténuation et la réflexion totale
+km
+de la fibre ainsi que mesurer et
+localiser la perte et la réflectance Perte Couple deux fibres de manière
+de chaque « événement » sur mécanique et crée un pic réflectif.
+la fibre. Réflectance : 7 Épissure mécanique
+d U e n m sc e h s é u m re a r é il f lu le s c t t r o an m t è l t a r i t q e u c e h n (O ol T o D g R ie ) (L) (L) Fantôme • • • C C C o o o n n n n n n e e e c c c t t t e e e u u u r r r p u p l o o t l l r i i a ( b - P p is C o e ) l a i : u ( ~ U té P – ( C 4 A ) 5 P : C d ~ B ) : – j 5 u 5 s q d u B ’à -65 dB Perte P ni l v a e g a e u d d y ’ n in a j m ec iq ti u o e n et
+Perte d’insertion : > 0,5 dB Aligne deux fibres de manière
+(Perte = 0,2 dB avec un très bon connecteur) mécanique à l’aide d’un assemblage La plage dynamique détermine la
+Que mesure un réflectomètre ? qui les maintient en position. longueur de fibre optique observable
+Un réflectomètre détecte, localise et mesure les événements sur les U ré n fl e é x v i é o n n e e m n e g n e t n i d n r a a t n t t e n d d e u s « ca é u c s h é o p s a » r s u u n r e l a f o t r r t a e c e. R Pe é r f t le e c d ta ’i n n c s e e r : t ~ io n – 5 : 5 > d 0 B ,5 dB e ré t g d la é g p e e s n d d u d e ré s f c le a c r t a o c m té è ri t s r t e i . ques et des
+liaisons fibre optique, à partir d’une seule des extrémités de la fibre.
+Lorsque ça se produit, les échos apparaissent Le niveau d’injection fait référence au
+Atténuation (également nommée perte de la fibre optique) souvent après la fin de la fibre. 6 Gain niveau de puissance auquel le réflec-
+Exprimée en dB ou dB/km, l’atténuation représente la perte Réflectance : plus faible que la source de l’écho Un gain d’épissure apparaît après tomètre injecte la lumière dans la
+ou le taux de perte entre deux points le long de la fibre. Perte d’insertion : aucune la soudure de deux fibres ayant fibre optique testée.
+des coefficients de rétrodiffusion
+Perte d'un événement Gain différents. De mauvaises conditions d’émission,
+La différence entre un niveau de puissance optique avant et après Réflectance : aucune 9 Fin de fibre se traduisant par de faibles niveaux
+un événement, exprimé en dB. Perte d’insertion : faible gain d’injection, sont la raison principale
+3 Macro-courbure de la réduction de la plage dynamique
+Réflectance et ainsi, de la précision de mesure.
+La proportion de puissance réfléchie par rapport à la puissance reçue au Perte Bruit L'événement « Fin de fibre » indique où
+niveau d’un événement, exprimée sous forme d'une valeur négative en dB. 1 550 nm se termine la fibre (extrémité ou cassure).
+La macro courbure est causée par une La réflexion de fin de fibre dépend du type Applications Smart Link
+Perte par réflexion optique (ORL) Perte 1 310 nm contrainte physique sur la fibre optique. de connecteur ou de son environnement si Mapper (SLM)
+Proportion de puissance réfléchie par rapport à la puissance émise sur une La perte due à la courbure augmente avec la fibre est cassée.
+liaison ou système optique, exprimé sous forme d'une valeur positive en dB. la longueur d’onde. La distinction entre une Réflectance : L’application optique intelligente SLM
+courbure et une épissure nécessite l’utilisation 1 550 nm • PC à l’air : ~ –14 dB minimise le besoin en formation des
+de deux longueurs d’onde différentes. • APC à l’air : ~ –45 dB techniciens en mettant la réflectomé-
+Réflectance : aucune (en général) 0,19 dB/km Perte d’insertion : importante (en général) trie optique à la portée de tous. La
+Perte d’insertion : varie avec la longueur d’onde vue SmartLink affiche chaque événe-
+Comment configurer les principaux réglages du réflectomètre ment détecté sous la forme d’une
+icône. Les utilisateurs ont donc accès
+Largeur d’impulsion à un aperçu de la liaison complète
+La largeur d’impulsion contrôle la quantité de lumière injectée dans une sous la forme d’un schéma. Les traces
+fibre optique. > 0,5 dB r é a f c le ce ct s o si m bl é e t s r i e q t u l e a s n r a e v st ig e a n t t i o ce n p e e n n t d re a n la t
+Une impulsion de faible largeur permet une bonne résolution et des ADZ 1 310 nm v v u u e e s c c l h a é ss m iq a u t e iq e u s e t S in m s a ta rt n L t i a n n k é e e t . la
+zones mortes courtes mais limite la plage dynamique.
+0,33 dB/km
+Un événement est caché
+Une impulsion longue permet une grande plage dynamique mais avec Bobine amorce
+une résolution inférieure et de plus grandes zones mortes. L p d ’ e ' u e r t n m il t i r s e é a t e t d io d e n e c l d a a ’ r u a li n c a t e is é o b ri n o s e b e r i n n l e e le c a o p m n la o n ç r e a c c n e t t e ur 4 Z La o z n o e n e m m o o r r t te e d d ’a ’ t a t t é t n é u n at u io a n t ( i A o t n tenuation dead 5 Épissure par fusion
+Temps d’acquisition au-delà de la zone morte générée zone, ADZ) est la distance minimale après un
+L p e o i t n e t m s p d s e a d u o n co n u ée rs s d d u e q l u a e f l i b le r e r é o f p le t c iq to u m e è te t s re té o e b . t A ie u n g t m e e t n m te o r y le e n t n e e m l p e s s p Le a r c o le n c n o e n c n te e u c r t e d u e r f d in u d ré e f l f e ib ct r o e m pe è u tr t e . é é v v é é n n e e m m e e n n t t r n é o f n le r c é t f if le à c t p if a r ( t é i p r i d ss e u l r a e q ) u p e e l u le t u ê n tr e Perte
+d ni ’ a l c e q s u z i o s n it e io s n m a o m rt é e li s o . re la plage dynamique sans affecter la résolution é u g n a e l e a m ut e re n t b ê o t b re in t e e a st m é o e r n ce u . tilisant m pr e é s s u en ré t , ( g le é s n é é v ra é l n e e m m e e n n t t 0 s , s 5 o d n B t ) m . D o a in n s s e le s p c a a c s é s U so n u e d é e p u i s s e s u o r p e t p iq a u r e f u p s o io u n r f u u t s i i l o is n e n u e n r e d eux
+que la longueur de la zone morte et apparaissent fibres de manière thermique.
+Index de réfraction (IoR) comme un seul événement. La zone morte Réflectance : aucune
+L l’ ’ a Io ff R ic c h o e n s v u e r r t la it t l r a a d ce u . rée de mesure du réflectomètre en distance et d d ’ e a s t t im én p u u a l t s i i o o n n s p p eu lu t s ê c t o re u r r t é e d s u . ite en utilisant Perte d’insertion : < 0,1 dB 8 Zone morte
+d’événement
+1,5 dB
+! A o f t ré o i p f b f u i t r n l j e i e o q c d u o u t ’ o a r p e s s m , t s i n i q l u è e e u t r t e r s e t i t r o q t d i y u e m e e e s s t p r . é o l m e e r s . e t a D s c n u o e t r n p e n d s l e u e p c s s t r , a é e p i c u s o i i r s u r s e r l a s a o v d b b a e o t n e n l t a n n d i l e r o 'e d n v f e a f g e s l u e c e m u t u u r e r e d s r d u ' I e u r o e n R l s a e p p f m o i r b é u e r c r s e i u s l a e re s , Ana P l e y rt s e e d b ’ép id is i s r u e re ctionnell L f s d e i o e i b r s u e r e s c d t f i o s i o o p p r n t a m i r q d i e t u u é d e s t e e p d s g e e t u a . c i v n o e e o n f u t f i f c d a i e e ir n e p t e a d r p t e p e , a r é e ra t n r î o t f r d o e i n f u c f n u ti e s o i n o é n p d is d e s e l u a l r a e Fibr d e e a m fin orce MUX/DEMUX EDZ L ( d d ré E a i e s f v l t z d e e a o n i c n s n t t t c i e i f d e n s m e g m n a u o o d i e n r n t r z i e m o d s a d n e a t ’ e u l é u e , x v r E p é é é D s e n v r Z e c é m m o ) n n e e e e t s s m n t é t a t c e l n a u n t t t i s f s.
+Une analyse bidirectionnelle est utilisée pour
+minimiser les disparités possibles en mesurant la Pente Coupleur Un événement est caché Ici les événements sont moins Bruit
+Gain d’épissure p f v a é e i r r s i t a t e a n b t d l e l e a l p ' m é e p o r i t y s e s e u n d r n e e e l d 'é d a p e n i s s s s r l u é e r s s e u d . lt e a u t x s d p i o re u c r t o io b n te s n e i t r e la n e m s o p r a t c e é e s t q a u p e p l a a r l a o is n s g e u n e t u c r o d m e m la e z u o n n e
+seul événement. La zone morte
+Unité de test p im eu p t u l ê s t io re n s ré p d l u u i s t e c o e u n r t u e t s il . isant des La gamme de distance spécifie la distance que le réflectomètre affichera sur l’axe X.
+OTU-8000 pour ONMSi
+Plateformes portables de test optique
+MTS-6000A & MTS-8000 km
+Bobine amorce Liaison fibre optique
+2 4 5 6 7 8 9
+3
+1 Paire de Macro- Paire de Épissure par Épissure par Épissure Paire de Extrémité de la
+Réflectomètres optiques SmartOTDR, Smart Link Mapper - SLM - une Connecteur d'entrée connecteurs courbure connecteurs fusion fusion mécanique connecteurs fibre optique
+MTS-2000 & MTS-4000 vue simplifiée de la liaison
+optique à l'aide d'icônes
+Pour de plus amples informations, consultez viavisolutions.fr ISATEL Electronic AG Tel. +41 (0)41 748 50 50
+Hinterbergstrasse 9 info@isatel.ch
+© 2020 VIAVI Solutions Inc. Les spécifications et descriptions du produit figurant dans ce document sont sujettes à modifications sans préavis. otdr-po-fop-tm-fr 30186057 904 0320 6330 Cham www.isatel.ch

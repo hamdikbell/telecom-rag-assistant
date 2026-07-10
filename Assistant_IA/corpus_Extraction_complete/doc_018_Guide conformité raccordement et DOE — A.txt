@@ -1,0 +1,70 @@
+document_id      : doc_018
+nom_fichier      : Guide conformité raccordement et DOE — Altitude Infra.pdf
+titre_document   : Guide de document de conformité Altitude Infra
+type_document    : DOE textuel
+domaine          : Audit Réseau
+format_original  : PDF
+date_version     : Non renseignée
+nb_pages         : 6
+pages_avec_texte : 6
+pages_vides      : 0
+qualite          : bonne
+remarques        : 
+============================================================
+=== PAGE 1 ===
+Demande de
+raccordement
+d’une construction neuve
+Guide de conformité
+Ces documents permettent la validation
+de conformité de l’adduction au réseau
+fibre optique
+=== PAGE 2 ===
+Afin de finaliser votre demande d’adduction et rendre
+votre logement raccordable à la fibre optique, nous
+devons vérifier que la conformité de l’accès au réseau est
+conforme aux règles d’ingénierie en vigueur.
+Cette vérification nous permet de vous assurer que vous
+n’aurez pas de difficulté à passer votre commande
+commerciale auprès de l’opérateur de votre choix
+(adresse reconnue, facilité d’installation, qualité de
+l’accès au notre réseau).
+Guide de conformité
+=== PAGE 3 ===
+Le plan de récolement
+Le plan de récolement précise la localisation des
+travaux sur le domaine public entre le Point d’Accès au
+Réseau (PAR) et la limite de votre propriété privée.
+Pour rappel, le PAR est une chambre ou un poteau sur
+lequel votre infrastructure vient se connecter.
+Ce document peut être dans le Dossier d’Ouvrage
+Exécuté (DOE) fourni par l’entreprise ayant réalisé les
+travaux.
+=== PAGE 4 ===
+Le certificat de conformité
+Le certificat de conformité de l’entreprise ayant réalisé
+les travaux sur le domaine public doit nous être fourni.
+Il nous garantit que l’entreprise a respecté la
+réglementation et réalisé les travaux dans les règles en
+vigueur.
+Ce document peut être fourni dans le Dossier d’Ouvrage
+Exécuté (DOE).
+=== PAGE 5 ===
+Les photos des travaux
+Deux photographies sont à réaliser :
+- 1 photographie du dispositif d’interface : borne ou regard
+situé sur la limite de votre propriété
+- 1 photographie montrant l’arrivée du tuyau au point de
+raccordement au réseau : chambre ouverte ou pied du
+poteau
+=== PAGE 6 ===
+L’attestation d’adresse
+Vous n’aviez peut-être pas connaissance de votre
+adresse définitive quand vous avez déposé votre
+demande d’adduction il y a quelques mois.
+Vous devez nous fournir une attestation confirmant
+l’adresse définitive de votre construction : le numéro
+précis (exemple 2 bis).
+Vous pouvez, soit demander en mairie un certifiat
+d’adressage, soit nous fournir une attestion confirmant
+votre adresse définitive par mail.

@@ -1,0 +1,1986 @@
+document_id       : doc_023
+nom_fichier       : Guide pratique télécom TPE_PME — ARCEP 2019.pdf
+titre_document    : Guide pratique télécom pour les TPE/PME
+date_version      : 2019
+type_document     : Document d'exploitation
+domaine           : Services Télécoms
+statut            : Retenu
+nb_pages          : 66
+qualite_extraction : bonne
+qualite_nettoyage : satisfaisant
+nb_mots           : 13413
+reduction_pct     : 6.2%
+============================================================
+=== PAGE 1 ===
+TÉLÉCOMS
+D’ENTREPRISE
+Internet, téléphonie fixe et mobile :
+guide pratique pour bien choisir ses offres
+ÉDITION 2019
+=== PAGE 2 ===
+
+=== PAGE 3 ===
+NUMÉRIQUE
+UNE INITIATIVE SOUTENUE PAR
+=== PAGE 4 ===
+CHAPITRE 1
+connaître ses besoins
+
+CHAPITRE 2
+choisir une offre
+
+CHAPITRE 3
+gérer les relations avec les fournisseurs
+
+CHAPITRE 4
+mener le changement d’opérateur
+
+CHAPITRE 5
+adopter les bons usages
+
+CHAPITRE 6
+comprendre les offres d’acces a internet
+
+CHAPITRE 7
+comprendre les offres de liaisons inter-sites
+
+CHAPITRE 8
+comprendre les offres de téléphonie fixe
+
+CHAPITRE 9
+comprendre les offres de telephonie mobile et d’internet mobile
+
+CHAPITRE 10
+qualite de service de vos telecommunications
+
+GLOSSAIRE
+=== PAGE 5 ===
+ÉDITO
+Les PME aussi ont le droit à la concurrence !
+Cloud, e-commerce, CRM, industrie du futur... le numérique est une réalité
+croissante pour les entreprises.
+Les réseaux qui portent ces usages connaissent une véritable révolution, avec
+la généralisation de la fibre optique et de l’internet des objets. Demain vien-
+dront les réseaux 5G... et dans le même temps l’arrêt progressif des technolo-
+gies les plus anciennes (RTC). Ces changements sont un puissant facteur de
+développement des usages mais peuvent aussi induire une complexité pour
+les PME et les professionnels qui y recourent.
+En faisant du marché B2B une priorité de son action, l’Arcep entend d’abord
+ouvrir un large éventail de choix aux entreprises, tant en termes de technolo-
+gies que de niveaux de qualité et de prix. Aux patrons de PME et aux respon-
+sables des achats de s’en saisir et de faire jouer la concurrence entre opéra-
+teurs !
+Au-delà, le régulateur entend aussi accompagner les utilisateurs, pour éviter
+que profusion ne rime avec confusion. C’est tout l’enjeu de ce guide, réalisé
+en collaboration avec de nombreux partenaires dont je salue l’engagement.
+La France bénéficie d’un des marchés des télécoms les plus compétitifs du
+monde. Cela doit devenir une réalité pour nos TPE et PME.
+Sébastien Soriano
+Président de l’Arcep
+=== PAGE 6 ===
+
+=== PAGE 7 ===
+CHAPITRE 1
+CONNAÎTRE SES BESOINS
+=== PAGE 8 ===
+CHAPITRE 1 — CONNAÎTRE SES BESOINS
+Pour choisir l’offre la plus adaptée à ses besoins, il faut en
+premier lieu bien identifier ses usages numériques.
+LES USAGES
+DU NUMÉRIQUE
+Pour disposer des services télécoms qui vous seront utiles,
+il est nécessaire en premier lieu de bien identifier les usages qui ont
+du sens pour votre entreprise.
+Communications Présence en ligne collaborateurs utilisez et les-
+interpersonnelles quelles vous pourriez être ame-
+Le deuxième domaine est celui de
+nés à utiliser à l’avenir : pour les
+forces de vente, les services de
+besoins en services de télécoms treprise c’est-à-dire l’exposition
+maintenance, le développement
+est celui des communications de l’entreprise, de ses produits,
+de nouveaux produits ou services,
+interpersonnelles. Ces relations services ou compétences sur
+la production, la logistique, les
+peuvent être internes à l’entre- Internet à travers un site internet
+ressources humaines, les services
+prise ou externe avec des clients et/ou les réseaux sociaux. Dans de
+financiers. Pour chacune d’entre
+des partenaires ou des fournis- nombreux cas, cela peut prendre
+elles, identifiez avec vos fournis-
+seurs. Ces relations interperson- la forme d’une activité de e-com-
+seurs quels sont les besoins en
+nelles passent de plus en plus par merce dès lors que les activités de
+connectivité (fixe et/ou mobile), en
+différents supports : téléphonie, l’entreprise peuvent être dévelop-
+précisant notamment le nombre
+messagerie instantanée, courrier pées par de la vente en ligne.
+d’utilisateurs concernés et les
+électronique, téléconférences,
+performances attendues.
+vidéo-conférences.
+Applications métier
+Au final, le croisement des usages
+Deux dimensions sont à prendre
+Le troisième domaine générateur
+dans l’entreprise avec les uti-
+en compte : les différents équi-
+de besoins en services de télé-
+lisateurs concernés permet de
+pements terminaux (mobile,
+coms est celui des applications
+catégoriser des « profils utilisa-
+PC, tablettes, etc.) utilisés, et les
+numériques pour chaque métier.
+teurs ». C’est ce qui permet de bien
+différentes situations possibles
+Chacune de ces applications
+spécifier ses besoins en services
+métier (en particulier si l’appli-
+de télécommunications.
+usine à un poste de travail spé-
+cation se trouve dans le cloud*)
+cifique, sur un chantier, en salle
+s’accompagne généralement de
+de réunion, à distance à domicile
+besoins en connectivité, c’est-
+ou dans un tiers-lieu, en mobilité,
+à-dire en télécommunications
+etc. Aujourd’hui, une large palette
+fixes et/ou mobiles, des besoins
+d’outils de communications
+d’échange de données, d’accès à
+électroniques permet de travailler
+des fichiers ou des applications,
+efficacement dans de telles situa-
+de dématérialisation de proces-
+tions, non seulement en proposant
+sus, de communication avec des
+de joindre un correspondant dis-
+serveurs informatiques, de sauve-
+tant facilement, mais également
+garde de données.
+en permettant le travail en équipe,
+Pour lister les applications métier
+en temps réel ou en différé.
+et identifier les services télécoms
+sous-jacents, demandez-vous
+quelles applications vous ou vos
+=== PAGE 9 ===
+CHAPITRE 1 — CONNAÎTRE SES BESOINS
+DES USAGES NUMÉRIQUES
+AUX BESOINS EN SERVICES
+DE TÉLÉCOM
+INTERNET FIXE LIAISONS
+En matière de service de commu-
+nications électroniques (télé- INTER-SITES
+➔ Déterminez le nombre d’utili-
+communications) on distingue
+sateurs et type d’utilisation : cela Un autre service de connectivité
+classiquement la téléphonie fixe
+doit permettre de définir le débit fixe sont les liaisons inter-sites :
+(pour les communications vocales
+nécessaire en distinguant débit il s’agit d’établir un réseau de
+sur ligne fixe), la téléphonie et
+montant et débit descendant (se transmission de données sécurisé
+l’internet mobile (pour les com-
+référer au chapitre comprendre les entre les différents sites de l’en-
+munications vocales ou l’accès
+offres). treprise. Il existe plusieurs tech-
+à internet en mobilité) et l’accès
+internet fixe c’est-à-dire l’accès à ➔ Identifiez les éventuels besoins nologies pour fournir des liaisons
+inter-sites :
+cations en ligne (dans le cloud) bureau, portables, tablettes ➔ Réseaux privés virtuels passant
+depuis un poste fixe. ➔ Identifiez les besoins addition- par internet exploitant des pro-
+tocoles sécurisés tels que IPSec
+En fonction des usages identifiés nels : si vous avez plusieurs ordi-
+mais ne garantissant pas une forte
+précédemment vous pourrez avoir nateurs sur un même site vous
+qualité de service (on parle de
+VPN sur Internet).
+ces services. • soit les relier à l’accès Internet
+(box, routeur) via WiFi* ou Ether- ➔ Réseaux privés virtuels sécuri-
+Pour les entreprises multi-sites, il
+net s’ils sont peu nombreux et sés et construits sur leurs propres
+peut être également nécessaire de
+assez proches de l’accès, réseaux par les opérateurs, sans
+disposer de liaisons informatiques
+passer par internet. La technologie
+intersites, généralement fournies • soit recourir à la mise en place
+majoritaire ici est le VPN MPLS.
+sur réseau privé virtuel*. d’un réseau local* adapté à vos
+(on parle de VPN de niveau 2).
+besoins.
+Cet exercice d’analyse des usages
+➔ Liaisons de bout en bout entre
+et des besoins devra tenir compte Nota : la mise en place d’un réseau local ne
+les différents sites qui garan-
+des projets de l’entreprise et de fait généralement pas partie des prestations
+tissent au client une sécurité et
+l’évolution de son activité. L’inté- proposées par un opérateur de télécommuni-
+une disponibilité maximales. On
+gration de nouveaux collabora- cations. Vous devrez alors vous adresser à un
+parle historiquement de liaisons
+teurs ou l’ouverture de nouveaux installateur.
+louées ; aujourd’hui existent des
+sites pourront ainsi être pris en Il vous faut, pour chaque site, identifier l’en-
+offres sur fibre point à point (mise
+compte. semble des usages qui pourront générer du
+à disposition de fibres noires ou
+trafic fixe. Si votre réseau local est un réseau
+Les paragraphes suivants bien offres de connectivité) :
+filaire, il s’agira de l’ensemble du trafic éma-
+détaillent les services et les équi-
+nant des machines connectées à ce réseau. • spécifiez vos besoins en nombre
+pements télécoms associés. En
+les passant en revue, vous pouvez
+technologie Wifi, il vous faudra également • déterminez les débits* souhaités
+déterminer ce qui est indispen-
+tenir compte des clients nomades (mobiles, entre les sites.
+sable, souhaitable ou facultatif
+tablettes, ordinateurs portables) susceptibles
+pour votre activité. ➔ Des accès nomades peuvent
+être mis en place à partir de tels
+Pour découvrir plus en détail ces VPN, permettant aux salariés en
+de l’entreprise et d’utiliser leurs
+applicatifs.
+Pour découvrir plus en détail ces
+solutions, rendez-vous au chapitre
+« Liaisons intersites » !
+=== PAGE 10 ===
+CHAPITRE 1 — CONNAÎTRE SES BESOINS
+TÉLÉPHONIE ET QUALITÉ DE
+TÉLÉPHONIE FIXE
+INTERNET MOBILE SERVICE ET
+En fonction des usages et des SÉCURITÉ
+En fonction des usages et des
+profils utilisateurs préalablement
+identifiés : profils utilisateurs préalablement ➔ IMPORTANT : Définissez
+identifiés : pour chaque service (c’est-à-
+➔ Spécifiez vos besoins en
+➔ Distinguez pour chaque caté- dire chaque type d’abonne-
+nombre de postes de communica-
+ment) la qualité de service
+gorie d’utilisateurs les besoins en
+tion et par type de poste :
+attendue. Plus spécifique-
+communications vocales, SMS,
+• simple, sophistiqué, sans fil, soft- ment pour l’accès internet
+accès internet, application métier
+phone*, télécopie ; ou les liaisons inter-sites, il
+ou non, itinérance internationale*,
+➔ Spécifiez si possible la volumé- usage en mode WiFi : est nécessaire d’identifier les
+trie en nombre d’appels entrants garanties attendues en termes
+• Comparez la couverture offerte
+et sortants, pour les appels des débits et de continuité de
+par chaque opérateur en fonction
+sortants il est bon de de raffiner service et, le cas échéant, les
+des zones géographiques perti-
+l’analyse en estimant, si possible, solutions de secours en cas
+nentes pour l’entreprise
+la volumétrie des appels vers les de panne : redondance des
+• Posez-vous la question d’un
+mobiles et des appels vers l’inter- liens fixes, ajout d’un routeur
+besoin spécifique de couverture
+national ; 3G/4G*, etc.
+indoor
+➔ Spécifiez vos besoins en ser- Pour découvrir plus en détail ces
+• Considérez les volumes de
+vices complémentaires ; solutions, rendez-vous au chapitre
+consommation mensuelle par
+« Qualité de service » !
+• lignes groupées, filtrage, musique type d’usage (se référer au cha-
+d’attente, pitre comprendre les offres – télé- ➔ Pensez également à la sécu-
+• conférences téléphoniques et phonie et internet mobile) rité ! Il convient de définir une
+services audio, ➔ Vos besoins en équipements : politique de sécurité infor-
+matique : sauvegarde, chiffre-
+• N° spéciaux et service vocal simples (fonctions de téléphonie
+ment, protection contre les
+interactif. uniquement), smartphones (accès
+intrusions, confidentialité des
+internet), équipements spécifiques
+En téléphonie fixe, des offres spé- données, procédures en cas
+(par exemple résistants aux chocs
+cifiques existent pour les besoins d’incident, etc.
+ou à l’humidité) – pour des usages
+de type hotline.
+intenses vous pouvez égale- Pour en savoir plus, renseignez-vous
+Pour découvrir plus en détail ces ment vous intéresser au DAS* de sur les sites de l’ANSSI et de la CNIL
+solutions, rendez-vous au chapitre l’équipement. et consultez notamment le guide des
+« Téléphonie fixe » ! bonnes pratiques de l’informatique
+Pour découvrir plus en détail ces
+publié par l’ANSSI et la CPME pour les
+solutions, rendez-vous au chapitre
+TPE/PME
+=== PAGE 11 ===
+CHAPITRE 1 — CONNAÎTRE SES BESOINS
+RECENSER
+L’EXISTANT Pour avoir une idée assez
+précise de ses consommations
+Un bon moyen d’affiner et de
+téléphoniques fixe et mobile, il
+quantifier son expression de
+est conseillé de bien prendre en
+besoin consiste à procéder au
+compte tous les services factu-
+recensement de l’existant :
+rés, avec une attention sur les
+➔ 1. Réaliser un inventaire des
+éventuels effets saisonniers ou
+équipements communiquant avec
+conjoncturels.
+l’extérieur (central téléphonique,
+poste fixe avec ou sans fil, mobile, Pour cela, il existe trois sources :
+ordinateur de bureau, terminal de • l’espace client mis à disposition
+paiement, fax, affranchisseuse,
+par votre opérateur ;
+ligne alarme, etc.).
+• les factures reçues et stockées
+d’utilisateurs pour chaque service
+(téléphonie fixe, mobile, Internet
+mobiles, etc.) et un profil de
+et liaisons inter-sites)
+consommations à demander à
+➔ 3. Faire l’état des consomma-
+votre opérateur.
+tions constatées sur une période
+significative (ex. : un an) par ligne
+en identifiant les lignes qui ne
+sont pas utilisées.
+➔ 4. Déterminer la part des appels
+et des données échangés en
+interne (entre sites et fixe vers
+mobile) et des appels et des don-
+nées échangés en externe.
+➔ 5. Identifier les volumes d’ap-
+pels entrants : les relations avec
+vos clients et fournisseurs sont
+subordonnées au bon dimen-
+sionnement de vos services de
+téléphonie (cette étape nécessite
+généralement un audit de votre
+opérateur).
+➔ 6. Recenser les contrats d’abon-
+nement, de maintenance et autres
+accords contractualisés.
+=== PAGE 12 ===
+
+=== PAGE 13 ===
+CHAPITRE 2
+CHOISIR UNE OFFRE
+=== PAGE 14 ===
+CHAPITRE 2 — CHOISIR UNE OFFRE
+IDENTIFIER LES
+DIFFÉRENTS ACTEURS
+DU MARCHÉ
+Le marché des télécommunications comprend quatre grandes familles de
+prestataires. En fonction des besoins identifiés précédemment, vous aurez à
+faire appel à l’un ou plusieurs de ces fournisseurs.
+Pour choisir l’offre la plus adaptée à ses besoins, il faut en
+premier lieu bien identifier ses usages numériques.
+Les opérateurs offrent des Les intégrateurs/installateurs
+services mobiles (voix & données), proposent des prestations Les frontières entre ces acteurs
+de téléphonie fixe, d’accès Internet d’installation et d’entretien tendent aujourd’hui à se dissiper :
+et de réseau privé virtuel (VPN). des équipements fixes de certains opérateurs proposent des
+Leur palette de services varie d’un télécommunication, utiles dès services d’installation et d’entre-
+opérateur à l’autre. Le marché à lors que l’entreprise compte tien d’équipement lorsque des
+destination des entreprises est plusieurs salariés : multiplication intégrateurs offrent des services
+constitué d’un grand nombre des postes téléphoniques, réseau
+de télécommunication.
+d’opérateurs sur le marché de la local*, réseau WiFi*, paramétrage
+téléphonie et de l’internet fixe. du central téléphonique, etc.
+Le périmètre d’activité de ces
+prestataires est très variable.
+Les équipementiers produisent
+les équipements (PABX*, Modem* Les sociétés de conseil vous
+ou encore points d’accès WiFi*) proposent des prestations
+utilisés dans l’entreprise pour d’accompagnement dans la
+faire fonctionner les services compréhension, la recherche
+produits sont généralement télécommunication appropriées.
+commercialisés par des
+intermédiaires (opérateurs,
+installateurs, etc.). Toutefois, vous
+pouvez opter pour un achat direct.
+Nota : des annuaires des prestataires sur le
+marché sont mis à disposition par des fédéra-
+tions du secteur ou par des acteurs tiers.
+=== PAGE 15 ===
+CHAPITRE 2 — CHOISIR UNE OFFRE
+COMPRENDRE
+LES OFFRES
+Le marché des télécommunications se décompose traditionnellement
+en trois types d’offre dont deux à destination des entreprises
+OFFRES OFFRES OFFRES
+— — —
+Particuliers Artisans, autoentrepreneurs, Petits, moyens ou grands
+microentreprises, petits établissements, ou besoins
+établissements spécifiques
+Offres accessibles à tous les parti- Offres standardisées présentant Offres sur mesure avec une qualité
+culiers, sans services additionnels des services additionnels aux offres de service renforcée (débit garanti,
+ni garantie de rétablissement. Elles « grand public » (lignes téléphoniques délai de mise en service, garanties
+sont facturées TTC et sont décon- supplémentaires, services dans le en matière de rétablissement du
+seillées pour un usage intensif (cela cloud, etc.). service en cas de coupure, etc.).
+pourrait s’avèrer en infraction aux
+termes du contrat).
+FAIRE JOUER
+LA CONCURRENCE
+Dans le cas où l’entreprise a des Dans le cas où les besoins sont
+besoins simples, il s’agira de plus complexes, l’entreprise peut Les offres convergentes – incluant
+comparer les différentes offres établir un cahier des charges différents services – peuvent
+proposées par les opérateurs à adresser par la suite aux présenter certains avantages
+à partir de l’information opérateurs identifiés en amont. (gestion centralisée des contrats,
+commerciale accessible (en Lorsque l’entreprise est conduite interlocuteur unique, remises
+agence, sur le site Internet de
+à renouveler simultanément commerciales, etc.). Pour autant, il
+l’opérateur, etc.) et d’éléments
+ses contrats pour différents est recommandé de comparer cha-
+fournis par l’opérateur sur
+services (fixe, mobile, etc.), elle cune de leur composante avec des
+demande (voir la partie
+doit préciser si elle souhaite une offres « simples » afin d’identifier
+« s’engager »).
+réponse par lot – portant chacun l’offre la plus en adéquation avec
+les besoins de l’entreprise et/ou la
+l’ensemble des services.
+plus compétitive.
+=== PAGE 16 ===
+CHAPITRE 2 — CHOISIR UNE OFFRE
+RÉALISER UNE
+ANALYSE ÉCONOMIQUE
+DES OFFRES
+Afin de comparer les offres du point de vue de leur coût respectif,
+– c’est-à-dire l’ensemble des dépenses liées au service sur la durée
+d’utilisation anticipée – quel que soit le type de service (fixe, mobile, etc.).
+COÛT TOTAL DE POSSESSION
+Coûts fixes Abonnement x durée
++ + Coûts associés
+de départ d’utilisation anticipée
+Frais de mise en Forfait principal, prix Coûts de gestion
+service, coût des des options, prestations interne (ex. : gestion
+équipements, etc. diverses, etc. d’une flotte mobile)
+Exemples :
+➔ Choix internalisation/externa- ➔ Choix offre mobile avec/sans
+lisation : comparer le coût total terminal inclus : comparer des Pensez à comparer les coûts
+de possession d’un PABX*/IPBX* forfaits équivalents avec et sans ponctuels éventuels des diffé-
+(dont la durée de vie est en géné- téléphone inclus en prenant en rentes offres (en cas, par exemple,
+avec une offre de offre PABX/IPBX lement du terminal
+sortie du contrat durant la durée
+hébergé ou Centrex* ; Dans le cas où il vous est difficile d’engagement, etc.).
+d’anticiper la durée d’utilisation,
+il est conseillé de calculer le coût
+total de possession au minimum
+sur la durée initiale d’engagement
+du contrat.
+De la même manière pour les
+s’agit de comparer ce type de
+proposition avec des offres «
+au compteur » sur la base des
+consommations observées sur
+une période significative (ex. : une
+année).
+=== PAGE 17 ===
+CHAPITRE 2 — CHOISIR UNE OFFRE
+COMPARER LES OFFRES
+EN PONDÉRANT
+VOS CRITÈRES
+Une grille d’analyse présentant les principaux critères de choix de l’entreprise
+choix final en l’objectivant.
+Cette grille peut aussi être utili- Si l’évaluation par coefficients est pour gérer les services proposés
+sée pour identifier les critères de incertaine pour vous, optez sim- (c’est-à-dire, par exemple activer
+notation dans le cadre d’un appel plement pour une classification ou désactiver une option ou une
+d’offres. en 3 catégories : indispensable, ligne).
+intéressant, sans importance.
+Voici un exemple à ajuster en Certaines offres, en raison de leur
+fonction de vos besoins (certains En fonction de vos besoins et des richesse fonctionnelle, nécessi-
+critères de notation n’ont de sens offres, assurez-vous que vous teront éventuellement un temps
+que pour certains besoins spéci- pourrez disposer d’un outil d’ad- d’adaptation et d’apprentissage
+fiques) : ministration simple et performant pour vos personnels. Pensez-y et
+vérifiez si le prestataire propose
+un accompagnement à la prise en
+ÉLÉMENTS CONTRACTUELS (CF. PARTIE « S’ENGAGER ») Coefficient main de ses services.
+Durée d’engagement …
+Modalité de résiliation et de renouvellement des contrats …
+Pénalités versées par l’opérateur en cas de non-respect du
+contrat (ex. : engagement de qualité de service)
+QUALITÉ DE SERVICE
+sation des offres de SAV pèsent
+Taux de disponibilité du service …
+généralement assez lourdement
+Garantie des débits …
+dans le prix des offres. Il est
+Couverture géographique mobile (indoor et outdoor) …
+important de proportionner
+Mise à disposition d’outils d’évaluation des services fournis
+… vos exigences aux enjeux pour
+(débits effectifs, etc.)
+l’entreprise (voir le chapitre sur la
+ASSISTANCE ET SUPPORT CLIENT
+qualité de service).
+Interlocuteur commercial unique …
+Interlocuteur technique SAV …
+Modalités de traitement des réclamations …
+Rapport détaillé de consommation et de facturation via un
+espace client
+des engagements pris par le fournisseur sont des critères à
+rechercher car, in fine, ce sont des gages de transparence. Ils
+sont à intégrer dans l’analyse du ratio qualité/prix.
+=== PAGE 18 ===
+
+=== PAGE 19 ===
+CHAPITRE 3
+GÉRER LES RELATIONS
+AVEC LES FOURNISSEURS
+=== PAGE 20 ===
+CHAPITRE 3 — S’ENGAGER
+Le professionnel qui conclut un contrat en matière de télécommunications ne bénéficie que marginale-
+ment des dispositions du code de la consommation1. Pour l’essentiel, ce sont le code de commerce et le
+code civil qui régiront les relations contractuelles. Le Code des postes et des communications électro-
+niques s’applique évidemment s’agissant des offres de communication électroniques.
+Pour plus d’information sur les dispositions réglementaires applicables aux professionnels,
+rendez-vous sur le site de la DGCCRF : www.economie.gouv.fr/dgccrf
+SOUSCRIRE UN CONTRAT :
+ÊTRE BIEN ATTENTIF
+À CE QUE L’ON SIGNE
+Il est impératif de prendre connaissance de l’offre proposée par l’opérateur
+sélectionné (aussi appelée information précontractuelle) : la lecture des
+conditions générales et spécifiques de vente est impérative. Elles constituent le
+contrat applicable.
+tout demandeur d’obtenir sur justificatives à fournir diffèrent de service associée (GTR*/GTI*,
+simple demande les CGV appli- d’un opérateur à l’autre. Il est débit garanti/non garanti, etc.) ;
+cables à son offre (article L. 441-1 possible qu’un dépôt de garantie
+➔ la durée du contrat ;
+du Code de commerce). soit réclamé. Dans ce cas, les CGV
+doivent contenir les conditions de ➔ les conditions de résiliation et
+Le contrat conclu par les profes-
+sionnels en matière de télécom-
+restitution mentionnées. particulier le professionnel doit
+munication n’obéit en principe à
+prendre connaissance :
+aucun formalisme. Ainsi, un accord
+• des mécanismes de réengage-
+oral vaut engagement. Toutefois,
+ment tacite à l’échéance de la
+pour des questions de preuve des
+durée d’engagement initiale ;
+obligations et de la délivrance
+Il est impératif de bien lire le
+de certaines informations, les • dans le cas d’un contrat cadre,
+contrat car celui-ci constitue la
+conditions contractuelles seront d’un engagement automatique lors
+généralement formalisées et com- « loi des parties ». de la souscription d’une nouvelle
+muniquées (ou mises à disposition) ligne ou d’un nouveau terminal ;
+à celui qui souscrit les services. • des frais de résiliation en cas de
+rupture de tout ou partie du contrat
+L’écrit sous forme électronique est
+avant l’échéance de l’engagement.
+possible. Prenez donc le temps de vous
+1 En particulier, les dispositions de la loi dite sur les éléments suivants qui, en tuels coûts additionnels : les prix
+« Chatel » encadrant les durées d’engage- application de la loi, doivent vous et les modalités de facturation des
+ment ou encore les frais de résiliation ne être fournis par l’opérateur sur communications sont à considé-
+s’appliquent pas aux professionnels. simple demande : rer avec attention.
+=== PAGE 21 ===
+CHAPITRE 3 — S’ENGAGER
+La lecture attentive des conditions Annuaires :
+contractuelles vous fera peut-
+être apparaître certains éléments
+pour les lignes téléphoniques fixes,
+qui vous auraient échappés
+vous pouvez décider de mettre
+préalablement :
+vos numéros en « liste rouge » afin
+➔ Certaines conditions tarifaires qu’ils n’apparaissent pas dans les
+ne sont consenties que pour une annuaires, si tel est votre souhait.
+période limitée du contrat (les Pour cela, vous devez remplir un
+premiers mois). formulaire spécifique que l’opéra-
+teur doit vous soumettre.
+parfois des charges d’établisse- ➔ Lignes mobiles : si vous sou-
+Le changement de formule
+ment d’appel pour chaque com- haitez que votre numéro mobile
+d’abonnement en cours de
+munication aboutie. paraisse dans les annuaires
+contrat peut conduire à un renou-
+téléphoniques il faut en faire la
+➔ Les offres de communications
+demande expresse. A défaut, votre vellement de la période d’enga-
+illimitées sont parfois restreintes
+numéro de mobile ne sera pas gement, selon ce que vous avez
+par des clauses du contrat.
+dans les annuaires. négocié avec votre opérateur lors
+au regard des avantages ou des
+Attention également aux offres
+caractéristiques de l’offre (ex. :
+de leasing des équipements dont
+fourniture de terminaux incluse,
+les clauses contractuelles peuvent
+frais de mise en service offert,
+être décorrélées de celles du
+remise commerciale, etc.) ;
+contrat d’abonnement au service
+➔ Les modalités de contact du ser-
+téléphonique. Assurez-vous que
+vice après-vente ;
+les conditions de sortie des deux
+➔ Les éventuelles possibilités contrats sont compatibles.
+pour l’opérateur de modifier unila-
+téralement les conditions contrac-
+tuelles. Toutefois sachez que les
+modifications unilatérales sur les
+caractéristiques essentielles du
+contrat (dont les prix) vous ouvrent
+droit à résiliation sans frais si elles
+ne vous conviennent pas.
+➔ Les termes relatifs à la respon-
+sabilité de l’opérateur (conditions
+d’engagement, limitation des
+indemnités contractuelles, etc.),
+à comparer avec les conditions et
+conséquences de l’engagement
+de la responsabilité du client (par
+exemple lorsqu’il ne paierait pas à
+échéance).
+=== PAGE 22 ===
+CHAPITRE 3 — S’ENGAGER
+À LA LIVRAISON ET
+RÉCEPTION DES ÉQUIPEMENTS
+ET SERVICES
+Vérifiez les données quantitatives (nombre de lignes, nombre de postes,
+technologie et débit des accès internet, etc).
+Vérifiez le respect du contrat que vous avez négocié.
+Vérifiez le bon fonctionnement des services et des options.
+Pour les prix, vérifiez dès les premières factures que les éventuelles remises
+accordées sont effectivement appliquées.
+SE RÉTRACTER
+consommation s’applique aux professionnels pour les entreprises de moins
+de 5 salariés et seulement pour les contrats conclus hors établissement
+(du vendeur), c’est-à-dire lorsque les professionnels ont été démarchés
+physiquement sur leur lieu de travail.
+=== PAGE 23 ===
+CHAPITRE 3 — S’ENGAGER
+RÉAGIR EN CAS DE LITIGE
+Le premier réflexe est de contac- Quelques dispositions législatives En cas de litige concernant le
+l’opérateur. de la consommation, il est tou-
+➔ le code civil prévoit des dis-
+Si le dialogue avec l’opérateur jours possible de s’adresser aux
+positions pouvant protéger le
+est infructueux, il est possible de directions départementales de la
+cocontractant dont le consente-
+recourir à la médiation en saisis- protection des populations (DDPP
+ment est vicié ou qui subit une
+sant le Médiateur des entreprises ou DDCSPP) ou aux Pôles Concur-
+mauvaise exécution du contrat ;
+ou d’agir en justice. rence, consommation, répression
+➔ pour les contrats conclus à des fraudes et métrologie
+www.economie.gouv.fr/
+compter du 1er octobre 2016, le (Pôles « C ») des Directions
+mediateur-des-entreprises
+code civil rend non écrites (c’est- régionales des entreprises, de
+à-dire inapplicables) les clauses la concurrence, de la consom-
+abusives dans les contrats d’ad- mation, du travail et de l’emploi
+hésion, le critère de l’abus étant (DIRECCTE). Vous pourrez trouver
+établi au regard de ce qui existe en les coordonnées des structures
+droit de la consommation ; locales sur les sites :
+tionne les pratiques déloyales
+www.economie.gouv.fr/dgccrf/
+telles que l’obtention de condi-
+coordonnees-des-DDPP-et-
+tions manifestement abusives
+DDCSPP
+concernant les prix sous la
+menace d’une rupture des rela- ➔ pour les DIRECCTE :
+tions (par exemple, faire passer
+www.direccte.gouv.fr
+un tarif nettement supérieur sous
+la menace de coupure du service)
+différent du prix convenu (article Conservez les copies de
+L.442-1) ;
+tous documents reçus de
+prohibe les pratiques commer- (courrier électronique…)
+ciales déloyales, notamment
+évoquant un problème
+trompeuses et agressives, ou de
+technique par exemple.
+tromperie mises en œuvre par
+l’opérateur.
+Consulter plus d’informations sur les dispositions applicables aux professionnels dans
+leurs relations avec les opérateurs de télécommunication
+=== PAGE 24 ===
+
+=== PAGE 25 ===
+CHAPITRE 4
+MENER LE CHANGEMENT
+D’OPÉRATEUR
+=== PAGE 26 ===
+CHAPITRE 4 — MENER LE CHANGEMENT D’OPÉRATEUR
+PRÉPARER ET METTRE EN
+ŒUVRE LE CHANGEMENT
+D’OPÉRATEUR
+Le changement d’opérateur est une démarche qui doit être anticipée
+dispositions à prendre sont fonction des services concernés par le
+changement de fournisseur.
+Les principales étapes pour Plus le nombre de lignes (personnes et métiers concernés) dans l’entre-
+changer d’opérateur sont les prise est important, plus il faudra être attentif à la mise en œuvre des
+suivantes : bonnes pratiques suivantes :
+résiliation de son contrat (notam- projet ayant pour mission la plani- nel notamment lorsque l’entre-
+ment de l’existence d’un préavis fication, la mise en œuvre et la prise a plusieurs établissements,
+ou de frais de résiliation) ; communication autour du chan- avec des dates de migration diffé-
+gement d’opérateur : rentes pour chacun des sites ;
+➔ souscrire un nouveau contrat ;
+➔ résilier l’ancien contrat ;
+teur à l’aise avec les télécommuni- la date de migration dans un délai
+➔ recevoir et installer le matériel ; cations et ayant une connaissance suffisant afin qu’ils prennent leurs
+bien faites appel à un prestataire
+responsable du projet et de col-
+migration.
+➔ fixer une date de migration des laborateurs sur le site le jour de
+services prenant en compte les la migration pour qu’ils puissent
+contraintes internes et les dispo- donner un accès au site au presta-
+nibilités des prestataires interve- taire et vérifier le bon fonctionne-
+nants : ment des nouveaux services.
+• afin d’identifier une date opti-
+male pour la migration, tenez
+compte des périodes critiques
+d’usage (ex. : périodes de démar-
+chage téléphonique inhérentes à
+l’activité de l’entreprise).
+=== PAGE 27 ===
+CHAPITRE 4 — MENER LE CHANGEMENT D’OPÉRATEUR
+COMMENT RÉAGIR
+EN CAS DE
+DYSFONCTIONNEMENT ?
+Le changement d’opérateur est susceptible d’entraîner une coupure
+temporaire des services le jour de la migration.
+Lorsque le temps de coupure dépasse un délai raisonnable, l’entreprise
+doit se retourner vers son nouvel opérateur afin qu’il identifie le
+problème et le résolve.
+Des procédures de « retour Les offres « entreprises »
+arrière », c’est-à-dire de réacti- présentent des garanties
+vation des anciens services en supplémentaires afin de limiter
+cas de dysfonctionnement des l’impact d’une coupure des
+nouveaux services, sont parfois services lors de la migration :
+prévues par les opérateurs. Afin de
+➔ ces offres permettent de limiter
+réaliser le retour arrière, l’entre-
+prise doit demander la résiliation
+migration car un nouvel accès
+du contrat sortant à une date
+est le plus souvent reconstruit en
+postérieure à la date d’activation
+parallèle de l’ancien2 ;
+des nouveaux services.
+➔ des opérateurs proposent la
+possibilité de réaliser la migration
+à des heures non ouvrées.
+service de s’informer auprès du prestataire sur l’existence et
+les modalités de retour arrière proposées.
+2 La reconstruction de l’accès peut entraîner
+des délais supplémentaires non négligeables
+d’activation des nouveaus services
+=== PAGE 28 ===
+CHAPITRE 4 — MENER LE CHANGEMENT D’OPÉRATEUR
+CONSERVER LE OU LES
+NUMÉRO(S) DE TÉLÉPHONE
+FIXE ET MOBILE
+Pour la conservation de numéro,
+le responsable de l’entreprise qui
+gère le contrat (et non l’utilisateur)
+doit faire une demande de « porta- À savoir pour la portabilité des À savoir pour la portabilité des
+bilité* » auprès du nouvel opéra- numéros de téléphone fixe : numéros de téléphone mobile :
+teur avant la migration. C’est le ➔ tous les numéros fixes Pour effectuer une portabilité
+nouvel opérateur qui prend alors peuvent faire l’objet d’une mobile, le RIO est obligatoire
+directement en charge : demande de portabilité, quel quel que soit le type de contrat.
+➔ la souscription au nouveau que soit l’usage (téléphonie, Il peut être obtenu soit sur un
+contrat ; télécopie) auquel ils sont asso- espace internet mis à disposi-
+ciés ; tion par l’opérateur, soit sur le
+➔ la conservation du numéro ;
+support de facturation cor-
+➔ l’entreprise dispose de
+la possibilité de demander
+phonique auprès de l’ancien concernée.
+la portabilité d’un sous-en-
+opérateur..
+semble de ses numéros, tout en
+Le gestionnaire n’a ainsi pas à conservant le reste des numé-
+résilier le contrat qui le lie à l’opé- ros fixes auprès de son ancien
+rateur sortant, c’est le nouvel opé- opérateur ;
+rateur qui effectue la démarche.
+➔ une limite existe pour
+la portabilité des numéros
+« géographiques » (numéros
+commençant par 01, 02, 03,
+Vous pouvez être titulaire de 04 ou 05) : ces numéros sont
+contrats annexes en lien avec rattachés à une zone de numé-
+vos contrats téléphoniques rotation élémentaire (ZNE) et
+ne pourront pas être conservés
+qui ne seraient pas résiliés
+en cas de déménagement en
+automatiquement par la
+dehors de cette zone.
+procédure de portabilité,
+pensez à vérifier ! ➔ dans le cas d’un contrat
+Consulter plus
+de type « professionnel », la
+d’informations sur la
+portabilité du numéro peut
+portabilité des
+nécessiter le Relevé d’Identité
+numéros fixes et des
+Opérateur* (RIO). Le RIO peut
+numéros mobiles
+être obtenu soit sur l’espace
+internet mis à disposition par
+www.telecom-infoconso.
+l’opérateur, soit sur le support
+fr/comment-conserver-
+de facturation correspondant à
+son-numero-fixe-lors-
+la ligne fixe concernée. Il suffit
+dun-changement-
+ensuite de le fournir à son
+doperateur/#k
+nouvel opérateur.
+=== PAGE 29 ===
+CHAPITRE 5
+ADOPTER LES BONS
+USAGES
+=== PAGE 30 ===
+CHAPITRE 5 — ADOPTER LES BONS USAGES
+Une fois les services disponibles, l’entreprise doit être attentive à
+leur bon usage en les adaptant aux besoins réels de l’entreprise et en
+réduisant l’exposition à des risques en matière de sécurité (intrusion
+informatique, fraude, etc.).
+VÉRIFIER LES FACTURES
+DES FOURNISSEURS
+Les factures des opérateurs Vérifiez l’exactitude de vos À savoir : pour les professionnels, les
+réunissent de nombreuses factures, en particulier les factures détaillées de téléphonie ne
+données (nombre, typologie et premières factures émises après la comportent pas les derniers chiffres des
+durée des appels, options et signature du contrat. numéros appelés depuis un poste utilisé
+services souscrits, remises, etc.). par un salarié afin d’en préserver la
+confidentialité.
+ADAPTER LES SERVICES
+AUX BESOINS DE CHACUN
+L’entreprise soucieuse de réduire Le suivi de la consommation par la ments à l’étranger) auprès des
+ses coûts liés aux télécommunica- lecture détaillée des factures rend salariés.
+tions devra s’assurer de la réalité compte de l’usage réel des moyens
+Pour les mobiles donnez à vos
+du besoin et mettre en rapport les de communication utilisés pour employés des conseils pour éviter
+bénéfices des services souscrits et l’activité de l’entreprise et permet la casse, la perte ou le vol et
+leur coût. d’adapter son offre. communiquez-leur les procédures
+à suivre lorsque de tels événe-
+ments se produisent (voir plus
+➔ Par exemple, le transfert ➔ Les opérateurs et certains loin). Vous pouvez aussi fournir
+des équipements de protection
+d’appel vers un mobile est fournisseurs spécialisés pro-
+pour prémunir la dégradation du
+pratique mais peut se révéler posent des outils d’analyse des
+matériel.
+coûteux, l’entreprise payant données de facturation et de
+l’appel entrant vers le mobile. trafic de l’entreprise permettant En cas d’usage intensif d’un termi-
+d’en extraire des graphes et nal mobile, privilégiez les équipe-
+ments à faible DAS*, et incitez à
+des tableaux synthétiques qui
+l’utilisation d’un kit main libre.
+Une mesure simple également facilitent la compréhension des
+consiste à utiliser les services de usages, et des probables fluc-
+restriction d’appel en fonction tuations de consommation.
+des besoins métier : appels inter-
+nationaux, option d’itinérance
+sur les mobiles, accès aux numé- Cela permet d’identifier facilement
+ros surtaxés, etc. L’évolution des des services sous ou non-utilisés.
+besoins de l’entreprise peut vous Communiquez sur les bonnes
+conduire à modifier les points de pratiques pour la maîtrise des
+vigilance et les paramètres de dépenses de télécommunication
+restrictions. (par exemple lors des déplace-
+=== PAGE 31 ===
+CHAPITRE 5 — ADOPTER LES BONS USAGES
+DIFFUSER LES BONNES
+PRATIQUES EN
+MATIÈRE DE SÉCURITÉ
+Les moyens de télécommunica- Il est important de sensibiliser les Des prestataires (notamment
+tions constituant un des prin- différents utilisateurs de télécom- opérateurs, intégrateurs/installa-
+cipaux liens vers l’extérieur, ils munication dans l’entreprise aux teurs, cabinets de conseil) peuvent
+exposent l’entreprise à des risques bonnes pratiques en matière de vous accompagner dans cette
+en matière de sécurité : fraude, vol sécurité : démarche.
+de données, etc. Ce risque s’est par
+• changement régulier des mots de Vous pouvez vous référer à des
+ailleurs accru avec la convergence
+passe d’accès aux services et aux guides de bonnes pratiques exis-
+entre les télécommunications et
+équipements, tants en matière de cybersécurité.
+l’informatique classique.
+• mise à jour des logiciels de
+Les systèmes téléphoniques étant
+sécurité,
+également susceptibles d’être
+• identification et interdiction des l’objet de piratage, certaines règles
+usages à risque, etc. sont à suivre afin de les sécuriser.
+PERTE ET VOL
+D’EQUIPEMENTS MOBILES
+Les équipements mobiles, en Ils peuvent contenir des données Il est possible, avec certains
+particulier les smartphones, pré- importantes pour l’entreprise. mobiles, ou certains logiciels dits
+sentent un risque particulier en Donnez des consignes de sécu- de « mobile management », de faire
+raison des possibilités avérées de rité en la matière, pour protéger bloquer le mobile, de le localiser
+perte et de vol. l’accès aux données (ex : retour et même dans certains cas d’effa-
+automatique en veille avec code de cer les contenus professionnels à
+sécurité pour réactiver le mobile) distance.
+et n’oubliez pas le cas échéant vos
+Dans tous les cas l’opérateur est
+obligations de notification vers les
+en mesure de suspendre la ligne
+autorités compétentes (ANSSI, ou
+si vous lui communiquez le code
+CNIL).
+IMEI (à repérer dans la documenta-
+Donnez à vos employés la procé- tion à la livraison).
+de vol pour en faire la déclaration
+dans les meilleurs délais, auprès de
+l’opérateur ou du responsable de la
+flotte dans l’entreprise en fonction
+de l’organisation retenue.
+=== PAGE 32 ===
+
+=== PAGE 33 ===
+CHAPITRE 6
+COMPRENDRE LES OFFRES
+D’ACCÈS FIXE À INTERNET
+=== PAGE 34 ===
+CHAPITRE 6 — COMPRENDRE LES OFFRES D’ACCÈS FIXE À INTERNET
+Les offres d’accès fixe à internet permettent de raccorder son
+entreprise au réseau internet et d’avoir accès aux services qu’il
+achemine, dont le plus connu est le web.
+Ces offres se distinguent principalement par le débit offert et
+technologie utilisée.
+Ce chapitre s’applique également à tous les services qui
+dépendent ou peuvent dépendre d’un accès fixe : les liaisons
+inter-sites, la téléphonie, etc.
+LE DÉBIT
+Le débit se compose du débit Certaines offres proposent un débit L’éligibilité de votre établissement
+descendant, permettant la réception garanti selon le service (data, voix, aux différentes offres existantes
+de données, et du débit montant, vidéo, etc.). Lorsque le débit est doit être vérifiée en consultant le
+permettant l’envoi de données. non garanti, le débit annoncé est site internet des opérateurs ou en
+souvent un débit maximum poten- les interrogeant directement.
+tiel (dit « débit crête »).
+DÉBIT THÉORIQUE DÉBIT THÉORIQUE GARANTIE
+TECHNOLOGIE
+DESCENDANT MAXIMUM MONTANT MAXIMUM DU DÉBIT
+Fibre dédiée > 1 Gbit/s > 1 Gbit/s Oui
+Fibre mutualisée > 1 Gbit/s >1 Gbit/s Possible selon offres
+ADSL (cuivre) 20 Mbit/s 2 Mbit/s Non
+SDSL (cuivre) 16 Mbit/s 16 Mbit/s Oui
+THD Radio > 30 Mbit/s 5 Mbit/s Possible selon offres
+Satellite 50 Mbit/s < 10 Mbit/s Possible selon offres
+** le débit théorique peut être supérieur mais les valeurs indiquées dans le tableau correspondent aux débits disponibles en pratique
+=== PAGE 35 ===
+CHAPITRE 6 — COMPRENDRE LES OFFRES D’ACCÈS FIXE À INTERNET
+LES OFFRES SUR
+FIBRE OPTIQUE
+La fibre optique permet des débits ➔ Fibre mutualisée ou FttH : clientèle entreprises (Fiber to
+très élevés. Le débit disponible réseaux en fibre optique jusqu’à the Office), plus onéreux mais
+pour chaque offre dépend essen- l’abonné (Fiber to the Home) permettant une qualité de service
+tiellement de l’abonnement choisi. déployés massivement pour renforcée (débit garanti, garantie
+desservir les particuliers et les de temps de rétablissement).
+On distingue les réseaux « FttH »
+entreprises.
+et « FttO », qui font référence à Aujourd’hui, vous pouvez rencon-
+deux types de réseaux en fibre ➔ Fibre dédiée FttO : réseaux en trer plusieurs types d’offres basées
+optique : fibre optique déployée spécifi- sur ces réseaux :
+quement pour les besoins de la
+RÉSEAUX
+DE FIBRE OFFRES
+OPTIQUE
+FttH : offres sur fibre mutualisée
+Ces offres sont labélisées « pro » ou « fibre max » et présentent les mêmes spécificités techniques
+que les offres à destination de la clientèle résidentielle ; si elles sont en général en mode « best
+effort », en cas de coupure de service, ces offres peuvent néanmoins être enrichies de garanties de
+temps d’intervention (typiquement d’une durée d’un jour ouvré).
+FttH+ : offres sur fibre mutualisée avec qualité de service minimale
+FttH Ces offres ressemblent aux offres FttH précédentes, auxquelles s’ajoutent une garantie de temps de
+rétablissement d’au minimum 10 heures ouvrées, en cas de coupure de service.
+FttE (Fibre to the Entreprise) : offres FttH « garantie »
+Ces offres reposent sur des réseaux de fibre mutualisée avec adaptation, qui permettent aux
+opérateurs de vous proposer les mêmes caractéristiques de qualité de service que sur les offres
+de fibre dédiée (cf. ci-dessous) mais en s’appuyant sur les réseaux mutualisés, ce qui permet des
+économies d’échelle et donc de coût.
+FttO : offres de fibre dédiée
+Ce sont les offres traditionnelles sur les réseaux dédiés pour les entreprises, permettant une qualité
+FttO
+de service renforcée (débits symétriques garantis jusqu’à 1Gbits/s et au-delà, garanties de temps de
+rétablissement, etc.) en cas de coupure de service.
+=== PAGE 36 ===
+CHAPITRE 6 — COMPRENDRE LES OFFRES D’ACCÈS FIXE À INTERNET
+LES OFFRES SUR
+RÉSEAU CUIVRE
+À savoir : Il est fait obligation aux opéra-
+Deux grands types d’offres garanti ; en fonction de l’atté-
+teurs de fournir, avant la signature d’un
+existent pour le cuivre : nuation, l’opérateur va mobiliser
+contrat, une information sur la technolo-
+une, deux ou quatre lignes en
+gie proposée et sur les débits montants et
+cuivre pour vous apporter le débit
+s’appuyant sur les technologies
+descendants atteignables à l’adresse du
+demandé, ce qui peut expliquer
+ADSL ou VDSL ; le débit indiqué
+souscripteur potentiel.
+que pour un même débit garanti
+dans les offres est le débit crête
+les prix varient en fonction du site
+descendant maximal atteint pour
+concerné
+les lignes les plus courtes : votre
+débit réel dépendra fortement de
+Dans le cadre des offres best
+la distance entre votre ligne et le
+effort, le débit dépendra beaucoup
+nœud de raccordement, ainsi que
+de l’atténuation de la ligne qui
+de l’état général de votre ligne
+elle-même dépend de l’éloigne-
+➔ les offres avec débit garanti ment entre l’entreprise et le nœud
+s’appuyant sur la technologie de raccordement* de l’opérateur :
+SDSL : le débit indiqué est le débit renseignez-vous !
+LES OFFRES « RADIO »
+D’autres offres sur d’autres ➔ THD Radio : opéré sur un terri- ➔ Les technologies satellitaires
+technologies viennent compléter toire donné, un réseau THD (Très permettent de fournir des accès
+les offres sur réseaux filaires Haut Débit) Radio est un réseau fixes à internet. Les offres sont
+(fibre, cuivre) : THD Radio, 4G fixe, hertzien exploitant la bande 3410 commercialisées par divers opé-
+internet par satellite. - 3460 MHz dédié à la fourniture rateurs de détail présent sur ce
+d’un accès fixe à internet à très segment. Pour profiter du service,
+haut débit (au moins 30 Mbit/s) et l’utilisateur doit s’équiper d’une
+sans limite de consommation de antenne de réception et acheter
+données. un abonnement.
+tion d’un réseau mobile pour pro-
+poser à ses clients un accès fixe à
+internet. Les offres peuvent pro-
+poser des adresses IP fixes, utiles
+en cas d’utilisation en secours de
+voix ou de VPN.
+=== PAGE 37 ===
+CHAPITRE 6 — COMPRENDRE LES OFFRES D’ACCÈS FIXE À INTERNET
+CHOISISSEZ VOTRE OFFRE
+D’ACCÈS FIXE À INTERNET
+Les offres se distinguent entre Pour choisir celle qui correspond à ➔ Considérer les caractéristiques
+entreprises ». (GTR/GTI, SAV, délai de mise en
+➔ Comparer les débits* descen-
+service, etc.).
+dant et ascendant (vitesse, garan-
+ti/non garanti, etc.).
+Petits établissements
+Profil typique Moyens et grands établissements
+(< 10 sal.)
+Type de produit ADSL, FttH, FttH+, etc. SDSL, FttE, FttO, etc.
+• Débit garanti ;
+• Symétrie des débits (SDSL, FttO) ;
+• Possibilité de gestion des flux (voix, data,
+Débit Débit non garanti etc.) ;
+• Garantie de performance des réseaux
+supplémentaires (paramètres de
+transmission).
+Qualité de service Garantie de Temps d’Intervention (en option) • Garantie en matière de délai de mise en
+service (la livraison en heure non ouvrée
+peut être proposée)
+Possibilité de redondance des liens (en Possibilité de redondance des liens (en
+Sécurisation
+option) option)
+=== PAGE 38 ===
+
+=== PAGE 39 ===
+CHAPITRE 7
+COMPRENDRE LES OFFRES
+DE LIAISONS INTER-SITES
+=== PAGE 40 ===
+CHAPITRE 7 — COMPRENDRE LES OFFRES DE LIAISONS INTER-SITES
+Les besoins télécoms des entreprises multi-sites sont particuliers en ce
+qu’ils imposent souvent de connecter en un unique réseau sécurisé les
+différents sites d’une même entreprise entre eux.
+On parle parfois de réseau étendu ou WAN (Wide Area Nework), par
+opposition au réseau local ou LAN (Local Area Network).
+L’étude des besoins en termes ➔ 2. Les entreprises peuvent
+de réseau d’entreprise étendu Travail à distance (télétravail, mettre en place un réseau privé
+consiste à relever les applications déplacement, …) virtuel utilisant les réseaux des
+concernées et le débit maximum opérateurs (et non le réseau
+➔ Pour se connecter à dis-
+consommé. Il peut être conseillé internet) pour sécuriser les flux
+tance au réseau des entre-
+de prévoir un matériel évolutif et intersites.
+prises (lorsque les applications
+durable pour couvrir de nouveaux
+métiers sont internalisées), il La technologie VPN MPLS est le
+besoins ou une hausse future de la
+est possible de mettre en place standard du marché aujourd’hui.
+consommation.
+des accès nomades. Des utili- Les liens d’accès du réseau interne
+Il existe plusieurs possibilités sateurs uniques (collaborateurs de l’entreprise entre ses différents
+pour fournir des liaisons inter- en déplacement, en télétra- sites reposent sur les technologies
+sites : vail) peuvent ainsi accéder d’accès fixe à internet détaillées
+➔ 1. Les entreprises peuvent aux réseaux et applicatifs de précédemment dans le chapitre «
+l’entreprise. Ces accès nomades comprendre les offres internet ».
+disposer d’un accès internet pour
+fonctionnent généralement On parle communément de VPN
+chaque site (en faisant appel si
+avec des VPN sur Internet. sur réseau privé.
+besoin à des opérateurs différents)
+et mettre en place (en interne ou ➔ L’utilisateur peut se connec- Ce type de réseaux permettent
+en faisant appel à un prestataire ter quelle que soit sa localisa- une isolation logique et sécurisée
+informatique) un réseau privé vir- tion, tant qu’il dispose d’une des flux intersites. L’avantage de
+tuel (VPN) passant par internet via connexion internet (fixe ou cette solution réside aussi dans
+des protocoles tels que IPSec pour mobile). Cela fonctionne depuis le fait que l’opérateur peut ainsi
+connecter leurs sites entre eux par un ordinateur ou un smart- mettre en place de la qualité de
+de manière sécurisée (les données phone. En matière de sécurité, service, permettant de prioriser et
+sont chiffrées et ne sont donc il faut se référer aux labels de de garantir la qualité de certains
+lisibles que par les utilisateurs l’Agence nationale de la sécu- flux critiques, comme la voix.
+vérifiés), mais sans aucune garan- rité des systèmes d’information Ils forment ainsi une alternative
+tie sur la qualité de service. On (ANSSI) qui indiquent la qualité économique aux réseaux privés
+parle alors de VPN sur Internet. de la sécurité sur les VPN de physiquement isolés.
+niveau 3.
+L’avantage principal de cette
+solution est la flexibilité du choix
+de l’opérateur par site : une fois
+les connexions internet établies,
+l’entreprise peut choisir le pres-
+tataire de son choix pour créer un
+tel VPN.
+=== PAGE 41 ===
+CHAPITRE 7 — COMPRENDRE LES OFFRES DE LIAISONS INTER-SITES
+en bout entre les différents sites Vous pourrez entendre parler de
+(on parle aussi de liaisons louées, SD-WAN (Software Defined WAN). De
+l’offre historique sur ce type de quoi s’agit-il ?
+services) permettent d’établir des
+Schématiquement, vous pouvez
+réseaux privés physiquement iso-
+considérer qu’il s’agit d’une interface
+lés qui garantissent une sécurité
+logicielle supplémentaire entre les
+et une disponibilité maximales
+équipements télécoms et les admi-
+(pour des usages lourds comme
+nistrateurs de réseaux qui permet de
+des datacenters, en finance, dans
+piloter de manière dynamique et cen-
+l’industrie de la sécurité, etc.).
+tralisée les flux d’information passant
+Parmi ce genre de liaisons, on par les réseaux étendus (WAN) et par
+compte les liaisons Ethernet ou internet.
+«LAN to LAN» qui consistent à
+Concrètement, cela peut vous être utile
+relier plusieurs réseaux locaux.
+pour :
+Elles peuvent reposer sur trois
+• utiliser de manière combinée et
+technologies différentes : fibre
+plus souple plusieurs liens d’accès de
+optique, boucle locale radio ou
+technologies différentes. Cela permet
+faisceaux hertziens
+de réagir à une croissance du trafic
+sur les sites en ajoutant de la bande
+de service minimale (en best effort)
+fournie par les « classes de service » des
+accès internet
+• accéder à vos services dans le cloud
+(applications en mode SaaS, Office
+365…) via Internet sans surcharger vos
+liaisons intersites.
+Les solutions dites « SD-WAN »
+peuvent dont permettre de combiner
+de manière optimale les différents
+types de réseau intersites.
+=== PAGE 42 ===
+
+=== PAGE 43 ===
+CHAPITRE 8
+COMPRENDRE LES OFFRES
+DE TÉLÉPHONIE FIXE
+=== PAGE 44 ===
+CHAPITRE 8 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE FIXE
+Les offres de téléphonie fixe se distinguent par la technologie sur
+laquelle elles reposent et le type de raccordement.
+LA TÉLÉPHONIE VIA LA VOIX SUR
+LA LIGNE
+UNE BOX D’ACCÈS À INTERNET
+TÉLÉPHONIQUE
+INTERNET
+« TRADITIONNELLE » La Voix sur Internet (VoI*)
+Comme pour le grand public, permet de téléphoner depuis un
+De nombreuses entreprises
+les opérateurs proposent à la ordinateur à travers un logiciel
+ont encore de simples lignes
+clientèle professionnelle des de communication utilisant
+téléphoniques analogiques
+offres couplées de téléphonie et Internet. Elle fait partie des
+(permettant une seule
+d’accès internet dites « double services dit « OTT* ». Ce type
+communication simultanée) qui
+play » en fournissant une box en d’offres permet d’enrichir les
+fonctionnent sur la technologie
+location. La technologie utilisée services de communication avec
+historique appelée Réseau
+est la voix sur large bande (VLB*). des services multimédias (ex. :
+Téléphonique Commuté (RTC*).
+visioconférence) et sont plus
+Le nombre de téléphones
+facilement intégrables au système
+raccordables et les possibilités
+informatique (ex. : couplage
+de gestion étant limités, ce type
+téléphonie-informatique*).
+d’offre s’adresse davantage aux
+Cette solution peut s’avérer plus
+Depuis le 15 novembre 2018, il petites entreprises qui ont besoin
+économique, en particulier pour les
+n’est plus possible de demander de seulement une ou deux lignes
+appels internationaux, et permettre
+la création de nouvelle ligne téléphoniques fixes.
+des services de visiophonie et de
+analogique en France métropoli-
+Les solutions de téléphonie via messagerie instantanée.
+taine. Ce sera aussi le cas dans les
+box, comme toutes les solutions
+Néanmoins, ce type de solutions
+DROM à partir du 15 novembre qui suivent, permettent de
+peut comporter différentes limites :
+2020. La fermeture technique ne pas payer un abonnement
+• Comme le flux téléphonique
+de ces lignes aura lieu progres- pour chaque ligne grâce à
+transite par internet, le
+sivement à partir de 2023, les leur mutualisation, et offrent
+fournisseur ne peut pas maîtriser
+communes concernées par la généralement des fonctions
+la qualité du service fourni ;
+fermeture technique étant annon- additionnelles plus ou moins
+sophistiquées, telles que : • Les communications peuvent-
+cées par Orange avec un préavis
+l’identification de l’appelant, être complexes dans les cas
+de 5 ans. Les communes concer-
+l’avis d’appel en instance, la où il faut interconnecter des
+nées par la fermeture technique
+mise en garde, les transferts utilisateurs de logiciels différents.
+en 2023 sont déjà annoncées :
+d’appel, une messagerie vocale,
+renseignez-vous !
+un accueil téléphonique avec
+Trois liens pertinents pour se musique d’attente, le filtrage par ➔ Le concept de téléphonie
+renseigner sur l’arrêt du RTC : secrétariat, etc. sur IP ou sur le Cloud suscitent
+➔ reseaux.orange.fr/projets/ certaines confusions et beau-
+coup d’acteurs peuvent faire
+modernisation-telephonie-fixe
+des amalgames. En cas de
+➔ www.orange.com/fr/
+doute, demandez des détails à
+actualites/2017/fevrier/
+votre opérateur.
+Orange-modernise-son-reseau-de-
+➔ Pour choisir la solution
+telephonie-fixe-vers-le-tout-IP
+qui vous convient le mieux,
+➔ www.fftelecoms.org/nos-
+estimez les besoins en qualité
+travaux-et-champs-dactions/ de service auxquels est plus
+reseaux/arret-fin-rtc-pre- à même de répondre la VLB*
+mieres-zones-devoilees- (priorisation possible des flux)
+plaques-10-2018/ par rapport à la VoI*.
+=== PAGE 45 ===
+CHAPITRE 8 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE FIXE
+LE CENTRAL
+Les offres internalisées de central Les offres externalisées de central
+TÉLÉPHONIQUE téléphonique téléphonique
+Pour des besoins plus importants ➔ Le PABX est un central La Voix sur Large Bande (VLB*)
+en téléphonie fixe, les offres téléphonique privé (souvent offre la possibilité d’externaliser
+s’appuient sur un central appelé « standard ») relié au réseau le central téléphonique.
+téléphonique dans les locaux de téléphonique traditionnel (RTC*) L’équipement est alors hébergé
+l’entreprise ou hébergé à distance. sur des lignes numériques : chez le fournisseur. Cela exonère
+fixe internalisées impliquent de communications simultanées la maintenance de son central
+financer la maintenance et les téléphonique.
+modifications dans les usages
+(notamment le nombre de lignes)
+simultanées. peut être mutualisé ou non. Un
+mais elles permettent de garder le
+central non mutualisé permet
+Cet équipement permet
+contrôle des données en interne.
+qu’il soit dédié intégralement à
+principalement de rediriger les
+Ces centraux téléphoniques l’entreprise utilisatrice. Elle peut
+communications en interne, avec :
+permettent des services de alors mieux personnaliser les
+standard typiques : musique services et intégrer ses propres
+interne ;
+d’attente, accueil téléphonique applications. Un central externalisé
+personnalisable, transfert d’appel • des communications internes mutualisé correspond à des
+en cours de communication, gratuites ; entreprises de très petite taille et
+renvoi vers mobile, numérotation ➔ Un IPBX est un central offre les mêmes fonctionalistés que
+abrégée, etc. téléphonique privé utilisant le le PABX classique.
+protocole IP*. Il peut raccorder des Deux types d’offre de central
+postes téléphoniques compatibles externalisé existent :
+A partir du 15 novembre 2019, mais aussi des ordinateurs ➔ le central mutualisé, le Centrex
+(fonction softphones*).
+IP, une solution moins onéreuse et
+il n’est plus possible de deman-
+Des IPBX dits « hybrides » sont qui répond à des besoins en agilité.
+der la création de nouvelle ligne
+raccordables à des téléphones En revanche, il offre moins de
+numérique (T0 ou T2) en France
+traditionnels (RTC*). qualité de service et de possibilités
+métropolitaine. Ce sera aussi le
+d’intégration.
+cas dans les DROM à partir du En plus d’assurer les mêmes
+➔ le central non mutualisé, les IPBX
+15 novembre 2021. La ferme- fonctionnalités que le PABX,
+hébergés et infogérés : l’IPBX est
+ture technique de ces lignes aura l’IPBX offre les services de
+acheté ou loué mais est hebergé
+communication enrichis propres
+lieu progressivement à partir de
+par l’opérateur. On peut aussi parler
+à la VoIP (ex. : visioconférence).
+2023, les communes concernées
+de « standard téléphonique IP
+PABX et IPBX sont associables au
+par la fermeture technique étant
+logiciel ».
+système informatique*, offrant par
+annoncées par Orange avec un
+exemple la possibilité de remonter Il est possible que vous entendiez
+préavis de 5 ans. Les communes
+une fiche client lors d’un appel de parler de Trunk SIP* : il s’agit du lien
+concernées par la fermeture tech-
+ce dernier. de transmission des données entre
+nique en 2023 sont déjà annon-
+votre entreprise et l’IPBX hébergé
+cées : renseignez-vous !
+par votre opérateur.
+Il est aussi important de noter
+Trois liens pertinents pour se renseigner sur l’arrêt du RTC : que tant l’externalisation que
+la mutualisation du système
+➔ reseaux.orange.fr/projets/
+amoindrissent la confidentialité des
+modernisation-telephonie-fixe
+échanges.
+➔ www.orange.com/fr/actualites/2017/fevrier/Orange-
+modernise-son-reseau-de-telephonie-fixe-vers-le-tout-IP
+➔ www.fftelecoms.org/nos-tra-
+vaux-et-champs-dactions/reseaux/
+arret-fin-rtc-premieres-zones-devoilees-plaques-10-2018/
+=== PAGE 46 ===
+CHAPITRE 8 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE FIXE
+Choisir une offre de central
+téléphonique
+➔ Comparer les caractéristiques
+et fonctionnalités offertes par
+les IPBX/PABX* et par les offres
+Centrex*.
+PABX / IPBX IPBX INFOGÉRÉ CENTREX
+Central internalisé à acheter Central externalisé à acheter Central externalisé et
+Equipement
+ou à louer ou louer mutualisé, location
+et maintenance • Maintenance du standard • Maintenance des postes • Maintenance des postes
+et des postes à prévoir téléphoniques uniquement téléphoniques uniquement
+Larges possibilités de Larges possibilités de
+Répond à des besoins
+personnalisation des personnalisation des
+d’agilité (création de lignes,
+Fonctionalités services (ex. couplage services (ex. couplage
+numéro unique fixe/mobile,
+téléphonie-informatique*, téléphonie-informatique*,
+transfert d’appel entre
+visiophonie, etc.) visiophonie, etc.)
+Intégration avec Larges possibilités Larges possibilités Moindres possibilités
+applications internes d’intégration d’intégration d’intégration
+=== PAGE 47 ===
+CHAPITRE 9
+COMPRENDRE LES OFFRES
+DE TÉLÉPHONIE MOBILE ET D’INTERNET MOBILE
+=== PAGE 48 ===
+CHAPITRE 9 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE MOBILE ET D’INTERNET MOBILE
+LES ACCÉDER À
+La téléphonie mobile offre trois
+types d’usage : CARACTÉRISTIQUES INTERNET DEPUIS UN
+ESSENTIELLES DE ÉQUIPEMENT MOBILE
+➔ la voix pour échanger orale-
+L’ABONNEMENT
+ment ;
+Les forfaits proposés sont plus
+➔ le SMS pour communiquer par Il existe différents types d’offres ou moins adaptés aux usages de
+➔ la data pour recevoir et envoyer besoins de consommation de réseau accessible sur l’offre (2G, 3G,
+des données depuis le mobile l’utilisateur : 4G ou 4G+) ainsi que la quantité de
+(notamment accès internet). ➔ au « compteur » : un abonne- données consommable (exprimée
+Les choses importantes à exami- ment de base auquel s’ajoute
+ner dans une offre : une facturation à la minute des Il est possible de connecter vos
+consommations ; tablettes tactiles ou ordinateurs
+• Les caractéristiques essentielles
+de l’abonnement (facturation à ➔ forfait limité : un abonnement portables, en y intégrant une carte
+et data, le volume de données consommation, par exemple 2h, Ces forfaits proposent uniquement
+disponibles, les usages à/vers au-delà duquel les consomma- l’usage de la data à partir du termi-
+international) tions sont facturées ; nal (data only*).
+• La couverture ➔ forfait « illimité » : l’abonnement Une autre solution consiste à utili-
+permet une consommation « sans ser la connectivité de votre mobile
+• L’équipement en terminaux
+mobiles
+data. connexion.
+Les usages permis à l’internatio-
+nal constituent une autre grande
+caractéristique des offres mobiles.
+La notion d’« illimité » est à Les forfaits proposés distinguent
+nuancer. En effet, les offres dites les composantes suivantes :
+« illimitées » prévoient souvent ➔ les appels, SMS depuis la France
+des restrictions : vers un certain nombre de pays ;
+- en fonction du numéro appelé ➔ les appels, SMS depuis un
+certain nombre de pays vers la
+(numéro surtaxé, numéro à l’in-
+France ;
+ternational, etc.) pour la voix ;
+➔ la data dans un certain nombre
+- une limite sur la durée d’une
+de pays ;
+même communication
+➔ les options « roaming »* per-
+mettent d’utiliser son forfait
+consommé sur une période
+mobile depuis un certain nombre
+donnée, avec un seuil de consom- de pays dans les mêmes condi-
+mation défini : soit les consom- tions qu’en France.
+mations au-delà du seuil sont
+Lorsque le périmètre de l’offre est
+facturées au volume, soit le débit seulement national, les commu-
+est réduit. nications depuis ou vers l’inter-
+national sont susceptibles d’être
+forfait ».
+En Europe, la tarification du
+roaming* est encadrée. Depuis le
+réglementation européenne, les
+utilisateurs en déplacement dans
+=== PAGE 49 ===
+CHAPITRE 9 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE MOBILE ET D’INTERNET MOBILE
+DISTINGUER
+l’espace économique européen
+(pays membres de l’UE, Islande, COUVERTURE À
+Liechtenstein et Norvège) peuvent L’INTÉRIEUR DES
+utiliser leur téléphone mobile BÂTIMENTS (INDOOR)
+dans les mêmes conditions que
+ET À L’EXTÉRIEUR
+dans leur pays d’origine.
+(OUTDOOR)
+Ce qu’il faut savoir : les couvertures
+répond néanmoins à un certain
+en réseau mobile (notamment
+nombre de règles (durée du séjour,
+la data) sont données pour un
+limite de la consommation de data).
+fonctionnement à l’extérieur des
+Informez-vous sur le cadre en vigueur.
+bâtiments. Des logiciels permettent
+d’effectuer des relevés de bon fonc-
+tionnement sur mobile en extérieur
+mais aussi en intérieur.
+Afin d’améliorer la couverture à
+l’intérieur des bâtiments, plusieurs
+d’internet est calculée en data Mo (Megaoctets) ou Go
+solutions techniques existent,
+comme la VoWIFI* (voix sur WIFI)
+ou les DAS (système distribué d’an-
+tenne).
+Pour découvrir ces solutions, rendez-vous
+A titre indicatif vous pouvez faire l’évaluation de vos besoins à au chapitre « qualité de service » !
+partir du tableau suivant :
+E-mails avec pièce jointe : 1 e-mail = 500 ko
+ÉQUIPEMENT
+EN TÉLÉPHONES
+(TERMINAUX)
+Tchat, Messagerie instantanée pendant 1 heure = 20 Mo
+Certaines offres incluent un ter-
+minal mobile en plus du forfait.
+Celles-ci sont souvent subordon-
+nées à un engagement sur une
+Nota : contrairement à la téléphonie qui ne comptabilise que les appels sortants (pas
+durée définie, la valeur du mobile
+les appels reçus), la consommation data tient compte des flux entrant et sortant.
+étant répercutée dans le montant
+des mensualités versées. D’autres
+offres dissocient l’achat du termi-
+nal de l’abonnement.
+Des services divers peuvent
+accompagner la fourniture du
+mobile : livraison gratuite des
+équipements, échange du mobile
+en cas de dysfonctionnement,
+outils de gestion ou de sécurisa-
+tion, etc.
+=== PAGE 50 ===
+CHAPITRE 9 — COMPRENDRE LES OFFRES DE TÉLÉPHONIE MOBILE ET D’INTERNET MOBILE
+LES DIFFÉRENTES CHOISIR UNE OFFRE LES SERVICES
+STRATÉGIES DE TÉLÉPHONIE ET APRÈS-VENTE
+D’ÉQUIPEMENT INTERNET MOBILE
+➔ Les offres proposent des
+MOBILE
+➔ Comparer la couverture géogra- niveaux différents d’individuali-
+L’utilisation d’un seul terminal pour phique des opérateurs (2G*, 3G* sation (SAV spécifiques aux pro-
+deux usages – pro et perso – est ou 4G* en fonction des besoins) fes- sionnels, interlocuteur dédié,
+aujourd’hui chose courante. Un en regardant spécifiquement les etc.) et d’accessibilité du service
+regroupement des usages qui a zones d’activité de l’entreprise après-vente (interface internet,
+donné naissance à différentes stra- (localisation des sites, zones de hotline, etc.) à des horaires qui
+tégies d’équipement mobile dans prospection commerciale, etc.). varient (jours et heures ouvrés/
+les entreprises. Pour cela, l’Arcep (Autorité de non ouvrés). Ces éléments
+régulation des communications doivent être analysés au regard
+➔ Le BYOD – Bring Your Own
+électroniques et des postes) de la nécessité des services en
+Device – invite les collaborateurs à
+propose le site monreseaumobile. question.
+utiliser, dans le cadre professionnel,
+fr, un outil cartographique inte-
+leurs appareils personnels, qu’ils
+ractif qui permet de comparer les
+ont choisis et achetés.
+opérateurs mobiles (Orange, SFR,
+➔ Le CYOD – Choose Your Own Bouygues et Free).
+Device – propose aux collabora-
+➔ Comparer les terminaux selon
+teurs de choisir leurs appareils
+les fonctionnalités désirées et des
+parmi une liste sélectionnée par
+systèmes d’exploitation privilé-
+l’entreprise, s’ils souhaitent l’utiliser
+giés par l’entreprise.
+également dans le cadre profes-
+sionnel. Ce smartphone est acheté ➔ Examiner les fonctionnalités de
+par le collaborateur. gestion de la flotte mobile prévues
+par l’offre.
+➔ Le COPE – Corporate Owned,
+Personally Enabled – l’entreprise ➔ Considérer la flexibilité de
+choisit et finance les terminaux l’offre (ex. : ajout et suppression
+mobiles. Le collaborateur pourra, d’option via un espace client).
+au-delà de son usage professionnel,
+les utiliser à titre personnel.
+➔ Le COBO – Corporate Owned,
+Business Only – L’entreprise équipe
+ses collaborateurs de smartphones
+dont l’usage est exclusivement
+professionnel.
+En fonction du contexte, des sec-
+teurs d’activité, des populations
+concernées, des enjeux de sécurité
+ou encore des contraintes finan-
+cières, l’une ou l’autre de ces stra-
+tégies sera retenue. Par exemple,
+Le BYOD peut s’avérer inadéquat
+la formule COBO s’impose évidem-
+si les personnels qui en sont
+ment si un même équipement est
+équipés doivent accéder à des
+partagé entre plusieurs employés
+(activité d’astreinte par exemple). applications métiers et/ou que
+certaines informations disponibles
+sur le smartphone imposent un
+certain niveau de confidentialité.
+=== PAGE 51 ===
+CHAPITRE 10
+QUALITÉ DE SERVICE DE VOS
+TÉLÉCOMMUNICATIONS
+=== PAGE 52 ===
+CHAPITRE 10 — QUALITÉ DE SERVICE DE VOS TÉLÉCOMMUNICATIONS
+Les offres de télécommunications s’adressant aux professionnels et
+aux entreprises comportent en général des différences en matière de
+qualité de service.
+caractéristiques techniques du produit vendu (ex : débit garanti,
+latence maximum pour un accès fixe), des garanties sur les délais de
+(interruption maximale de service, couverture 4G).
+Les différents aspects de la qualité de service s’étudient différemment
+en fonction du type d’offre de télécommunications (mobile,
+téléphonie fixe, accès internet, liaisons multi-sites).
+SERVICE CLIENT
+Les opérateurs proposent des ➔ L’opérateur peut aussi
+prestations d’accompagnement sélectionner des profils
+spécifiques de leurs clients finals « experts » pour assurer les
+dans certaines offres : prestations d’intervention auprès
+des clients finals (mise en service,
+➔ Des conseillers peuvent être
+rétablissement, etc.). Il garantit
+dédiés à certains clients. Un
+ainsi une meilleure exécution.
+seul interlocuteur du service
+client interagit avec le client
+professionnel et suit à distance
+les interventions des équipes
+d’interventions.
+=== PAGE 53 ===
+CHAPITRE 10 — QUALITÉ DE SERVICE DE VOS TÉLÉCOMMUNICATIONS
+TÉLÉPHONIE ET
+INTERNET MOBILE
+COUVERTURE DU
+tanés connectés à une même cel- compatible, et que l’opérateur ait
+TERRITOIRE ET lule mobile. En effet, tous les clients ouvert le service sur son réseau, en
+QUALITÉ DE SERVICE d’un même opérateur partagent la particulier sur la formule d’abonne-
+même ressource c’est-à-dire les ment qu’il vous proposera.
+Les opérateurs ont déployé un fréquences et canaux de communi-
+La Femtocell fonctionne soit
+réseau mobile 2G/3G/4G sur une cation associés à cette cellule.
+comme :
+très large partie du territoire. La
+qualité de la réception pour chaque • une antenne connectée à un
+opérateur sur une zone précise accès fixe Internet qui fournit des
+COUVERTURE
+n’est cependant pas la même. services mobile voix et data.
+INTÉRIEURE DES
+L’Arcep a publié un a publié un BÂTIMENTS (INDOOR) • une mini antenne 3G qui permet
+outil cartographique interac- d’améliorer la qualité de couver-
+tif qui permet de comparer les Les couvertures mobiles sont ture indoor
+opérateurs mobiles (Orange, SFR, données pour un fonctionnement Chaque femtocell correspond à
+Bouygues et Free), en France à l’extérieur des bâtiments. Avec un opérateur et peut connecter
+métropolitaine ainsi qu’en Gua- un signal assez fort, vous pouvez un nombre limité d’utilisateurs
+deloupe, Guyane, Martinique, à néanmoins espérer bénéficier simultanés (entre 6 et 8 maximum
+Mayotte et La Réunion. Il inclut d’un fonctionnement correct à selon les offres).
+des cartes de couverture des opé- l’intérieur de locaux au moins «
+Le répéteur RF est un équipement
+rateurs et des mesures de qualité en premier mur ». Pour avoir une
+que peut installer l’opérateur et
+des services mobiles, qui reflètent idée plus précise de la réalité de la
+qui étend le signal 4G capté à l’ex-
+l’expérience vécue par les utilisa- couverture à l’intérieur d’un bâti-
+térieur et le répète à l’intérieur des
+teurs sur le terrain : www.monre- ment, il est possible de mesurer
+bâtiments. En revanche, seul un
+seaumobile.fr. la qualité de la connexion mobile
+opérateur a le droit d’installer un
+grâce à certaines applications.
+➔ Avant de choisir un opéra- tel équipement (car il est attribu-
+teur, il est fortement conseillé de Afin d’améliorer la couverture à taire des fréquences).
+se renseigner sur le niveau de l’intérieur des bâtiments plusieurs
+Le D.A.S (système d’antenne distri-
+couverture de celui-ci et de ses solutions techniques existent :
+buée) est un réseau d’antenne à l’in-
+concurrents sur sa zone d’activité,. femtocells, répéteurs RF, DAS
+térieur du bâtiment qui fournit des
+Il peut également être pertinent (système d’antennes distribuées),
+services mobile voix, SMS et data
+dans le bâtiment via l’installation
+qualité de service - qui sont égale- ci-dessous propose différentes
+de macrocells (des équipements de
+ment publiées sur monreseaumo- technologies par ordre croissant
+télécommunications spécifiques
+bile.fr et disponibles en open data de la surface couverte (de moins
+et souvent onéreux) qui seront
+- selon certaines strates, comme de 100 m² à plus de 5000 m²).
+connectées au réseau d’antenne
+par exemple : le taux d’appels
+La VoWi-Fi permet de communi- indoor préalablement déployé.
+maintenus pendant 2 minutes
+quer avec son mobile (appel et sms)
+dans les TGV, le débit descendant Depuis janvier 2018, les opérateurs
+grâce à un accès Wi-Fi comme
+en zone rurale, etc. mobiles ont l’obligation de faire
+sur le réseau mobile 4G. C’est une
+➔ Cette qualité peut fluctuer dans solution multi-opérateurs. Il faut progresser la couverture indoor.
+Ils doivent ainsi proposer à leurs
+le temps car, outre les aléas liés à la que les locaux soient correctement
+clients éligibles le service Voix
+propagation des ondes, la dispo- couverts en WiFi et sans restriction
+sur Wi-Fi ou un autre service de
+nibilité du service téléphonique et d’usage (notamment liées à l’uti-
+qualité équivalente.
+le débit internet délivré, peuvent lisation de dispositifs de sécurité
+être fortement affectés par un trop de réseau d’entreprise tels que les
+grand nombre d’utilisateurs simul- Proxy) que votre smartphone soit
+=== PAGE 54 ===
+CHAPITRE 10 — QUALITÉ DE SERVICE DE VOS TÉLÉCOMMUNICATIONS
+RÉSEAUX FIXES :
+CONNECTIVITÉ ET
+TÉLÉPHONIE
+DÉBITS GARANTIS DÉLAI
+D’INTERVENTION ET
+La qualité d’un lien de connectivité
+RÉTABLISSEMENT
+fixe (support d’un accès internet,
+(GTI/GTR)
+d’une liaison inter-sites ou d’un
+Trunk SIP) dépend de nombreux
+L’une des principales composantes
+paramètres parmi lesquels le débit.
+de la qualité de service réside dans
+Face à des contraintes comme
+les engagements de l’opérateur en
+notamment l’engorgement du
+matière de réparation en cas de
+réseau, ces débits peuvent dimi-
+coupure du service.
+nuer et certains services ne sont
+dès lors plus accessibles. Les différents niveaux de qualité
+Les opérateurs peuvent mettre en
+connectivité fixe :
+place des solutions techniques
+qui permettent de s’assurer que
+le débit ne soit jamais inférieur à INTERVENTION EN GARANTIE DE TEMPS GARANTIE DE TEMPS DE
+un certain seuil fixé contractuel- « BEST EFFORT» D’INTERVENTION (GTI) RÉTABLISSEMENT (GTR)
+lement. C’est ce que l’on appelle le
+L’opérateur s’engage L’opérateur s’engage L’opérateur s’engage
+débit garanti.
+Il est important de noter que le les meilleurs délais certain délai certain délai
+(engagement de (engagement de
+matériel informatique du client
+moyen) résultat)
+final (carte réseau, connexion
+> Usuellement > Usuellement > Usuellement
+câblée au routeur, … )doit être en
+mesure de suivre le débit garanti.
+Une option de débit garanti est
+souvent recommandée pour les
+entreprises multi-sites ou exploi- La garantie de temps d’interven-
+tant le e-commerce mais aussi tion ou de rétablissement com-
+pour les entreprises utilisant un mence généralement à compter de
+large parc de téléphonie VoIP. l’enregistrement du signalement
+par le service client de l’opérateur.
+Cela peut cependant changer en
+fonction des contrats et il convient
+d’être vigilant.
+Pour mieux Ces notions de GTI et GTR s’ap-
+comprendre les débits pliquent généralement aux défauts
+dits « bloquants » par opposition
+que permettent les
+aux défauts dits « gênants » ; dès
+différentes technologies,
+lors, il peut être nécessaire de se
+vous pouvez vous
+faire préciser par son fournisseur
+reporter au chapitre
+les types de pannes pris en compte
+Décoder le marché
+dans ses engagements
+internet.
+=== PAGE 55 ===
+CHAPITRE 10 — QUALITÉ DE SERVICE DE VOS TÉLÉCOMMUNICATIONS
+DISPONIBILITÉ QUALITÉ DE ➔ Gigue
+SERVICE INTERNET La gigue exprime la variation de
+➔ L’autre composante importante
+la latence. Il est tout à fait possible
+de la qualité des accès fixe est le
+taux de disponibilité du service, ou Indicateurs d’usage d’avoir une latence élevée et d’avoir
+une gigue très faible : cela signifie
+réciproquement le taux de panne.
+Les méthodologies d’analyse sont
+que la latence est constante.
+➔ Cela peut être donné en Fré- encore très variées selon les outils. Une gigue élevée (qui correspond
+quence d’Indisponibilité de Service Les mesures évaluent ainsi le donc à de fortes variations de
+(FIS) ou à l’inverse en Moyenne temps de chargement d’une page la latence) peut engendrer des
+de Temps Bon Fonctionnement web, la fluidité de la voix sur IP ou congestions ponctuelles et peut
+(MTBF) le streaming vidéo, etc. avoir des conséquences néga-
+➔ Cet indicateur qui est généra- Les indicateurs d’usage ne sont tives pour tous les usages de type
+lement donné par an est surtout pas opposables à l’opérateur mais « temps réel ».
+pratiqué pour qualifier les offres présentent un intérêt significatif Ainsi, par exemple lors d’une
+entreprises ; pour les offres pro on pour le client. Ils se basent sur des visioconférence ou une conférence
+peut toutefois obtenir des infor- pratiques réelles. Ils sont donc plus téléphonique, il est nécessaire que
+mations sur les taux de panne à représentatifs de l’expérience utili- l’image et le son soient les plus
+l’échelle nationale et intégrant les sateur. Le constat est partagé par la fluides possibles, ce qui peut être
+lignes des particuliers majeure partie des outils : le débit remis en cause lorsque la gigue est
+reste une métrique qui compte, élevée.
+mais ce qui importe le plus aux ➔ Taux de paquets de données
+consommateurs est de savoir si
+perdus
+les services qu’ils utilisent fonc-
+Sur internet, l’information est
+tionnent correctement.
+transmise sous forme de paquets
+Afin d’assurer de données. Les messages émis
+une continuité de service Engagements techniques entre les ordinateurs ou serveurs
+maximale, il est possible ➔ Latence du réseau sont divisés en de nom-
+de prévoir un lien de La latence correspond au temps breux paquets et transmis vers
+secours prenant le relais entre la demande (ouverture d’une l’ordinateur de destination.
+en cas de coupure du lien page sur internet, lancement d’une Le taux de perte de paquet est le
+principal. Ce dédouble- vidéo, etc.) et le moment où l’action pourcentage de paquets perdus
+ment du lien (souvent est lancée (la page s’ouvre, la vidéo lors de la transmission de données.
+appelé « back up ») est commence, etc.). Les pertes de paquets affectent
+le plus souvent proposé Techniquement, la latence est le directement le fonctionnement de
+certaines applications qui peuvent
+dans le cadre des offres « temps que met un paquet réseau
+s’en trouver ralenties, voire être
+entreprise ». A cette fin, il pour faire le chemin d’un ordi-
+rendues dysfonctionnelles.
+est possible de s’équiper nateur à un autre ordinateur. La
+d’une seconde connexion latence est en partie corrélée
+Labellisation et certification
+fixe en double adduction au type de connexions que vous
+(deux chemins de câble utilisez : en fibre optique, la latence Certains opérateurs se sont
+différents pour entrer est quasi-nulle mais en WiFi, la engagés dans des démarches de
+dans le bâtiment afin de latence est plus élevée. type certification/labellisation ou
+minimiser le risque de Sur une utilisation comme le télé- d’affichage de charte de bonnes
+coupure simultanée), d’un chargement, une latence élevée ne pratiques.
+routeur 3G/4G* ou bien gêne pas l’utilisation. Mais pour
+Ces initiatives sont intéressantes
+d’une liaison satellite*. les utilisations « interactives »
+et permettent de fixer des stan-
+(exemple : recherches sur des bases
+dards de qualité et de perfor-
+de données, visioconférence, …), une
+mances dans un univers ou les
+latence importante peut s’avérer
+repères sont peu nombreux à ce
+très gênante.
+jour pour les utilisateurs.
+Mais elles n’ont cependant
+le plus souvent pas de valeur
+contractuelle.
+=== PAGE 56 ===
+CHAPITRE 10 — QUALITÉ DE SERVICE DE VOS TÉLÉCOMMUNICATIONS
+Le cœur de l’internet est le protocole IP, pour Internet Protocole. Il est responsable de donner une adresse
+numérique à chaque appareil, permettant ainsi à l’information de circuler correctement.
+Depuis 1983, internet utilise la version 4 du protocole IP (IPv4). Mais la multiplication des terminaux a pro-
+gressivement épuisé ces adresses.
+Le protocole IPv6 remplace peu à peu le protocole IPv4, toutefois pendant la période de transition il est
+conseillé d’avoir accès aux deux protocoles.
+➔ Certains fournisseurs d’accès à internet ne proposent toujours pas d’IPv6. Si vous changez de fournis-
+seur d’accès à internet, soyez vigilants et privilégiez un opérateur qui propose IPv6. Si IPv6 n’est pas activé
+par défaut, pensez à l’activer. Sans connectivité IPv6, il est impossible de joindre les sites web hébergés
+uniquement en IPv6.
+➔ Si vous devez faire héberger un site ou des données sur internet, vérifiez si le prestataire propose bien de
+l’IPv6. En effet, certains hébergeurs ne sont pas encore prêts, car ils n’ont pas encore réalisé l’urgence et la
+WiFi : comment optimiser ma connexion internet ?
+=== PAGE 57 ===
+GLOSSAIRE
+mobiles, qui correspondent aux tech- dispositif reliant le central téléphonique de données pour un réseau local de
+nologies successivement utilisées. au système infor-matique. Il permet communication.
+ment adaptée aux usages de la voix et automatique d’informations concernant ➔ « Femtocell » : solution permettant
+des SMS (le débit est limité à quelques l’interlocuteur lors d’un appel (ex. : fiche d’améliorer la couverture mobile à
+centaines de kbit/s) ; client) ou encore la réception des mes- l’intérieur d’un bâtiment à partir de la
+sages vocaux sur un ordinateur.
+• 3G, ou 3e génération, permet en plus connectivité fixe. Il se présente sous
+de données en haut débit ; ➔ « data only » : offres comprenant routeur (box, etc.). L’opérateur mobile
+uniquement de la consommation de doit être le même que celui fournissant
+données (réception et envoi). Elles sont la connectivité fixe.
+notamment proposées pour l’utilisa-
+de données en très haut débit.
+tion d’Internet sur tablette. ➔ Fibre optique : support de transmis-
+sion transportant des signaux sous
+➔ Câble : support de transmission
+➔ Débit : vitesse de transfert d’un forme lumineuse (par rayonnement
+adapté à des signaux de fréquences
+fichier, le plus souvent exprimé en optique). Cette technologie permet en
+élevés. Initialement installé pour la
+Mbit/s. particulier d’avoir accès au très haut
+diffusion de signaux audiovisuels, le
+débit. Elle présente l’avantage de ne
+câble* coaxial permet aussi de fournir
+➔ Délai de mise à disposition du ser- pas « rayonner » ce qui implique qu’il
+un accès Internet par la technologie
+vice : délai dans lequel le prestataire n’y a ni perte de signal ni interférence
+« DOCSIS ».
+de service s’engage à fournir effecti- entre deux fibres. Elle est aussi insen-
+vement à l’utilisateur le service pour sible à la corrosion.
+➔ Central téléphonique privé ou « auto-
+lequel le contrat a été signé.
+commutateur téléphonique privé » :
+➔ Firewall : logiciel et/ou matériel
+équipement servant principalement
+➔ xDSL : les technologies DSL (Digi- permettant de protéger les données
+à relier les postes téléphoniques d’un
+tal Subscriber Line) permettent de d’un réseau (protection d’un ordinateur
+établissement (postes internes) avec le
+transformer une ligne téléphonique « personnel relié à Internet, protection
+réseau téléphonique public.
+ordinaire » en ligne de transmission d’un réseau d’entreprise...) en filtrant
+• PABX (« Private Automatic Branch
+de données numériques à haut débit les entrées et en contrôlant les sor-
+eXchange ») : central téléphonique
+en utilisant la partie dite « haute » de ties selon les règles définies par son
+privé relié au réseau téléphonique
+ses fréquences. Voici ci-dessous les utilisateur.
+traditionnel (RTC).
+principales technologies DSL utilisées
+eXchange ») : central téléphonique
+• ADSL (Asymmetric Digital Subscriber (GTR)/Garantie de temps d’interven-
+privé relié au réseau IP.
+Line ou Ligne asymétrique numérique) tion (GTI) : garanties contractuelles en
+et ADSL 2+ : technologies DSL impli- cas de coupure ou de dégradation des
+➔ Centrex : central téléphonique quant un débit descendant supérieur services.
+hébergé et géré par un tiers. Il est au débit ascendant. • GTR : le fournisseur s’engage à réta-
+mutualisé entre plusieurs clients. • SDSL (Symmetric Digital Subscriber blir les services dans un certain délai
+Line ou Ligne symétrique numérique) (ex. : 4 heures).
+: service permettant l’accès par un cendant (du réseau vers l’abonné) venir dans un certain délai (ex. : 8
+réseau à des ressources informatiques est identique au débit montant (de heures).
+physiques et/ou virtuels – logiciel, l’abonné vers le réseau). Elle s’adresse
+puissance de calcul, espace de stoc- plus spécifiquement aux entreprises. ➔ Gigue : variation de la latence, cal-
+kage, etc. – gérées par des serveurs
+• VDSL (Very high data rate Digital culée en millisecondes. Plus la gigue
+distants.
+Subscriber Line ou Ligne numérique est faible, plus la latence est constante
+d’abonné à très haut débit) : techno- dans le temps.
+logie DSL permettant de fournir des
+débits supérieurs à l’ADSL, mais sur
+des distances plus courtes.
+=== PAGE 58 ===
+GLOSSAIRE
+➔ Hébergement de serveur : service ➔ Portabilité : procédure permettant ➔ Satellite : transmission du signal par
+d’accès à un serveur informatique dis- à tout abonné de changer d’opérateur des satellites placés dans l’espace.
+tant hébergé et géré par un prestataire. tout en conservant son numéro de
+téléphone, que celui-ci soit fixe (sans ➔ Services à valeur ajoutée
+➔ Hertzien : transmission du signal à changer d’implémentation géogra- ou « SVA » : services accessibles par
+l’abonné par des ondes radios. phique dans le cas des numéros géo- des numéros soumis à une tarifica-
+graphiques) ou mobile. tion spéciale (type : 08..., 118...) et qui
+ming » : situation où l’utilisateur d’un ➔ Relevé d’identité opérateur ou RIO : une prestation : informations préenre-
+mobile utilise les services de son offre code à 12 chiffres unique attribué à un gistrées (par exemple, les prévisions
+mobile à l’étranger, en dehors de la abonné de téléphonie qui permet une météo) ou personnalisées (rensei-
+zone de couverture nationale de son meilleure identification du numéro gnements, achats de billets, services
+opérateur mobile. mobile ou fixe et du contrat de service clients, etc.).
+de l’abonné lors d’une demande de
+de communication de réseaux infor- permettant, à partir d’un ordinateur, de
+matiques utilisé par Internet. Il fournit ➔ Réseau local : réseau informatique téléphoner en utilisant la voix sur IP..
+les informations de routage des don- reliant différents terminaux (ex. : ordi-
+nées permettant leur acheminement nateur) sans utiliser d’accès Internet. ➔ Taux de disponibilité : proportion du
+dans les réseaux. temps pendant laquelle un service est
+➔ Réseau téléphonique commuté utilisable, exprimée le plus souvent en
+paquet entre deux points du réseau fonctionnant sur le principe de la
+distant), généralement exprimé en d’offrir un service téléphonique sur le générique pour parler de la téléphonie
+millisecondes. réseau cuivre. utilisant le réseau IP, contrairement
+➔ Modem : équipement assurant ➔ Réseau Haut débit : réseau dont le utilise le réseau commuté. Elle inclut
+l’interface entre deux technologies débit est compris entre 512 kbit/s et 30 la VoI et la VLB :
+différentes de transmission de don- Mbit/s en voie descendante. • Voix sur Internet ou « VoI » : services
+nées (ex. : modem xDSL/Ethernet pour de téléphonie fixe utilisant le réseau
+passer de l’accès internet à un réseau ➔ Réseau privés virtuel (VPN) : réseau internet par l’installation d’un logiciel
+local). de données privé et sécurisé reliant dédié sur l’ordinateur ;
+plusieurs entités (ex. : entre les sites
+➔ Nœud de raccordement : point de d’une même entreprise, entre une services de téléphonie fixe utilisant la
+concentration du réseau où sont ins- entreprise et un de ses fournisseurs). technologie IP avec un débit supérieur
+tallés les équipements des opérateurs Il est virtuel au sens où il repose sur le à 128kbit/s et une qualité de service
+permettant d’activer un accès. réseau public d’un opérateur. maîtrisée par le fournisseur.
+➔ Paquet : afin de transmettre une ➔ Réseau Très haut débit : réseau dont ➔ WiFi : technologie radio qui permet
+information sur le réseau, celle-ci le débit est supérieur à 30 Mbit/s en de disposer d’un accès sans fil à Inter-
+est découpée en différents morceaux voie descendante. net, avec un débit élevé, sur de courtes
+(paquets) transmis séparément. distances (de l’ordre de quelques
+paquets perdus pendant la transmis-
+sion. Le taux de perte de paquet ren- ➔ Routeur 3G/4G : périphérique per-
+seigne sur la présence de congestions mettant à des équipements informa-
+à un endroit du réseau. tiques (PC, tablette, etc.) d’accéder à
+Internet à travers le réseau mobile 3G
+ou 4G. Les terminaux se connectent au
+routeur par WiFi ou peuvent être reliés
+par un câble si celui-ci est équipé de
+prises Ethernet.
+=== PAGE 59 ===
+
+=== PAGE 60 ===
+
+=== PAGE 61 ===
+
+=== PAGE 62 ===
+NOITIDÉ
+serffo
+ses
+risiohc
+neib
+ruop
+euqitarp
+ediug
+elibom
+exfi
+einohpélét
+,tenretnI
+ESIRPERTNE’D
+SMOCÉLÉT
+=== PAGE 63 ===
+TÉLÉCOMS
+D’ENTREPRISE
+Internet, téléphonie fixe et mobile :
+guide pratique pour bien choisir ses offres
+ÉDITION 2019
+=== PAGE 64 ===
+
+=== PAGE 65 ===
+
+=== PAGE 66 ===
+

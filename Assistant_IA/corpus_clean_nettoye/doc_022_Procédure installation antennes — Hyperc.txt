@@ -1,0 +1,222 @@
+document_id       : doc_022
+nom_fichier       : Procédure installation antennes — Hypercable.pdf
+titre_document    : Installation des antennes
+date_version      : Non renseignée
+type_document     : Consigne de maintenance
+domaine           : Sécurité / Hauteur
+statut            : Retenu
+nb_pages          : 12
+qualite_extraction : bonne
+qualite_nettoyage : satisfaisant
+nb_mots           : 2206
+reduction_pct     : 10.2%
+============================================================
+=== PAGE 1 ===
+Installation des antennes & les impératifs à respecter absolument.
+- En annexe Les plans de Fréquences des ISM et les sources d’interférences -
+Règles d'ingénierie
+Déterminer la hauteur de base antenne souhaitée et, en fonction de celle-ci, choisir des supports d'antennes et
+des antennes qui vont satisfaire cette hauteur. Puis fixer une hauteur de support pour chaque azimut et
+une hauteur d'antenne, et déterminer comment va être fixé ce type de support en fonction de
+l'infrastructure, sachant que les différents types de supports suivants sont envisageables :
+- mât sur dallettes en béton
+- mât posé sur IPN
+- mât en drapeau sur un édicule
+- mât en applique contre une cheminée
+- mât en façade contre un mur
+- mât avec chaise pour reprise murale
+- sur pylône treillis
+- sur pylône monotube
+Les mâts sont rarement supérieurs à 6 m en hauteur, et il faut savoir que lorsque la hauteur de la structure
+servant à fixer les antennes est supérieure à 4 mètres par rapport à la surface de l'édifice, une déclaration de
+travaux (DT) doit être effectuée. On notera que dans le cas d'une installation en drapeau sur édicule, c'est la
+hauteur de mât dépassant de l'édicule qui est prise en compte pour la déclaration ou non de travaux. Ainsi, si le
+mât dépasse de 4 mètres de l'édicule, cela signifie que l'on peu utiliser un mât de 6 mètres, puisqu'en général,
+1/3 de la hauteur du support doit être fixé sur l'édicule.
+Concernant la position des antennes,
+Des règles précises sont à respecter, à savoir :
+les antennes doivent être positionnées en voisinage de bordure de terrasse, sachant qu ‘on privilégiera dans la
+mesure du possible le regroupement des antennes sur un édicule (sans négliger pour autant les risques d'effet
+terrasse qui peut générer un masque ou des réflexions intempestives).
+Pour installer de la diversité d'espace, ou un fonctionnement correct , sans couplage capacitif, les antennes
+doivent être éloignées ou séparées à minima d'une longueur égale à 10 fois leur longueur d'onde (10ʎ) soit
+par exemple pour les systèmes dans la gamme des 5.000 MHz (5.4 Ghz ) 300.000/5.000= 60 mm soit 6 cm de
+l’antenne suivante
+Concernant le dégagement vertical
+Le dégagement et la position des antennes doivent être fonctions de la distance au premier obstacle
+sur une terrasse.
+Remarque : On peut admettre comme règle simple d'utilisation que l'angle formé par la longueur entre le pied
+30°.
+En règle générale, aucune antenne ne sera installée dans les 120° d'ouverture d'une antenne existante tout en
+respectant une distance égale à 3 mètres en découplage horizontal. On peut déroger à ces règles en effectuant
+un découplage vertical, la distance verticale à respecter entre deux antennes devant alors être supérieur à 1
+mètre, sachant que cette distance est en passe d'être rabaissée à 50 cm selon les opérateurs.
+=== PAGE 2 ===
+Mauvaises installations en bordure de terrasse:
+Bonnes installations en bordure de terrasse:
+=== PAGE 3 ===
+Bonnes installations en milieu de terrasse:
+Règles d’installation de l’antenne selon la distance des obstacles:
+Distance de
+l’obstacle en
+mètres
+Hauteur de
+l’antenne au
+dessus de
+l’obstacle en
+mètres
+=== PAGE 4 ===
+Mise à la terre
+La mise à la terre globale des composants aériens est un point très important. Les raisons d'une mise à la terre
+globale sont :
+- Protection contre les coups de foudre avoisinants
+- Evacuation de l'électricité statique dans les câbles et les équipements.
+Les dérivations de toutes les parties métalliques et notamment du cuivre des câbles coaxiaux résolvent le
+premier point. C'est pourquoi toutes ces connections doivent être placées à chaque endroit où la foudre
+pourrait être modifiée ou court-circuité.
+Donc :
+- Toutes les modifications de direction du chemin de câble sont acheminées vers la mise à la terre. Ceci pour la
+structure des pylônes et les chemins de câbles.
+- Les parafoudres sont installés pour éviter toute surtension au niveau de la BTS. - Si il n'y a pas de parafoudre
+ou de mise à la terre (piquets de terre) dans les environs alors il faut en créer un spécialement pour le site.
+Comme les antennes et les BTS génèrent beaucoup d'électricité statique et de parasites, il est nécessaire
+d'installer des mises à la terre spéciales.
+- Une mise à la terre doit être installée sur le châssis de l'antenne (sur la fixation basse dans certains cas).
+- La mise à la terre de la BTS doit être réalisée correctement pour éviter tous les problèmes sur les
+équipements.
+Ces prescriptions CEM sont également à appliquer pour un site ou un terminal isolé, une extrémité de FH
+directif ou sectoriel. http://www.circuitdesign.de/products/tech_info/siryo6_01.asp
+Sélection en vert évitant la transmodulation et les problèmes de champs proches dits « Near to Far ». Etablie
+ci-dessus avec des canaux de 20 MHz en largeur de canal, elle peut être calculée en 5 Mhz , 10 Mhz , 40 Mhz
+=== PAGE 5 ===
+apparait ici par exemple dans le canal 47, les canaux 31 , 47 et 63 deviennent inutilisables.
+Ici les canaux en vert 10,17,31,48,63,89,98,117 sont en service et les canaux en jaune sont interdits. Si on ajoute le canal 5, les
+canaux 5,31,63,89 en rouge sont intermodulés il en sera de même si l’on choisit un autre canal interdit représenté en jaune.
+=== PAGE 6 ===
+L’espace entre ces antennes devrait être de minima 1 m. en 5GHZ
+Dans le cas de ce montage, les antennes superposées souffrent d’un couplage capacitif sérieux car montées à
+seulement quelques 10 cm l’une de l’autre alors qu’elles devraient être séparées au minimum par un espace
+libre de de 60 cm de bord à bord d’antenne. Les deux groupes d’antennes n’interfèrent toutefois pas pas leurs
+Azimut et par ailleurs les deux groupes sont à plus de 60 cm les unes des autres évitant les couplages
+capacitifs. Toutefois la faible directivité des antennes planar et l’usage d’aériens sectoriels, de même que
+l’usage imposé de la polarisation Verticale par ce type d’antenne, impose un plan de Fréquences 5400 a 5750
+élaboré afin de sélectionner les canaux utilisables sur un même site ; ce qui impose obligatoirement la
+suppression du DFS et en conséquence la limitation de la puissance PIRE . Des mats de section plus importante
+sont requis 90mm à 110 mm afin de limiter l’oscillation et permettre un meilleur dégagement au dessus des
+cheminées de même que leur mise a la terre en équipotentialité ainsi que le chemin de câbles.
+Un plan de fréquences est élaboré afin d’éviter les intermodulations de 3éme ordre et les problèmes de ‘’Near
+débits souhaités. Bien sur le problème se complique si dans le même secteur ces fréquences 5.4 GHz sont déjà
+utilisées par d’autres réseaux, RLAN, Radioamateurs, Radars , RFID etc…
+Dans le cas d’interférences externes, l’usage d’antennes Furtives blindées, ou la migration dans des bandes
+mieux protégées du 17 GHz et du 24GHz, voire dans les fréquences sous licence ARCEP, permet de régler ces
+problèmes.
+=== PAGE 7 ===
+Résumé pour les versions coaxiales, CAT5, Câble 48 VDC & FO
+dessus de la terrasse.
+terrasse
+3. Les antennes sont dans le plan, vertical espacées de 10 ʎ
+4. Les parafoudres sont placés aux endroits requis.
+5. Les antennes , les mâts et supports, les chemins de câble, les
+parafoudres, les BTS et les IDU sont tous raccordés à une terre
+équipotentielle.
+60 cm en
+5GHZ
+Parafoudre
+séparé ou associé
+à l’antenne
+Câble CAT 5
+ou 48 VDC
+Câble Coaxial
+Parafoudre sur CAT 5 ou ligne 48 VDC
+IDU Switch
+La totalité des symboles des prises de terre sont en fait connectés en équipotentialité par une câblette cuivre
+=== PAGE 8 ===
+Etiquetage
+L'étiquetage est un point important qu'il faut suivre de près. Il contribue à la qualité radio.
+UN étiquetage incorrect ou insuffisant peut cause de graves problèmes qui ont un impact sur le réseau et
+notamment sur les croisements de secteurs. L'incohérence des étiquettes ou le manque d'étiquetage cause des
+retards importants à la maintenance, l'optimisation et à la recherche des défauts. Pour éviter ça la procédure
+d'étiquetage doit être suivi du tout début de l'installation du site jusqu'à sa dépose.
+- Un étiquetage temporaire est fait sur chaque fixation de ligne.
+- Dès que les connexions sont faites et APRES la réalisation de l'étanchéité, l'étiquetage définitif est mis en
+place. - Tous les autocollants doivent être facilement lisibles et collés correctement.
+- Pas d'autocollants cachés dans le chemin de câbles.
+- Un autocollant à chaque extrémité de câble et à chaque fois que le câble passe d'un endroit à un autre
+(entrée dans le shelter).
+- Les câbles doivent être disposés dans un ordre logique pour garder une présentation qui éviterait les
+confusions
+Etanchéité
+Une bonne qualité d'étanchéité conditionne comportement et la durée de vie des connexions et de tout le
+câblage. Le principal objectif de l'étanchéité est d'éviter le contact direct avec l'eau et ainsi d'éviter l'oxydation
+des connecteurs.
+Elle sert également à se protéger contre la vapeur, le sel, la poussière et les agressions mécaniques. Le matériel
+est choisi aussi en fonction du climat environnant.
+- Le serrage doit être particulièrement suivi pour éviter les problèmes de VSWR sur les câbles et pour
+l'efficacité et la durée de vie des connexions.
+Fréquences & Interférences
+Dans l’usage des fréquences ISM
+Bande des 2.4 GHz ( WiFi & RLAN)
+ 2.412 MHz à 2.484 Mhz WiFi 100 milliwatts
+Les radioamateurs pouvant utiliser le segment de 2.400 Mhz a 2450 Mhz avec 120 watts, les canaux
+Wifi du canal 1 au canal 9 sont susceptibles d’être brouillés sans recours possible.
+=== PAGE 9 ===
+ 2.300 MHz à 2.450 MHz Radioamateurs puissance 120 Watts
+=== PAGE 10 ===
+Bande des 5.4 GHz ( WiFi & RLAN)
+ 5,091 à 5,250 GHz Service mobile par satellite
+ 5,150 à 5,350 GHz WAS/RLAN 100 milliwatts
+ 5,470 à 5,725 GHz Boucle locale radio / WiMAX /Hiperlan1 watt
+ 5,725 à 5,875 GHz Appareils faible portée non spécifiques
+ 5,795 à 5,805 GHz Télépéage 5,925 à 6,425 GHz Réseaux privés
+ 5,650 à 5,925 GHz radio amateurs avec 120 watts PIRE, voir Tableau ci-dessous
+Les radioamateurs pouvant utiliser le segment de 5.650 Mhz a 5850 Mhz avec 120 watts, les canaux
+Wifi, RLAN ou WIMAX Hiperlan du segment 5.650 a 5.725 sont susceptibles d’être brouillés sans
+recours possible. Des solutions de protection existent, utilisant des antennes Blindées très directives.
+Radars Meteo réseau ARAMIS en 5.6 Ghz
+Objectifs : localisation et mesure de l'intensité en temps réel des précipitations (pluies, neiges, grêle), mesure
+des cumuls pluviométriques, mesures de vent par effet Doppler (profils verticaux, champs volumiques de vent,
+mesure de cisaillement du vent) – portée de l'ordre de 100 km pour la mesure des quantités de précipitation et
+l'ordre de 200 km pour la détection des phénomènes et la mesure du vent.
+Équipement : radar de fréquence en bande C (5,6 GHz) faisant partie du réseau ARAMIS comportant 24 radars
+répartis sur le territoire métropolitain permettant d'alimenter en données d'observation un modèle de
+prévision
+numérique du temps à maille fine et des modèles locaux de prévision des débits hydrologiques (crues).
+RFID Containers 5.8 GHz
+Portée RFID de 1 km soit plusieurs dizaines de km pour un récepteur RLAN
+RFID Péage Autoroute 5.8 GHz
+Portée de 30 mètres soit plusieurs km pour un récepteur RLAN
+=== PAGE 11 ===
+Radars de Tracking radars portuaires et Fluviaux.
+Les radars de poursuite utilisent le segment de 5.300 Mhz a 5900 Mhz avec des puissance atteignant
+2800 kilowatts, tous les les canaux Wifi, RLAN ou WIMAX Hiperlan du segment 5.300 à 5.725 sont
+donc susceptibles d’être fortement brouillés sans recours possible. De plus le DFS imlique la
+réduction de puissance des RLAN, voire leur extinction sur des périodes minimales de 30 minutes a
+plusieurs heures . Des solutions de protection existent, utilisant des antennes Furtives Blindées en
+chambre anéchoïde et très directives.
+Bande des 17 GHz (radiolocalisation et RLAN Hiperlan)
+ 17,1 à 17,3 GHz CEPT Recommandation T/R 22-06 Radio Equipment and Systems (RES); HIgh
+Performance Radio Local Area Network (HIPERLAN) Puissance PIRE 26 dBm.
+17,1-17,3 GHz | 26 dBm PIRE | Doivent être utilisées des techniques d’accès au spectre et
+d’atténuation des interférences au moins aussi performantes que celles décrites dans les
+normes harmonisées adoptées en vertu de la directive 1999/5/CE. | Cette série de conditions
+d’utilisation ne concerne que les systèmes au sol | 1er novembre 2009 |
+ (http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009D0381:FR:NOT )
+NOTA : Les performances des antennes Blindées furtives directives associées a des concepts
+=== PAGE 12 ===
+Bande des 24 GHz (radiolocalisation et RLAN Hiperlan)
+ 24.00 à 24,250 GHz Décision n° 2010-0915 du 2 septembre 2010 assignant les bandes de
+fréquences 24-24,25 GHz aux utilisateurs de dispositifs à courte portée non spécifiques
+Puissance PIRE 20 dBm
+ (http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009D0381:FR:NOT )
+ NOTA : Les performances des antennes Blindées furtives directives associées a des concepts
+maximum 10 km selon le débit recherché
+Bande des 61 GHz (RLAN Hiperlan)
+ 61,00 à 61,500 GHz Décision n° 2010-0915 du 2 septembre 2010 assignant les bandes de
+fréquences 61-61,5 GHz aux utilisateurs de dispositifs à courte portée non spécifiques
+Puissance PIRE 20 dBm.
+ (http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32009D0381:FR:NOT )
+NOTA : Les Composants disponibles sur le marché limitent pour le moment le déploiement de cette
+bande Les performances des antennes Blindées furtives directives associées a des concepts
+Orthomode et XPIC permettent la création de réseaux IP Maillés performants ayant un débit de
+l’ordre du Gigabit a des distances de 1 a 5 km selon les gains et les technologies d’antennes utilisées
+en réception.
