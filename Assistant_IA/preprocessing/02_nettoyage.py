@@ -59,6 +59,7 @@ def nettoyer_texte_page(texte: str) -> str:
     texte = re.sub(
         r'^\s*(\d+[,\.]?\d*\s+){1,5}\s*$', '', texte, flags=re.MULTILINE
     )
+    texte = re.sub(r'(\w+)-\s*\n\s*(\w+)', r'\1\2', texte)
 
     lignes_brutes = texte.split('\n')
     lignes_filtrees = []
@@ -98,6 +99,24 @@ def nettoyer_texte_page(texte: str) -> str:
 
     return texte
 
+
+def supprimer_repetitions(texte):
+
+    lignes = texte.split("\n")
+    resultat = []
+
+    for ligne in lignes:
+        mots = ligne.split()
+
+        if len(mots) >= 2:
+            milieu = len(mots)//2
+
+            if mots[:milieu] == mots[milieu:]:
+                ligne = " ".join(mots[:milieu])
+
+        resultat.append(ligne)
+
+    return "\n".join(resultat)
 
 def supprimer_entetes_pieds_page(pages: list) -> list:
     
@@ -199,10 +218,8 @@ def main():
 
             texte_brut_total = "\n".join(t for _, t in pages)
 
-            # Nettoyage generique page par page
             pages_nettoyees_brut = [(n, nettoyer_texte_page(t)) for n, t in pages]
 
-            # Suppression des en-tetes / pieds de page repetitifs
             resultat_entetes = supprimer_entetes_pieds_page(pages_nettoyees_brut)
             if isinstance(resultat_entetes, tuple):
                 pages_finales, lignes_supprimees = resultat_entetes

@@ -230,7 +230,7 @@ def main():
         return
 
     print(f"{len(fichiers_pdf)} documents trouvés dans le corpus.")
-    print("Traitement des documents retenus uniquement...\n")
+    
 
     lignes_csv = []
     idx_retenu = 0
