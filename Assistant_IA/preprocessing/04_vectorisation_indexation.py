@@ -43,7 +43,7 @@ def construire_documents(df: pd.DataFrame) -> list:
 
         documents.append(Document(page_content=texte, metadata=metadonnees))
 
-    print(f"{len(documents)} documents LangChain construits (avec texte non vide)")
+    print(f"{len(documents)} documents LangChain construits ")
     return documents
 
 
