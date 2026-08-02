@@ -5,3 +5,4 @@ database/test_crud.py
 database/test_database.py
 .voice
 venv
+.venv
