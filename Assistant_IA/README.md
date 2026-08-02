@@ -14,14 +14,12 @@ L’objectif est de transformer un corpus de documents techniques en une base de
 - Recherche de chunks pertinents
 - Génération de réponses via LLM
 - Interface Streamlit simple et claire
-- Gestion robuste des erreurs et fallback
+
 
 ## 🛠️ Structure du projet
 - app.py : interface Streamlit
 - preprocessing/ : scripts d’extraction, nettoyage, chunking et retrieval
 - database/ : gestion des conversations
-- utils/ : fonctions utilitaires pour la logique RAG
-- tests/ : tests de validation du projet
 
 ## ▶️ Lancer l’application
 ```bash
