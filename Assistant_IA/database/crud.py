@@ -85,7 +85,8 @@ def add_message(
         db: Session,
         conversation_id: int,
         role: str,
-        content: str
+        content: str,
+        sources: str | None = None
 ):
     """
     Ajouter un message utilisateur ou assistant
@@ -94,7 +95,8 @@ def add_message(
     message = Message(
         conversation_id=conversation_id,
         role=role,
-        content=content
+        content=content,
+        sources=sources
     )
 
     db.add(message)
@@ -123,6 +125,24 @@ def get_messages(
         .all()
     )
 
+
+
+def update_message_sources(db: Session, message_id: int, sources: str | None):
+    """Met à jour la colonne sources d'un message existant."""
+
+    message = (
+        db.query(Message)
+        .filter(Message.id == message_id)
+        .first()
+    )
+
+    if message:
+        message.sources = sources
+        db.commit()
+        db.refresh(message)
+        return message
+
+    return None
 
 
 def delete_messages(

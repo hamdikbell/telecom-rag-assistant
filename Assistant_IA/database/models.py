@@ -49,6 +49,11 @@ class Message(Base):
         Text
     )
 
+    sources = Column(
+        Text,
+        nullable=True
+    )
+
     created_at = Column(
         DateTime,
         server_default=func.now()

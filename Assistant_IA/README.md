@@ -1,7 +1,30 @@
-# 📚 Telecom RAG Assistant
+# 📚 Assistant RAG Télécom
 
-## 📌 Project Overview
+## 📌 Présentation du projet
 
-Telecom RAG Assistant is an engineering internship project focused on developing a **Retrieval-Augmented Generation (RAG)** prototype for the intelligent exploitation of telecom engineering documentation.
+Ce projet développe un assistant intelligent basé sur une architecture RAG pour exploiter une documentation technique télécom.
 
-The objective is to build a document processing pipeline that transforms a collection of technical documents into a structured and searchable knowledge base, laying the foundation for an intelligent question-answering assistant.
+L’objectif est de transformer un corpus de documents techniques en une base de connaissances interrogeable, puis de générer des réponses pertinentes à partir de cette documentation.
+
+## 🧩 Fonctionnalités principales
+- Extraction de documents PDF
+- Nettoyage et préparation du texte
+- Chunking du contenu
+- Indexation vectorielle avec Chroma
+- Recherche de chunks pertinents
+- Génération de réponses via LLM
+- Interface Streamlit simple et claire
+- Gestion robuste des erreurs et fallback
+
+## 🛠️ Structure du projet
+- app.py : interface Streamlit
+- preprocessing/ : scripts d’extraction, nettoyage, chunking et retrieval
+- database/ : gestion des conversations
+- utils/ : fonctions utilitaires pour la logique RAG
+- tests/ : tests de validation du projet
+
+## ▶️ Lancer l’application
+```bash
+streamlit run app.py
+```
+
