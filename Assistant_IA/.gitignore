@@ -6,3 +6,5 @@ database/test_database.py
 .voice
 venv
 .venv
+__pycache__
+database/__pycache__

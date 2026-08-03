@@ -4,6 +4,52 @@ from sqlalchemy.sql import func
 from database.postgres import Base
 
 
+class UserProfile(Base):
+
+    __tablename__ = "user_profiles"
+
+    id = Column(
+        Integer,
+        primary_key=True
+    )
+
+    email = Column(
+        String(255),
+        unique=True,
+        nullable=False
+    )
+
+    username = Column(
+        String(255),
+        nullable=False
+    )
+
+    password_hash = Column(
+        String(255),
+        nullable=False
+    )
+
+    role = Column(
+        String(50),
+        default="guest"
+    )
+
+    full_name = Column(
+        String(255),
+        default="SOTETEL User"
+    )
+
+    team = Column(
+        String(255),
+        default="Support"
+    )
+
+    created_at = Column(
+        DateTime,
+        server_default=func.now()
+    )
+
+
 class Conversation(Base):
 
     __tablename__ = "conversations"
@@ -11,6 +57,15 @@ class Conversation(Base):
     id = Column(
         Integer,
         primary_key=True
+    )
+
+    user_id = Column(
+        Integer,
+        ForeignKey(
+            "user_profiles.id",
+            ondelete="CASCADE"
+        ),
+        nullable=True
     )
 
     title = Column(
@@ -31,6 +86,15 @@ class Message(Base):
     id = Column(
         Integer,
         primary_key=True
+    )
+
+    user_id = Column(
+        Integer,
+        ForeignKey(
+            "user_profiles.id",
+            ondelete="CASCADE"
+        ),
+        nullable=True
     )
 
     conversation_id = Column(

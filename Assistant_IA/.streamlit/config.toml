@@ -1,2 +1,14 @@
+[theme]
+primaryColor = "#00f2fe"
+backgroundColor = "#0b132b"
+secondaryBackgroundColor = "#1c2541"
+textColor = "#edf2f4"
+font = "sans serif"
+
+[logger]
+level = "error"
+
 [server]
-fileWatcherType = "none"
+fileWatcherType = "auto"
+runOnSave = true
+folderWatchBlacklist = ["*/site-packages/*", "*/.venv/*", "*/venv/*"]

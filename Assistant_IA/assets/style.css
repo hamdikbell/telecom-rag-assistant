@@ -1,0 +1,509 @@
+/* =========================================================
+   SOTETEL ASSISTANT RAG TÉLÉCOM - DESIGN SYSTEM & STYLES
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* Global Font & Smooth Scroll */
+html, body, [class*="css"] {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* ---------------------------------------------------------
+   DARK THEME (DEFAULT)
+   --------------------------------------------------------- */
+.stApp {
+    background: radial-gradient(circle at top right, #101b3b, #0b132b 60%, #060b18) !important;
+    color: #edf2f4 !important;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.main-header {
+    background: linear-gradient(135deg, rgba(16, 27, 59, 0.8), rgba(28, 37, 65, 0.7));
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 242, 254, 0.2);
+    border-radius: 20px;
+    padding: 24px 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header-title {
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    background: linear-gradient(135deg, #ffffff 0%, #a5f3fc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0 !important;
+    letter-spacing: -0.5px;
+}
+
+.header-subtitle {
+    font-size: 13px;
+    color: #94a3b8;
+    margin: 2px 0 0 0;
+    font-weight: 500;
+}
+
+/* ---------------------------------------------------------
+   LUXURY SOTETEL LIGHT THEME (.light-theme)
+   --------------------------------------------------------- */
+.stApp.light-theme {
+    background: linear-gradient(135deg, #f4f6fc 0%, #eef2f9 100%) !important;
+    color: #0f172a !important;
+}
+
+.stApp.light-theme [data-testid="stSidebar"] {
+    background: #ffffff !important;
+    border-right: 1px solid #e2e8f0 !important;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.02) !important;
+}
+
+.stApp.light-theme [data-testid="stSidebar"] * {
+    color: #0f172a !important;
+}
+
+.stApp.light-theme .main-header {
+    background: linear-gradient(135deg, #ffffff, #f8fafc) !important;
+    border: 1px solid #dbeafe !important;
+    box-shadow: 0 10px 30px rgba(2, 132, 199, 0.08) !important;
+}
+
+.stApp.light-theme .header-title {
+    background: linear-gradient(135deg, #0f172a 0%, #0284c7 100%) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+.stApp.light-theme .header-subtitle {
+    color: #475569 !important;
+}
+
+.stApp.light-theme .status-pill {
+    background: #f0f9ff !important;
+    border: 1px solid #bae6fd !important;
+    color: #0369a1 !important;
+}
+
+.stApp.light-theme [data-testid="stChatMessage"] {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03) !important;
+}
+
+.stApp.light-theme [data-testid="stChatMessage"] * {
+    color: #0f172a !important;
+}
+
+.stApp.light-theme [data-testid="stChatInput"] {
+    background-color: #ffffff !important;
+    border: 1.5px solid #0284c7 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 15px rgba(2, 132, 199, 0.1) !important;
+}
+
+.stApp.light-theme [data-testid="stChatInput"] textarea {
+    color: #0f172a !important;
+    background-color: #ffffff !important;
+}
+
+.stApp.light-theme .user-card-v2 {
+    background: linear-gradient(135deg, #ffffff, #f0f9ff) !important;
+    border: 1px solid #bae6fd !important;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.08) !important;
+}
+
+.stApp.light-theme .user-name-v2 {
+    color: #0f172a !important;
+}
+
+.stApp.light-theme .user-role-badge {
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+}
+
+.stApp.light-theme .source-item {
+    background: #ffffff !important;
+    border-left: 4px solid #0284c7 !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+}
+
+.stApp.light-theme .source-title {
+    color: #0f172a !important;
+}
+
+.stApp.light-theme .source-meta {
+    color: #64748b !important;
+}
+
+.stApp.light-theme .score-badge {
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+    border-color: #bae6fd !important;
+}
+
+.stApp.light-theme .metric-card,
+.stApp.light-theme .profile-card,
+.stApp.light-theme .auth-container {
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    color: #0f172a !important;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05) !important;
+}
+
+.stApp.light-theme .metric-value {
+    background: linear-gradient(135deg, #0284c7, #0369a1) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+
+.stApp.light-theme .auth-title {
+    color: #0f172a !important;
+}
+
+.stApp.light-theme .metric-label {
+    color: #64748b !important;
+}
+
+.stApp.light-theme .stTextInput > div > div > input {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+}
+
+.stApp.light-theme [data-testid="stSidebar"] .stButton > button {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #1e293b !important;
+}
+
+.stApp.light-theme [data-testid="stSidebar"] .stButton > button:hover {
+    background: #f0f9ff !important;
+    border-color: #0284c7 !important;
+    color: #0284c7 !important;
+}
+
+/* ---------------------------------------------------------
+   MAIN NAVIGATION BUTTONS
+   --------------------------------------------------------- */
+[data-testid="stHorizontalBlock"] .stButton > button {
+    min-height: 44px;
+    border-radius: 14px !important;
+    border: 1px solid rgba(148, 163, 184, 0.35) !important;
+    padding: 0.65rem 0.95rem !important;
+    font-weight: 700 !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08) !important;
+}
+
+[data-testid="stHorizontalBlock"] .stButton > button:hover {
+    transform: translateY(-1px);
+    border-color: rgba(0, 242, 254, 0.55) !important;
+    box-shadow: 0 8px 24px rgba(0, 242, 254, 0.15) !important;
+}
+
+[data-testid="stHorizontalBlock"] .stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #00f2fe, #4facfe) !important;
+    color: #07111f !important;
+    border: 1px solid rgba(0, 242, 254, 0.8) !important;
+}
+
+[data-testid="stHorizontalBlock"] .stButton > button[kind="secondary"] {
+    background: rgba(15, 23, 42, 0.7) !important;
+    color: #e5f6ff !important;
+}
+
+.stApp.light-theme [data-testid="stHorizontalBlock"] .stButton > button[kind="secondary"] {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+}
+
+.stApp.light-theme [data-testid="stHorizontalBlock"] .stButton > button[kind="primary"] {
+    color: #082038 !important;
+}
+
+/* ---------------------------------------------------------
+   HEADER & SYSTEM STATUS PILLS
+   --------------------------------------------------------- */
+.header-title-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-icon-box {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+}
+
+.system-status-pills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #10b981;
+    box-shadow: 0 0 8px #10b981;
+    animation: statusPulse 2s infinite;
+}
+
+@keyframes statusPulse {
+    0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+    70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+    100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+/* ---------------------------------------------------------
+   AUTHENTICATION CARDS
+   --------------------------------------------------------- */
+.auth-container {
+    max-width: 440px;
+    margin: 30px auto;
+    padding: 36px;
+    background: rgba(28, 37, 65, 0.65);
+    backdrop-filter: blur(20px);
+    border-radius: 24px;
+    border: 1px solid rgba(0, 242, 254, 0.25);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 242, 254, 0.15);
+}
+
+.auth-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.auth-logo {
+    font-size: 40px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.auth-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+}
+
+.auth-subtitle {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+/* Form Inputs */
+.stTextInput > div > div > input {
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    transition: all 0.3s ease !important;
+}
+
+/* ---------------------------------------------------------
+   SIDEBAR CUSTOMIZATION
+   --------------------------------------------------------- */
+[data-testid="stSidebar"] {
+    background: rgba(11, 19, 43, 0.85) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+.user-card-v2 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(28, 37, 65, 0.9), rgba(16, 27, 59, 0.9));
+    border: 1px solid rgba(0, 242, 254, 0.25);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.user-avatar-v2 {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    color: #0b132b;
+    font-size: 16px;
+    font-weight: 800;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 242, 254, 0.3);
+}
+
+.user-info-v2 {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.user-name-v2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-role-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #00f2fe;
+    background: rgba(0, 242, 254, 0.12);
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-top: 4px;
+    width: fit-content;
+}
+
+/* Sidebar Buttons */
+[data-testid="stSidebar"] .stButton > button {
+    border-radius: 12px !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    transition: all 0.25s ease !important;
+    font-weight: 500 !important;
+}
+
+/* ---------------------------------------------------------
+   CHAT MESSAGES
+   --------------------------------------------------------- */
+[data-testid="stChatMessage"] {
+    background-color: rgba(28, 37, 65, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.07) !important;
+    border-radius: 18px !important;
+    padding: 16px 20px !important;
+    margin-bottom: 16px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ---------------------------------------------------------
+   SOURCES & CITATIONS
+   --------------------------------------------------------- */
+.source-item {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 10px 14px;
+    margin-top: 8px;
+    background: rgba(28, 37, 65, 0.5);
+    border-radius: 10px;
+    border-left: 3px solid #00f2fe;
+    font-size: 13px;
+}
+
+.source-title {
+    font-weight: 600;
+}
+
+.source-meta {
+    font-size: 11px;
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+.score-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 8px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    background: rgba(0, 242, 254, 0.15);
+    color: #00f2fe;
+    border: 1px solid rgba(0, 242, 254, 0.3);
+    white-space: nowrap;
+}
+
+/* ---------------------------------------------------------
+   DASHBOARD & PROFILE CARDS
+   --------------------------------------------------------- */
+.metric-card {
+    background: rgba(28, 37, 65, 0.6);
+    border: 1px solid rgba(0, 242, 254, 0.2);
+    border-radius: 16px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.metric-value {
+    font-size: 32px;
+    font-weight: 800;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 6px 0;
+}
+
+.metric-label {
+    font-size: 13px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.profile-card {
+    background: rgba(28, 37, 65, 0.6);
+    border: 1px solid rgba(0, 242, 254, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(11, 19, 43, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 242, 254, 0.4);
+}

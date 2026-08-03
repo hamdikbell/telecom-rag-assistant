@@ -1,18 +1,76 @@
 from sqlalchemy.orm import Session
-from database.models import Conversation, Message
+from database.models import Conversation, Message, UserProfile
+
+
+# ============================================================
+# USER PROFILES
+# ============================================================
+
+def create_user_profile(
+        db: Session,
+        email: str,
+        username: str,
+        password_hash: str,
+        role: str = "guest",
+        full_name: str = "SOTETEL User",
+        team: str = "Support"
+):
+    """
+    Créer un compte utilisateur dans la table user_profiles.
+    """
+
+    user = UserProfile(
+        email=email,
+        username=username,
+        password_hash=password_hash,
+        role=role,
+        full_name=full_name,
+        team=team
+    )
+
+    db.add(user)
+    db.commit()
+    db.refresh(user)
+
+    return user
+
+
+def get_user_profile_by_email(db: Session, email: str):
+   
+
+    return (
+        db.query(UserProfile)
+        .filter(UserProfile.email == email)
+        .first()
+    )
+
+
+def authenticate_user(db: Session, email: str, password_hash: str):
+   
+
+    user = get_user_profile_by_email(db, email)
+
+    if user and user.password_hash == password_hash:
+        return user
+
+    return None
 
 
 # ============================================================
 # CONVERSATIONS
 # ============================================================
 
-def create_conversation(db: Session, title="Nouvelle conversation"):
-    """
-    Créer une nouvelle conversation
-    """
+def create_conversation(
+        db: Session,
+        title="Nouvelle conversation",
+        user_id: int | None = None,
+        **_: object
+):
+    
 
     conversation = Conversation(
-        title=title
+        title=title,
+        user_id=user_id
     )
 
     db.add(conversation)
@@ -23,49 +81,47 @@ def create_conversation(db: Session, title="Nouvelle conversation"):
 
 
 
-def get_all_conversations(db: Session):
-    """
-    Récupérer toutes les conversations
-    pour afficher dans la sidebar
-    """
+def get_all_conversations(db: Session, user_id: int | None = None, **_: object):
+   
+
+    query = db.query(Conversation)
+
+    if user_id is not None:
+        query = query.filter(Conversation.user_id == user_id)
 
     return (
-        db.query(Conversation)
-        .order_by(Conversation.created_at.desc())
+        query.order_by(Conversation.created_at.desc())
         .all()
     )
 
 
 
-def get_conversation(db: Session, conversation_id: int):
-    """
-    Récupérer une conversation précise
-    """
+def get_conversation(db: Session, conversation_id: int, user_id: int | None = None, **_: object):
+   
 
-    return (
-        db.query(Conversation)
-        .filter(
-            Conversation.id == conversation_id
-        )
-        .first()
-    )
+    query = db.query(Conversation).filter(Conversation.id == conversation_id)
+
+    if user_id is not None:
+        query = query.filter(Conversation.user_id == user_id)
+
+    return query.first()
 
 
 
-def delete_conversation(db: Session, conversation_id: int):
-    """
-    Supprimer une conversation
-    Les messages seront supprimés automatiquement
-    si ON DELETE CASCADE est activé côté PostgreSQL
-    """
+def delete_conversation(
+        db: Session,
+        conversation_id: int,
+        user_id: int | None = None,
+        **_: object
+):
+    
 
-    conversation = (
-        db.query(Conversation)
-        .filter(
-            Conversation.id == conversation_id
-        )
-        .first()
-    )
+    query = db.query(Conversation).filter(Conversation.id == conversation_id)
+
+    if user_id is not None:
+        query = query.filter(Conversation.user_id == user_id)
+
+    conversation = query.first()
 
     if conversation:
         db.delete(conversation)
@@ -86,17 +142,18 @@ def add_message(
         conversation_id: int,
         role: str,
         content: str,
-        sources: str | None = None
+        sources: str | None = None,
+        user_id: int | None = None,
+        **_: object
 ):
-    """
-    Ajouter un message utilisateur ou assistant
-    """
+   
 
     message = Message(
         conversation_id=conversation_id,
         role=role,
         content=content,
-        sources=sources
+        sources=sources,
+        user_id=user_id
     )
 
     db.add(message)
@@ -109,26 +166,25 @@ def add_message(
 
 def get_messages(
         db: Session,
-        conversation_id: int
+        conversation_id: int,
+        user_id: int | None = None,
+        **_: object
 ):
-    """
-    Récupérer tous les messages
-    d'une conversation
-    """
+    
+
+    query = db.query(Message).filter(Message.conversation_id == conversation_id)
+
+    if user_id is not None:
+        query = query.filter(Message.user_id == user_id)
 
     return (
-        db.query(Message)
-        .filter(
-            Message.conversation_id == conversation_id
-        )
-        .order_by(Message.created_at.asc())
+        query.order_by(Message.created_at.asc())
         .all()
     )
 
 
 
 def update_message_sources(db: Session, message_id: int, sources: str | None):
-    """Met à jour la colonne sources d'un message existant."""
 
     message = (
         db.query(Message)
@@ -149,10 +205,7 @@ def delete_messages(
         db: Session,
         conversation_id: int
 ):
-    """
-    Supprimer uniquement les messages
-    d'une conversation
-    """
+   
 
     (
         db.query(Message)
